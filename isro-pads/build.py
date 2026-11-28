@@ -26,7 +26,8 @@ sc = bpy.context.scene
 sc.render.engine = 'BLENDER_EEVEE'
 sc.render.resolution_x, sc.render.resolution_y = W, H
 sc.render.fps = FPS; sc.frame_start = 1; sc.frame_end = F(END)
-sc.eevee.taa_render_samples = 16
+sc.eevee.taa_render_samples = 8
+sc.render.resolution_percentage = int(os.environ.get("PCT", "100"))
 sc.view_settings.view_transform = 'AgX'; sc.view_settings.look = 'AgX - Punchy'
 
 def mat(name, col, emit=0.0, rough=0.5, metal=0.0):
