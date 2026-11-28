@@ -6,3 +6,4 @@ render.log
 mix.wav
 *.mp4
 render*.log
+frames_half/
