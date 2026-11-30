@@ -1,0 +1,254 @@
+{
+ "title": "स्पेस स्टेशन के लिए 5 टन सामान लेकर उड़ा Cygnus XL! 🚀📦 | 3D Gyaan",
+ "caption_keywords": [
+  "cygnus",
+  "spacex",
+  "iss",
+  "cargo",
+  "nasa",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "5 टन सामान",
+  "line2": "अंतरिक्ष में! 📦",
+  "badge": "🚀 LAUNCH"
+ },
+ "meta": {
+  "categoryId": "28",
+  "tags": [
+   "cygnus xl",
+   "ng-25",
+   "spacex falcon 9",
+   "iss cargo",
+   "northrop grumman",
+   "nasa",
+   "space news hindi",
+   "3d gyaan"
+  ],
+  "description": "SpaceX के Falcon 9 ने Northrop Grumman का Cygnus XL कार्गो यान अंतरिक्ष स्टेशन के लिए लॉन्च किया, 5 टन से ज़्यादा सामान के साथ! 🚀📦 सब 3D में।\n\nSources:\n- Space.com: https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25\n- SpaceX: https://www.spacex.com/launches/ng25\n- Northrop Grumman: https://www.northropgrumman.com/what-we-do/space/missions/nasa-commercial-resupply-mission-ng-25\n- WESH: https://www.wesh.com/article/spacex-targets-sunday-launch-of-cygnus-resupply-mission/74556804\n\nAI-generated narration & visuals.\n#SpaceX #ISS #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, एक रॉकेट पाँच टन से ज़्यादा सामान लेकर अंतरिक्ष स्टेशन की तरफ़ निकल पड़ा है!",
+   "caption": "Bhai, ek rocket paanch ton se zyaada saamaan lekar antariksh station ki taraf nikal pada hai!",
+   "shots": [
+    {
+     "type": "rocket",
+     "lat": 28.56,
+     "lon": -80.58
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigcount",
+     "value": 5,
+     "suffix": "+ टन",
+     "label": "सामान 📦"
+    },
+    {
+     "kind": "stamp",
+     "text": "LIFTOFF 🚀",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "Cygnus XL मिशन। चलो समझते हैं!",
+   "caption": "Cygnus XL mission. Chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "CARGO",
+     "vs": "🚀",
+     "c": "ISS"
+    }
+   ]
+  },
+  {
+   "voice": "उनतीस नवंबर को SpaceX के Falcon 9 ने फ्लोरिडा के केप कैनावेरल से उड़ान भरी।",
+   "caption": "Untees November ko SpaceX ke Falcon 9 ne Florida ke Cape Canaveral se udaan bhari.",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 28.56,
+     "lon": -80.58,
+     "dist": 0.9,
+     "pins": [
+      {
+       "lat": 28.56,
+       "lon": -80.58,
+       "label": "Cape Canaveral",
+       "color": "red"
+      }
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कहाँ से? 📍"
+    },
+    {
+     "kind": "stk",
+     "text": "📅 29 Nov · Florida",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "ऊपर था Northrop Grumman का Cygnus XL, एक बड़ा कार्गो यान। ये इस बड़े डिज़ाइन की तीसरी उड़ान है।",
+   "caption": "Upar tha Northrop Grumman ka Cygnus XL, ek bada cargo yaan. Ye is bade design ki teesri udaan hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hero"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "क्या? 📦"
+    },
+    {
+     "kind": "stk",
+     "text": "3rd Cygnus XL flight",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "रॉकेट का पहला हिस्सा नौवीं बार उड़ा, और वापस आकर ज़मीन पर उतर भी गया!",
+   "caption": "Rocket ka pehla hissa nauvi baar uda, aur waapas aakar zameen par utar bhi gaya!",
+   "shots": [
+    {
+     "type": "rocket",
+     "lat": 28.5,
+     "lon": -80.5
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कमाल! ♻️"
+    },
+    {
+     "kind": "stamp",
+     "text": "9वीं उड़ान ♻️",
+     "color": "green",
+     "f": 0.6,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "इसमें करीब ग्यारह हज़ार पाउंड सामान है, जैसे विज्ञान के प्रयोग और अंतरिक्ष में फसल उगाने का एक प्रयोग।",
+   "caption": "Ismein kareeb gyaarah hazaar pound saamaan hai, jaise vigyaan ke prayog aur antariksh mein fasal ugaane ka ek prayog.",
+   "shots": [
+    {
+     "type": "bars",
+     "items": [
+      {
+       "label": "CARGO · 11,000 LB",
+       "value": 11000
+      }
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "अंदर क्या? 🌱"
+    },
+    {
+     "kind": "stk",
+     "text": "🌱 Space crops",
+     "f": 0.5,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "स्टेशन का रोबोटिक हाथ, कनाडार्म-टू, इसे पकड़ेगा और स्टेशन से जोड़ देगा।",
+   "caption": "Station ka robotic haath, Canadarm-2, ise pakdega aur station se jod dega.",
+   "shots": [
+    {
+     "type": "globeWide",
+     "spin": true,
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "आगे? 🦾"
+    },
+    {
+     "kind": "stk",
+     "text": "🦾 Canadarm2",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "भारत भी अपना भारतीय अंतरिक्ष स्टेशन बनाने की तैयारी में है, तो ऐसे कार्गो मिशन हमारे लिए भी बड़ा सबक हैं।",
+   "caption": "Bharat bhi apna Bhaarteeya Antariksh Station banaane ki taiyaari mein hai, to aise cargo mission hamaare liye bhi bada sabak hain.",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 22,
+     "lon": 79,
+     "dist": 1.4,
+     "cities": true
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "भारत 🇮🇳"
+    },
+    {
+     "kind": "stk",
+     "text": "🛰️ Bharatiya Antariksh Station",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "अंतरिक्ष में तुम क्या भेजना चाहोगे? कमेंट करो, और थ्री डी ज्ञान को सब्सक्राइब करो!",
+   "caption": "Antariksh mein tum kya bhejna chahoge? Comment karo, aur 3D Gyaan ko subscribe karo!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "अंतरिक्ष में क्या भेजोगे?",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: Space.com, SpaceX, Northrop Grumman"
+    }
+   ]
+  }
+ ]
+}
