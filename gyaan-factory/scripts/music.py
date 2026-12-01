@@ -6,7 +6,7 @@ BPM=[116,120,124,128][SEED%4]; beat=60/BPM; bar=beat*4
 out=np.zeros((N,2))
 def note(f): return 440*2**((f-69)/12)
 def env_ad(n,a,d):
-    e=np.ones(n); ai=int(a*SR); e[:ai]=np.linspace(0,1,ai); e[ai:]=np.exp(-np.arange(n-ai)/(d*SR)); return e
+    e=np.ones(n); ai=min(int(a*SR),n); e[:ai]=np.linspace(0,1,ai); e[ai:]=np.exp(-np.arange(n-ai)/(d*SR)); return e
 PROGS=[[[57,60,64],[53,57,60],[48,52,55],[55,59,62]],[[50,53,57],[46,50,53],[48,52,55],[45,48,52]],[[52,55,59],[48,52,55],[55,59,62],[50,54,57]],[[45,48,52],[41,45,48],[43,47,50],[40,44,47]]]
 prog=PROGS[SEED%len(PROGS)]
 rng=np.random.default_rng(SEED)
