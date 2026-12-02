@@ -127,7 +127,8 @@
    "shots": [
     {
      "type": "preset",
-     "name": "cmp"
+     "name": "hookwide",
+     "sats": false
     }
    ],
    "overlay": [
