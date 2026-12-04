@@ -1,0 +1,267 @@
+{
+ "title": "चीन की गुफा में मिले दाँत: होमो इरेक्टस 2 लाख साल ज़्यादा जिया! 🦷🌳 | 3D Gyaan",
+ "caption_keywords": [
+  "homo erectus",
+  "china",
+  "fossil",
+  "teeth",
+  "evolution",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "गुफा के दाँत",
+  "line2": "बड़ा राज़! 🦷",
+  "badge": "🔬 NATURE"
+ },
+ "meta": {
+  "categoryId": "28",
+  "tags": [
+   "homo erectus",
+   "human evolution",
+   "fossil teeth",
+   "china cave",
+   "denisovan",
+   "nature study",
+   "science hindi",
+   "3d gyaan"
+  ],
+  "description": "दक्षिणी चीन की दो गुफाओं में मिले नौ दाँतों से पता चला कि होमो इरेक्टस शायद करीब 1.84 लाख साल पहले तक घने वर्षावन में रहता था, यानी सोच से लगभग 2 लाख साल ज़्यादा। सब 3D में।\n\nSources:\n- National Geographic: https://www.nationalgeographic.com/history/article/homo-erectus-china-rainforest\n- South China Morning Post: https://www.scmp.com/news/china/science/article/3374985/homo-erectus-teeth-found-chinas-rainforest-topple-theory-human-evolution\n- Live Science: https://www.livescience.com/human-behavior/homo-erectus-and-denisovans-may-have-lived-alongside-each-other-in-china-study-suggests\n- Sci.News: https://www.sci.news/othersciences/anthropology/homo-erectus-china-15208.html\n\nAI-generated narration & visuals.\n#HomoErectus #Evolution #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, चीन की गुफाओं में मिले कुछ दाँतों ने इंसानों की कहानी बदल दी!",
+   "caption": "Bhai, China ki gufaaon mein mile kuch daanton ne insaanon ki kahaani badal di!",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 23,
+     "lon": 108,
+     "dist": 1.3,
+     "pins": [
+      {
+       "lat": 23,
+       "lon": 108,
+       "label": "Guangxi",
+       "color": "red"
+      }
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigtext",
+     "text": "गुफा के दाँत 🦷",
+     "show": 0.3
+    },
+    {
+     "kind": "stamp",
+     "text": "NATURE 🔬",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "होमो इरेक्टस का नया राज़। चलो समझते हैं!",
+   "caption": "Homo erectus ka naya raaz. Chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "TEETH",
+     "vs": "🦷",
+     "c": "HISTORY"
+    }
+   ]
+  },
+  {
+   "voice": "दक्षिणी चीन के गुआंग्शी में दो गुफाओं से वैज्ञानिकों को नौ पुराने दाँत मिले।",
+   "caption": "Dakshini China ke Guangxi mein do gufaaon se vaigyanikon ko nau puraane daant mile.",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 23,
+     "lon": 108,
+     "dist": 0.8,
+     "pins": [
+      {
+       "lat": 23,
+       "lon": 108,
+       "label": "Baxian & Naxian",
+       "color": "red"
+      }
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कहाँ? 📍"
+    },
+    {
+     "kind": "stk",
+     "text": "🦷 9 दाँत · 2 गुफाएँ",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "इनमें से आठ दाँत होमो इरेक्टस के निकले, जो इंसानों का एक बहुत पुराना रिश्तेदार था।",
+   "caption": "Inmein se aath daant Homo erectus ke nikle, jo insaanon ka ek bahut puraana rishtedaar tha.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "किसके? 🧍"
+    },
+    {
+     "kind": "stk",
+     "text": "8 · Homo erectus",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "दाँत करीब तीन लाख चौबीस हज़ार से एक लाख चौरासी हज़ार साल पुराने हैं। पहले माना जाता था कि वहाँ ये चार लाख साल पहले ही खत्म हो गए थे।",
+   "caption": "Daant kareeb teen laakh chaubees hazaar se ek laakh chauraasi hazaar saal puraane hain. Pehle maana jaata tha ki wahaan ye chaar laakh saal pehle hi khatm ho gaye the.",
+   "shots": [
+    {
+     "type": "bars",
+     "items": [
+      {
+       "label": "OLD IDEA · 400K",
+       "value": 400
+      },
+      {
+       "label": "NEW · 184K",
+       "value": 184
+      }
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कितने पुराने? ⏳"
+    },
+    {
+     "kind": "stamp",
+     "text": "~2 लाख साल ज़्यादा!",
+     "color": "red",
+     "f": 0.7,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "और हैरानी की बात, ये घने वर्षावन में रहते थे, खुले घास के मैदानों में नहीं।",
+   "caption": "Aur hairaani ki baat, ye ghane varshaavan mein rehte the, khule ghaas ke maidaanon mein nahin.",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 21,
+     "lon": 106,
+     "dist": 1.1
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कहाँ रहते थे? 🌳"
+    },
+    {
+     "kind": "stk",
+     "text": "🌳 Rainforest",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "नौवाँ दाँत अलग दिखता है। कुछ वैज्ञानिक कहते हैं ये शायद किसी और पुराने इंसानी समूह का हो, पर अभी पक्का नहीं है।",
+   "caption": "Nauvaan daant alag dikhta hai. Kuch vaigyanik kehte hain ye shaayad kisi aur puraane insaani samooh ka ho, par abhi pakka nahin hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "नौवाँ दाँत? ❓"
+    },
+    {
+     "kind": "stk",
+     "text": "🔍 अभी पक्का नहीं",
+     "f": 0.5,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "मतलब एशिया, और हमारे पड़ोस में, इंसानों का इतिहास सोच से कहीं ज़्यादा उलझा हुआ है!",
+   "caption": "Matlab Asia, aur hamaare pados mein, insaanon ka itihaas soch se kahin zyaada uljha hua hai!",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 22,
+     "lon": 90,
+     "dist": 1.6
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "मतलब? 🌏"
+    },
+    {
+     "kind": "stk",
+     "text": "🧬 एशिया का इतिहास",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "तुम्हें इंसानों का इतिहास कैसा लगता है? कमेंट करो, और थ्री डी ज्ञान को सब्सक्राइब करो!",
+   "caption": "Tumhe insaanon ka itihaas kaisa lagta hai? Comment karo, aur 3D Gyaan ko subscribe karo!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "इंसानी इतिहास रोचक लगा?",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: NatGeo, SCMP, Live Science"
+    }
+   ]
+  }
+ ]
+}

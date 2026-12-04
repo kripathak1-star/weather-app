@@ -1,0 +1,260 @@
+{
+ "title": "SpaceX को 10 लाख सैटेलाइट की मंज़ूरी! 🛰️🤖 अंतरिक्ष में AI डेटा सेंटर | 3D Gyaan",
+ "caption_keywords": [
+  "spacex",
+  "satellites",
+  "fcc",
+  "ai",
+  "data center",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "10 लाख",
+  "line2": "सैटेलाइट! 🛰️",
+  "badge": "🚀 SPACEX"
+ },
+ "meta": {
+  "categoryId": "28",
+  "tags": [
+   "spacex",
+   "fcc",
+   "starmind",
+   "1 million satellites",
+   "space data center",
+   "ai",
+   "space news hindi",
+   "3d gyaan"
+  ],
+  "description": "अमेरिका की FCC ने SpaceX को अंतरिक्ष में AI डेटा सेंटर के लिए 10 लाख तक सैटेलाइट भेजने की मंज़ूरी दी। ये कैसे काम करेगा, और लोग किस बात से परेशान हैं? सब 3D में।\n\nSources:\n- CNBC: https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html\n- NBC News: https://www.nbcnews.com/science/space/spacex-fcc-authorizes-1-million-satellites-data-centers-space-rcna611341\n- CBS News: https://www.cbsnews.com/news/spacex-fcc-approval-data-centers-space/\n- Engadget: https://www.engadget.com/2329071/spacex-gets-fcc-approval-to-deploy-1-million-satellites-for-its-ai-orbital-data-center/\n\nAI-generated narration & visuals.\n#SpaceX #Satellites #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, एक कंपनी को अंतरिक्ष में दस लाख सैटेलाइट भेजने की मंज़ूरी मिल गई है!",
+   "caption": "Bhai, ek company ko antariksh mein das laakh satellite bhejne ki manzoori mil gayi hai!",
+   "shots": [
+    {
+     "type": "globeWide",
+     "spin": true,
+     "sats": true
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigcount",
+     "value": 10,
+     "suffix": " लाख",
+     "label": "सैटेलाइट 🛰️"
+    },
+    {
+     "kind": "stamp",
+     "text": "SPACEX 🚀",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "अंतरिक्ष में AI डेटा सेंटर! चलो समझते हैं।",
+   "caption": "Antariksh mein AI data center! Chalo samajhte hain.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "AI",
+     "vs": "🛰️",
+     "c": "SPACE"
+    }
+   ]
+  },
+  {
+   "voice": "अमेरिका की संचार एजेंसी FCC ने SpaceX के इस प्लान को मंज़ूरी दी है।",
+   "caption": "America ki sanchaar agency FCC ne SpaceX ke is plan ko manzoori di hai.",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 38,
+     "lon": -97,
+     "dist": 1.4,
+     "pins": [
+      {
+       "lat": 38.9,
+       "lon": -77,
+       "label": "FCC",
+       "color": "green"
+      }
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "किसने? 🏛️"
+    },
+    {
+     "kind": "stk",
+     "text": "✅ FCC approval",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "इन सैटेलाइट्स में AI कंप्यूटर होंगे, यानी डेटा सेंटर धरती पर नहीं, अंतरिक्ष में।",
+   "caption": "In satellites mein AI computer honge, yaani data center dharti par nahin, antariksh mein.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hero"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "क्या करेंगे? 🤖"
+    },
+    {
+     "kind": "stk",
+     "text": "🤖 AI in orbit",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "पर ये सब धीरे होगा। पहला सैटेलाइट दो हज़ार तैंतीस तक, और सभी दो हज़ार चालीस तक चालू होने चाहिए।",
+   "caption": "Par ye sab dheere hoga. Pehla satellite do hazaar taintees tak, aur sabhi do hazaar chaalees tak chaalu hone chahiye.",
+   "shots": [
+    {
+     "type": "bars",
+     "items": [
+      {
+       "label": "FIRST · 2033",
+       "value": 1
+      },
+      {
+       "label": "10% · 2035",
+       "value": 10
+      },
+      {
+       "label": "ALL · 2040",
+       "value": 100
+      }
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कब तक? 📅"
+    },
+    {
+     "kind": "stk",
+     "text": "⏳ 2040 तक",
+     "f": 0.5,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "कुछ लोग चिंता में हैं, जैसे Amazon ने कहा कि ये असली प्लान नहीं, बस बड़ा सपना है। अंतरिक्ष में भीड़ और कचरे की भी चिंता है।",
+   "caption": "Kuch log chinta mein hain, jaise Amazon ne kaha ki ye asli plan nahin, bas bada sapna hai. Antariksh mein bheed aur kachre ki bhi chinta hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "swarm"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "चिंता? ⚠️"
+    },
+    {
+     "kind": "stk",
+     "text": "🛰️ Space traffic",
+     "f": 0.4,
+     "color": "r"
+    }
+   ]
+  },
+  {
+   "voice": "SpaceX खुद मानती है कि ये टेक्नोलॉजी अभी साबित नहीं हुई है।",
+   "caption": "SpaceX khud maanti hai ki ye technology abhi saabit nahin hui hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "shells"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "सच्चाई 🔍"
+    },
+    {
+     "kind": "stamp",
+     "text": "अभी साबित नहीं",
+     "color": "red",
+     "f": 0.6,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "भारत के लिए मतलब: अंतरिक्ष अब इंटरनेट और AI का नया मैदान बन रहा है, और ISRO व भारतीय स्टार्टअप्स के लिए भी बड़ा मौका है।",
+   "caption": "Bharat ke liye matlab: antariksh ab internet aur AI ka naya maidaan ban raha hai, aur ISRO va Bhaarteeya startups ke liye bhi bada mauka hai.",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 22,
+     "lon": 79,
+     "dist": 1.4,
+     "cities": true
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "भारत 🇮🇳"
+    },
+    {
+     "kind": "stk",
+     "text": "🚀 नया मौका",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "दस लाख सैटेलाइट, अच्छा आइडिया या खतरा? कमेंट करो, और थ्री डी ज्ञान को सब्सक्राइब करो!",
+   "caption": "Das laakh satellite, achha idea ya khatra? Comment karo, aur 3D Gyaan ko subscribe karo!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "अच्छा आइडिया या खतरा?",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: CNBC, NBC News, CBS News"
+    }
+   ]
+  }
+ ]
+}

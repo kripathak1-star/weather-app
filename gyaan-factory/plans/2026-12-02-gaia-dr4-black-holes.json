@@ -1,0 +1,250 @@
+{
+ "title": "Gaia ने ढूँढे 23 नए छुपे ब्लैक होल! 🕳️✨ आकाशगंगा का सबसे बड़ा नक्शा | 3D Gyaan",
+ "caption_keywords": [
+  "gaia",
+  "black hole",
+  "milky way",
+  "esa",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "23 नए",
+  "line2": "ब्लैक होल! 🕳️",
+  "badge": "🛰️ ESA GAIA"
+ },
+ "meta": {
+  "categoryId": "28",
+  "tags": [
+   "gaia dr4",
+   "esa",
+   "black holes",
+   "milky way map",
+   "gaia bh21",
+   "astronomy hindi",
+   "space news hindi",
+   "3d gyaan"
+  ],
+  "description": "ESA के Gaia मिशन ने अपना अब तक का सबसे बड़ा डेटा जारी किया, करीब 400 TB! इसमें हमारी आकाशगंगा के 23 नए छुपे ब्लैक होल मिले हैं, और धरती का सबसे पास वाला ज्ञात ब्लैक होल भी। 🕳️✨ सब 3D में।\n\nSources:\n- ESA Gaia: https://www.cosmos.esa.int/web/gaia/dr4-black-holes\n- ABC News (Australia): https://abc.net.au/news/science/2026-12-02/gaia-telescope-dr4-detections/107445682\n- IFLScience: https://www.iflscience.com/closest-black-hole-to-earth-discovered-among-incredible-new-3d-map-of-the-milky-way-containing-2-billion-stars-85329\n- MPIA: https://www.mpia.de/6498503/2026_12_GaiaDR4_EN?c=5313826\n\nAI-generated narration & visuals.\n#Gaia #BlackHole #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, हमारी आकाशगंगा में तेईस नए छुपे ब्लैक होल मिले हैं!",
+   "caption": "Bhai, hamaari aakaashganga mein teis naye chhupe black hole mile hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigcount",
+     "value": 23,
+     "suffix": "",
+     "label": "नए ब्लैक होल 🕳️"
+    },
+    {
+     "kind": "stamp",
+     "text": "ESA GAIA 🛰️",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "Gaia का सबसे बड़ा डेटा। चलो समझते हैं!",
+   "caption": "Gaia ka sabse bada data. Chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "GAIA",
+     "vs": "🕳️",
+     "c": "BLACK HOLES"
+    }
+   ]
+  },
+  {
+   "voice": "यूरोप की स्पेस एजेंसी ESA ने दो दिसंबर को Gaia मिशन का चौथा डेटा रिलीज़ किया, करीब चार सौ टेराबाइट!",
+   "caption": "Europe ki space agency ESA ne do December ko Gaia mission ka chautha data release kiya, kareeb chaar sau terabyte!",
+   "shots": [
+    {
+     "type": "planet",
+     "body": "telescope"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "क्या आया? 💾"
+    },
+    {
+     "kind": "stk",
+     "text": "💾 ~400 TB · DR4",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "इसमें अरबों तारों की जानकारी है, यानी हमारी आकाशगंगा का अब तक का सबसे बड़ा नक्शा।",
+   "caption": "Ismein arabon taaron ki jaankaari hai, yaani hamaari aakaashganga ka ab tak ka sabse bada naksha.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कितने तारे? ⭐"
+    },
+    {
+     "kind": "stk",
+     "text": "⭐ अरबों तारे",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "ये ब्लैक होल शांत हैं, कुछ खाते नहीं, इसलिए चमकते नहीं। Gaia ने इन्हें साथी तारों की डगमगाहट से पकड़ा।",
+   "caption": "Ye black hole shaant hain, kuch khaate nahin, isliye chamakte nahin. Gaia ne inhe saathi taaron ki dagmagaahat se pakda.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कैसे पकड़ा? 🔍"
+    },
+    {
+     "kind": "stk",
+     "text": "⭐↺ Star wobble",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "अब Gaia के कुल ब्लैक होल छब्बीस हो गए हैं। इनमें Gaia BH इक्कीस धरती से सिर्फ़ करीब साढ़े छह सौ प्रकाश वर्ष दूर है, अब तक का सबसे पास वाला ज्ञात ब्लैक होल!",
+   "caption": "Ab Gaia ke kul black hole chhabbees ho gaye hain. Inmein Gaia BH21 dharti se sirf kareeb saadhe chhah sau prakaash varsh door hai, ab tak ka sabse paas waala gyaat black hole!",
+   "shots": [
+    {
+     "type": "bars",
+     "items": [
+      {
+       "label": "BEFORE · 3",
+       "value": 3
+      },
+      {
+       "label": "NOW · 26",
+       "value": 26
+      }
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "सबसे पास? 📍"
+    },
+    {
+     "kind": "stamp",
+     "text": "~650 प्रकाश वर्ष",
+     "color": "red",
+     "f": 0.7,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "घबराओ मत, ये दूरी बहुत ज़्यादा है, धरती को कोई खतरा नहीं।",
+   "caption": "Ghabraao mat, ye doori bahut zyaada hai, dharti ko koi khatra nahin.",
+   "shots": [
+    {
+     "type": "globeWide",
+     "spin": true,
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "खतरा? 😌"
+    },
+    {
+     "kind": "stamp",
+     "text": "कोई खतरा नहीं ✅",
+     "color": "green",
+     "f": 0.5,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "ये डेटा सबके लिए खुला है, तो भारत के छात्र और वैज्ञानिक भी इसमें नई खोज कर सकते हैं!",
+   "caption": "Ye data sabke liye khula hai, to Bharat ke chhaatra aur vaigyanik bhi ismein nayi khoj kar sakte hain!",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 22,
+     "lon": 79,
+     "dist": 1.4,
+     "cities": true
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "भारत 🇮🇳"
+    },
+    {
+     "kind": "stk",
+     "text": "🔓 Open data",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "तुम्हें सबसे पास वाला ब्लैक होल डराता है या रोमांचित करता है? कमेंट करो, और थ्री डी ज्ञान को सब्सक्राइब करो!",
+   "caption": "Tumhe sabse paas waala black hole daraata hai ya romaanchit karta hai? Comment karo, aur 3D Gyaan ko subscribe karo!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "डर या रोमांच?",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: ESA, ABC News, IFLScience"
+    }
+   ]
+  }
+ ]
+}

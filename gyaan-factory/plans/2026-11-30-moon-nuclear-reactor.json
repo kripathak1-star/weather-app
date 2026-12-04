@@ -1,0 +1,255 @@
+{
+ "title": "चाँद पर न्यूक्लियर बिजलीघर! ⚛️🌙 NASA का 2030 प्लान | 3D Gyaan",
+ "caption_keywords": [
+  "nasa",
+  "moon",
+  "nuclear",
+  "reactor",
+  "artemis",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "चाँद पर",
+  "line2": "रिएक्टर! ⚛️",
+  "badge": "🌙 NASA"
+ },
+ "meta": {
+  "categoryId": "28",
+  "tags": [
+   "nasa",
+   "moon nuclear reactor",
+   "lunar reactor",
+   "fission power",
+   "artemis",
+   "moon base",
+   "space news hindi",
+   "3d gyaan"
+  ],
+  "description": "NASA ने चाँद पर 20 किलोवॉट का न्यूक्लियर रिएक्टर बनाने के लिए कंपनियों से प्रस्ताव माँगे हैं, 2030 तक लॉन्च के लिए तैयार! ⚛️🌙 चाँद की 14 दिन लंबी रात में बिजली कैसे मिलेगी? सब 3D में।\n\nSources:\n- American Nuclear Society: https://www.ans.org/news/2026-11-24/article-8617/nasa-solicits-lunar-reactor-proposals/\n- Neutron Bytes: https://neutronbytes.com/2026/11/28/nasa-seeks-partners-to-develop-1st-lunar-nuclear-reactor/\n- The Daily Galaxy: https://dailygalaxy.com/2026/11/nasa-20-kilowatt-nuclear-reactor-the-moon/\n\nAI-generated narration & visuals.\n#NASA #Moon #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, NASA चाँद पर एक न्यूक्लियर बिजलीघर लगाना चाहता है!",
+   "caption": "Bhai, NASA Chaand par ek nuclear bijlighar lagaana chahta hai!",
+   "shots": [
+    {
+     "type": "moon",
+     "view": "wide"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigtext",
+     "text": "चाँद पर रिएक्टर ⚛️",
+     "show": 0.3
+    },
+    {
+     "kind": "stamp",
+     "text": "NASA 🚀",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "चाँद का न्यूक्लियर प्लान। चलो समझते हैं!",
+   "caption": "Chaand ka nuclear plan. Chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "MOON",
+     "vs": "⚛️",
+     "c": "POWER"
+    }
+   ]
+  },
+  {
+   "voice": "NASA ने कंपनियों से लूनर रिएक्टर-वन नाम के रिएक्टर का डिज़ाइन माँगा है, जो बीस किलोवॉट बिजली बनाएगा।",
+   "caption": "NASA ne companiyon se Lunar Reactor-1 naam ke reactor ka design maanga hai, jo bees kilowatt bijli banaega.",
+   "shots": [
+    {
+     "type": "moon",
+     "view": "lander"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "क्या? ⚡"
+    },
+    {
+     "kind": "stk",
+     "text": "⚡ 20 kW · LR-1",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "ये दो हज़ार तीस तक लॉन्च के लिए तैयार होना चाहिए, और चाँद पर कम से कम पाँच साल चलना चाहिए।",
+   "caption": "Ye do hazaar tees tak launch ke liye taiyaar hona chahiye, aur Chaand par kam se kam paanch saal chalna chahiye.",
+   "shots": [
+    {
+     "type": "bars",
+     "items": [
+      {
+       "label": "READY · 2030",
+       "value": 2030
+      },
+      {
+       "label": "RUN · 5+ YEARS",
+       "value": 2035
+      }
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कब? 📅"
+    },
+    {
+     "kind": "stk",
+     "text": "🚀 2030 तक",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "सोलर पैनल क्यों नहीं? क्योंकि चाँद के दक्षिणी ध्रुव पर रात करीब पंद्रह दिन लंबी होती है, तब धूप ही नहीं होती।",
+   "caption": "Solar panel kyon nahin? Kyonki Chaand ke dakshini dhruv par raat kareeb pandrah din lambi hoti hai, tab dhoop hi nahin hoti.",
+   "shots": [
+    {
+     "type": "moon",
+     "view": "pit"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "क्यों? 🌑"
+    },
+    {
+     "kind": "stamp",
+     "text": "~15 दिन की रात!",
+     "color": "red",
+     "f": 0.6,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "पहले चरण में असली ईंधन वाला रिएक्टर नहीं, सिर्फ़ डिज़ाइन और एक बिना न्यूक्लियर ईंधन वाला टेस्ट मॉडल बनेगा।",
+   "caption": "Pehle charan mein asli eendhan waala reactor nahin, sirf design aur ek bina nuclear eendhan waala test model banega.",
+   "shots": [
+    {
+     "type": "planet",
+     "body": "moon",
+     "dist": 1
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "पहला कदम 🧪"
+    },
+    {
+     "kind": "stk",
+     "text": "🧪 Test model",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "प्रस्ताव इक्कीस दिसंबर तक जमा करने हैं।",
+   "caption": "Prastaav ikkees December tak jama karne hain.",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 38.9,
+     "lon": -77,
+     "dist": 1.4,
+     "pins": [
+      {
+       "lat": 38.9,
+       "lon": -77,
+       "label": "NASA HQ",
+       "color": "green"
+      }
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "आगे? 📝"
+    },
+    {
+     "kind": "stk",
+     "text": "📅 21 Dec deadline",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "भारत के लिए भी ये सबक है। चाँद पर लंबे समय तक रुकने के लिए भरोसेमंद बिजली सबसे ज़रूरी होगी।",
+   "caption": "Bharat ke liye bhi ye sabak hai. Chaand par lambe samay tak rukne ke liye bharosemand bijli sabse zaroori hogi.",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 22,
+     "lon": 79,
+     "dist": 1.4,
+     "cities": true
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "भारत 🇮🇳"
+    },
+    {
+     "kind": "stk",
+     "text": "🌙 Moon mission power",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "चाँद पर न्यूक्लियर बिजली, अच्छा आइडिया? कमेंट करो, और थ्री डी ज्ञान को सब्सक्राइब करो!",
+   "caption": "Chaand par nuclear bijli, achha idea? Comment karo, aur 3D Gyaan ko subscribe karo!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "चाँद पर न्यूक्लियर बिजली?",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: ANS, Neutron Bytes, Daily Galaxy"
+    }
+   ]
+  }
+ ]
+}

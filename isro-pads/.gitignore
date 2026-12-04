@@ -1,0 +1,9 @@
+frames/
+*.blend
+*.blend1
+build.log
+render.log
+mix.wav
+*.mp4
+render*.log
+frames_half/

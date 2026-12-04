@@ -1,0 +1,248 @@
+{
+ "title": "NASA का यान धरती के पास से गुज़रा, अब जुपिटर की ओर! 🚀🪐 Europa Clipper | 3D Gyaan",
+ "caption_keywords": [
+  "europa clipper",
+  "nasa",
+  "jupiter",
+  "europa",
+  "flyby",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "धरती से",
+  "line2": "गुलेल! 🚀🪐",
+  "badge": "🛰️ NASA"
+ },
+ "meta": {
+  "categoryId": "28",
+  "tags": [
+   "europa clipper",
+   "nasa",
+   "jupiter",
+   "europa moon",
+   "gravity assist",
+   "earth flyby",
+   "space news hindi",
+   "3d gyaan"
+  ],
+  "description": "NASA का Europa Clipper यान 3 दिसंबर को धरती के करीब से गुज़रा, ताकि धरती की ग्रैविटी से रफ़्तार लेकर जुपिटर के चाँद यूरोपा की तरफ़ जा सके। 🚀🪐 सब 3D में।\n\nSources:\n- BBC Sky at Night Magazine: https://www.skyatnightmagazine.com/news/europa-clipper-earth-flyby-december-2026\n- SciTechDaily: https://scitechdaily.com/nasas-largest-deep-space-spacecraft-is-about-to-slingshot-past-earth/\n- NASA: https://science.nasa.gov/mission/europa-clipper/\n\nAI-generated narration & visuals.\n#EuropaClipper #NASA #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, NASA का एक बड़ा यान धरती के बिल्कुल पास से गुज़रा, और अब ये जुपिटर की तरफ़ जा रहा है!",
+   "caption": "Bhai, NASA ka ek bada yaan dharti ke bilkul paas se guzra, aur ab ye Jupiter ki taraf ja raha hai!",
+   "shots": [
+    {
+     "type": "globeWide",
+     "spin": true,
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigtext",
+     "text": "धरती से गुलेल 🚀",
+     "show": 0.3
+    },
+    {
+     "kind": "stamp",
+     "text": "NASA 🛰️",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "यूरोपा क्लिपर की कहानी। चलो समझते हैं!",
+   "caption": "Europa Clipper ki kahaani. Chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "EARTH",
+     "vs": "🚀",
+     "c": "JUPITER"
+    }
+   ]
+  },
+  {
+   "voice": "Europa Clipper, NASA का अब तक का सबसे बड़ा ग्रह-मिशन यान है, जो दो हज़ार चौबीस में लॉन्च हुआ था।",
+   "caption": "Europa Clipper, NASA ka ab tak ka sabse bada grah-mission yaan hai, jo do hazaar chaubees mein launch hua tha.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hero"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "क्या है? 🛰️"
+    },
+    {
+     "kind": "stk",
+     "text": "🚀 Launch · 2024",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "तीन दिसंबर को ये धरती से सिर्फ़ करीब तीन हज़ार किलोमीटर ऊपर से, अफ़्रीका के पश्चिम में गुज़रा।",
+   "caption": "Teen December ko ye dharti se sirf kareeb teen hazaar kilometre upar se, Africa ke pashchim mein guzra.",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 5,
+     "lon": -20,
+     "dist": 1.2,
+     "pins": [
+      {
+       "lat": 5,
+       "lon": -20,
+       "label": "Closest approach",
+       "color": "red"
+      }
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कितना पास? 📍"
+    },
+    {
+     "kind": "stamp",
+     "text": "~3,000+ km",
+     "color": "red",
+     "f": 0.6,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "इसे ग्रैविटी असिस्ट कहते हैं। धरती की ग्रैविटी एक गुलेल की तरह यान को और तेज़ फेंक देती है।",
+   "caption": "Ise gravity assist kehte hain. Dharti ki gravity ek gulel ki tarah yaan ko aur tez phenk deti hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "shells"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "क्यों? 🎯"
+    },
+    {
+     "kind": "stk",
+     "text": "🪃 Gravity assist",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "इस दौरान यान के सभी नौ वैज्ञानिक उपकरण चालू थे, ताकि धरती और चाँद को देखकर उन्हें जाँचा जा सके।",
+   "caption": "Is dauraan yaan ke sabhi nau vaigyanik upkaran chaalu the, taaki dharti aur chaand ko dekhkar unhe jaancha ja sake.",
+   "shots": [
+    {
+     "type": "planet",
+     "body": "moon",
+     "dist": 1
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "टेस्ट 🔬"
+    },
+    {
+     "kind": "stk",
+     "text": "🔬 9 instruments ON",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "मंज़िल है जुपिटर का चाँद यूरोपा, जिसकी बर्फ़ के नीचे एक बड़ा समुद्र होने का अनुमान है।",
+   "caption": "Manzil hai Jupiter ka chaand Europa, jiski barf ke neeche ek bada samudra hone ka anumaan hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "मंज़िल 🪐"
+    },
+    {
+     "kind": "stk",
+     "text": "🧊 बर्फ़ के नीचे समुद्र?",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "भारत भी भविष्य में दूर के ग्रहों तक ऐसे मिशन भेजने का सपना देख रहा है!",
+   "caption": "Bharat bhi bhavishya mein door ke grahon tak aise mission bhejne ka sapna dekh raha hai!",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 22,
+     "lon": 79,
+     "dist": 1.4,
+     "cities": true
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "भारत 🇮🇳"
+    },
+    {
+     "kind": "stk",
+     "text": "🚀 बड़े सपने",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "क्या यूरोपा पर जीवन हो सकता है? कमेंट करो, और थ्री डी ज्ञान को सब्सक्राइब करो!",
+   "caption": "Kya Europa par jeevan ho sakta hai? Comment karo, aur 3D Gyaan ko subscribe karo!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "यूरोपा पर जीवन?",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: Sky at Night, SciTechDaily, NASA"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "title": "गणित की सबसे बड़ी पहेली हल? 🧮🤖 Riemann Hypothesis और AI | 3D Gyaan",
+ "caption_keywords": [
+  "riemann",
+  "math",
+  "ai",
+  "proof",
+  "lean",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "गणित की बड़ी",
+  "line2": "पहेली हल? 🧮",
+  "badge": "🤖 AI + MATH"
+ },
+ "meta": {
+  "categoryId": "28",
+  "tags": [
+   "riemann hypothesis",
+   "math",
+   "ai proof",
+   "lean",
+   "prime numbers",
+   "maths hindi",
+   "science news hindi",
+   "3d gyaan"
+  ],
+  "description": "गणित की सबसे मशहूर अनसुलझी पहेली, Riemann Hypothesis, का एक AI की मदद से बना प्रूफ़ कंप्यूटर ने चेक कर लिया है, और एक इंसानी प्रूफ़ का दावा भी आया है। पर क्या ये पक्का हल है? सब 3D में।\n\nSources:\n- Nature: https://www.nature.com/articles/d41586-026-03812-7\n- Science: https://www.science.org/content/article/ai-may-have-solved-math-s-greatest-mystery-can-humans-understand-answer\n- DataCamp: https://www.datacamp.com/blog/ai-solved-riemann-hypothesis\n\nAI-generated narration & visuals.\n#RiemannHypothesis #Maths #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, गणित की सबसे मशहूर पहेली शायद हल हो गई है, और इसमें AI ने मदद की है!",
+   "caption": "Bhai, ganit ki sabse mashhoor paheli shaayad hal ho gayi hai, aur ismein AI ne madad ki hai!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigtext",
+     "text": "पहेली हल? 🧮",
+     "show": 0.3
+    },
+    {
+     "kind": "stamp",
+     "text": "AI + MATH 🤖",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "रीमान हाइपोथिसिस की कहानी। चलो समझते हैं!",
+   "caption": "Riemann Hypothesis ki kahaani. Chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "AI",
+     "vs": "🧮",
+     "c": "MATH"
+    }
+   ]
+  },
+  {
+   "voice": "रीमान हाइपोथिसिस अठारह सौ उनसठ में आई थी। ये प्राइम नंबर्स, यानी अभाज्य संख्याओं के पैटर्न से जुड़ी है।",
+   "caption": "Riemann Hypothesis athaarah sau unsath mein aayi thi. Ye prime numbers, yaani abhaajya sankhyaon ke pattern se judi hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "क्या है? 🔢"
+    },
+    {
+     "kind": "stk",
+     "text": "2, 3, 5, 7, 11…",
+     "f": 0.5,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "बीस नवंबर को गणितज्ञ लेवेंट अल्पोगे ने कहा कि उन्होंने Claude नाम के AI के साथ मिलकर इसका प्रूफ़ ढूँढा है।",
+   "caption": "Bees November ko ganitagya Levent Alpöge ne kaha ki unhone Claude naam ke AI ke saath milkar iska proof dhoondha hai.",
+   "shots": [
+    {
+     "type": "city",
+     "close": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "किसने? 🤖"
+    },
+    {
+     "kind": "stk",
+     "text": "📅 20 Nov · AI-assisted",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "ये प्रूफ़ Lean नाम की कंप्यूटर भाषा में लिखा है, और कंप्यूटर ने इसे चेक करके सही पाया।",
+   "caption": "Ye proof Lean naam ki computer bhaasha mein likha hai, aur computer ne ise check karke sahi paaya.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "swarm"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "चेक कैसे? 💻"
+    },
+    {
+     "kind": "stamp",
+     "text": "कंप्यूटर ✅",
+     "color": "green",
+     "f": 0.6,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "पर दिक्कत ये है कि इसका इंसानों के पढ़ने लायक आसान रूप अभी तक नहीं आया है।",
+   "caption": "Par dikkat ye hai ki iska insaanon ke padhne laayak aasaan roop abhi tak nahin aaya hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "shells"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "दिक्कत? 🤔"
+    },
+    {
+     "kind": "stk",
+     "text": "📖 Human version pending",
+     "f": 0.4,
+     "color": "r"
+    }
+   ]
+  },
+  {
+   "voice": "उसी समय स्टैनफ़र्ड के गणितज्ञ रवि वकील ने भी एक पूरी तरह इंसानी प्रूफ़ का दावा किया। दोनों की अभी जाँच चल रही है।",
+   "caption": "Usi samay Stanford ke ganitagya Ravi Vakil ne bhi ek poori tarah insaani proof ka daava kiya. Dono ki abhi jaanch chal rahi hai.",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 37.4,
+     "lon": -122.2,
+     "dist": 1.4,
+     "pins": [
+      {
+       "lat": 37.4,
+       "lon": -122.2,
+       "label": "Stanford",
+       "color": "green"
+      }
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "दूसरा दावा 🧑‍🏫"
+    },
+    {
+     "kind": "stk",
+     "text": "🔍 जाँच जारी",
+     "f": 0.5,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "भारत ने रामानुजन जैसे महान गणितज्ञ दिए हैं। तो सोचो, अगली बड़ी खोज किसी भारतीय छात्र की हो सकती है!",
+   "caption": "Bharat ne Ramanujan jaise mahaan ganitagya diye hain. To socho, agli badi khoj kisi Bhaarteeya chhaatra ki ho sakti hai!",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 22,
+     "lon": 79,
+     "dist": 1.4,
+     "cities": true
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "भारत 🇮🇳"
+    },
+    {
+     "kind": "stk",
+     "text": "🧮 Ramanujan की धरती",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "क्या AI गणित का अगला सुपरस्टार बनेगा? कमेंट करो, और थ्री डी ज्ञान को सब्सक्राइब करो!",
+   "caption": "Kya AI ganit ka agla superstar banega? Comment karo, aur 3D Gyaan ko subscribe karo!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "AI गणित का सुपरस्टार?",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: Nature, Science, DataCamp"
+    }
+   ]
+  }
+ ]
+}

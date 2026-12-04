@@ -1,0 +1,241 @@
+{
+ "title": "मंगल पर मिट्टी के नीचे छिपे 29 ग्लेशियर! 🧊🔴 | 3D Gyaan",
+ "caption_keywords": [
+  "mars",
+  "glacier",
+  "ice",
+  "alba mons",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "मंगल पर",
+  "line2": "29 ग्लेशियर? 🧊",
+  "badge": "🔴 MARS"
+ },
+ "meta": {
+  "categoryId": "28",
+  "tags": [
+   "mars",
+   "mars glaciers",
+   "alba mons",
+   "mars ice",
+   "mars water",
+   "space news hindi",
+   "3d gyaan"
+  ],
+  "description": "मंगल के सबसे चौड़े ज्वालामुखी Alba Mons के आसपास गड्ढों में वैज्ञानिकों को 29 ऐसी जगहें मिलीं जो मिट्टी-पत्थर के नीचे दबे बर्फ़ के ग्लेशियर जैसी लगती हैं! 🧊🔴 सब 3D में।\n\nSources:\n- ScienceAlert: https://www.sciencealert.com/scientists-have-discovered-strange-glaciers-with-towering-cliffs-inside-martian-craters\n- Wise Voter: https://wisevoter.com/world/2026/12/03/scientists-find-29-buried-ice-glaciers-mars\n- The Morning Science: https://themorning.science/story/mars-widest-volcano-is-surrounded-by-giant-underground-glaciers-and-they-could-b-6186795d9106c29a\n\nAI-generated narration & visuals.\n#Mars #Glacier #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, मंगल पर मिट्टी के नीचे शायद बर्फ़ के उनतीस ग्लेशियर छिपे हैं!",
+   "caption": "Bhai, Mangal par mitti ke neeche shaayad barf ke untees glacier chhipe hain!",
+   "shots": [
+    {
+     "type": "planet",
+     "body": "mars",
+     "dist": 1
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigcount",
+     "value": 29,
+     "suffix": "",
+     "label": "छिपे ग्लेशियर? 🧊"
+    },
+    {
+     "kind": "stamp",
+     "text": "MARS 🔴",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "मंगल की छिपी बर्फ़। चलो समझते हैं!",
+   "caption": "Mangal ki chhipi barf. Chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "MARS",
+     "vs": "🧊",
+     "c": "ICE"
+    }
+   ]
+  },
+  {
+   "voice": "ये जगहें मंगल के सबसे चौड़े ज्वालामुखी, अल्बा मॉन्स के आसपास के गड्ढों में हैं।",
+   "caption": "Ye jagahen Mangal ke sabse chaude jwaalaamukhi, Alba Mons ke aaspaas ke gaddhon mein hain.",
+   "shots": [
+    {
+     "type": "planet",
+     "body": "mars",
+     "pin": {
+      "lat": 40,
+      "lon": -110
+     },
+     "dist": 1
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कहाँ? 📍"
+    },
+    {
+     "kind": "stk",
+     "text": "🌋 Alba Mons",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "वैज्ञानिकों ने NASA और ESA के यानों की तस्वीरों से सात सौ से ज़्यादा गड्ढों को जाँचा।",
+   "caption": "Vaigyanikon ne NASA aur ESA ke yaanon ki tasveeron se saat sau se zyaada gaddhon ko jaancha.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hero"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कैसे? 🛰️"
+    },
+    {
+     "kind": "stk",
+     "text": "🔍 700+ craters",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "उनतीस जगहों पर ऐसी बर्फ़ दिखी जो पत्थर और धूल की परत के नीचे ढकी है, बिल्कुल धरती के कुछ ग्लेशियरों जैसी।",
+   "caption": "Untees jagahon par aisi barf dikhi jo patthar aur dhool ki parat ke neeche dhaki hai, bilkul dharti ke kuch glacieron jaisi.",
+   "shots": [
+    {
+     "type": "mars",
+     "close": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "क्या मिला? 🧊"
+    },
+    {
+     "kind": "stamp",
+     "text": "बर्फ़ + धूल की परत",
+     "color": "green",
+     "f": 0.6,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "पर ध्यान रहे, अभी ये पक्का नहीं है कि ये सच में ग्लेशियर ही हैं। इन्हें और जाँचना होगा।",
+   "caption": "Par dhyaan rahe, abhi ye pakka nahin hai ki ye sach mein glacier hi hain. Inhe aur jaanchna hoga.",
+   "shots": [
+    {
+     "type": "planet",
+     "body": "mars",
+     "dist": 1.3
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "सावधानी ⚠️"
+    },
+    {
+     "kind": "stk",
+     "text": "🔍 अभी पक्का नहीं",
+     "f": 0.4,
+     "color": "r"
+    }
+   ]
+  },
+  {
+   "voice": "अगर ये सच निकले, तो भविष्य में मंगल पर जाने वाले इंसानों के लिए ये पानी का स्रोत बन सकते हैं।",
+   "caption": "Agar ye sach nikle, to bhavishya mein Mangal par jaane waale insaanon ke liye ye paani ka srot ban sakte hain.",
+   "shots": [
+    {
+     "type": "mars",
+     "close": true
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "क्यों ज़रूरी? 💧"
+    },
+    {
+     "kind": "stk",
+     "text": "💧 Future water?",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "भारत का मंगलयान भी मंगल की खोज कर चुका है, और आगे भी नए मिशन की बात चल रही है!",
+   "caption": "Bharat ka Mangalyaan bhi Mangal ki khoj kar chuka hai, aur aage bhi naye mission ki baat chal rahi hai!",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 22,
+     "lon": 79,
+     "dist": 1.4,
+     "cities": true
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "भारत 🇮🇳"
+    },
+    {
+     "kind": "stk",
+     "text": "🚀 Mangalyaan",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "क्या इंसान कभी मंगल पर रहेंगे? कमेंट करो, और थ्री डी ज्ञान को सब्सक्राइब करो!",
+   "caption": "Kya insaan kabhi Mangal par rahenge? Comment karo, aur 3D Gyaan ko subscribe karo!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "मंगल पर रहेंगे इंसान?",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: ScienceAlert, Wise Voter"
+    }
+   ]
+  }
+ ]
+}

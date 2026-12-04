@@ -1,0 +1,593 @@
+[
+ {
+  "date": "2026-10-14",
+  "slug": "perseverance-record",
+  "title": "Mars पर नया World Record! 🔴 NASA Rover ने रचा इतिहास | 3D Gyaan"
+ },
+ {
+  "date": "2026-10-14",
+  "slug": "imf-india-growth",
+  "title": "India दुनिया में सबसे आगे! 📈 IMF की नई रिपोर्ट आसान भाषा में | 3D Gyaan"
+ },
+ {
+  "date": "2026-10-14",
+  "slug": "nasa-moon-caves",
+  "title": "चाँद पर रहस्यमयी गुफ़ा? 🕳️ NASA का Moon Base Plan | 3D Gyaan"
+ },
+ {
+  "date": "2026-10-23",
+  "slug": "navic-nvs03",
+  "title": "भारत का अपना GPS! 🛰️ ISRO का NVS-03 Mission आसान भाषा में | 3D Gyaan"
+ },
+ {
+  "date": "2026-10-23",
+  "slug": "curiosity-yardangs",
+  "title": "Mars पर रहस्यमयी चट्टानें! 🌋 ज्वालामुखी की राख? NASA Curiosity | 3D Gyaan"
+ },
+ {
+  "date": "2026-10-23",
+  "slug": "roman-telescope",
+  "title": "बाल जितना छोटा बदलाव, 30% बेहतर Telescope! 🔭 NASA Roman | 3D Gyaan"
+ },
+ {
+  "date": "2026-10-24",
+  "slug": "isro-methane-engine",
+  "title": "ISRO का नया Methane Rocket Engine! 🔥 SpaceX जैसी Technology | 3D Gyaan"
+ },
+ {
+  "date": "2026-10-24",
+  "slug": "laserseti-alula",
+  "title": "Aliens का Laser Signal पकड़ने की तैयारी! 👽 Saudi Arabia में SETI | 3D Gyaan"
+ },
+ {
+  "date": "2026-10-24",
+  "slug": "iss-mini-brains",
+  "title": "Space में भेजे गए Mini-Brains! 🧠 SpaceX का अजीब Cargo | 3D Gyaan"
+ },
+ {
+  "date": "2026-10-25",
+  "slug": "isro-four-launch-pads",
+  "title": "ISRO के होंगे 4 Launch Pads! 🚀 2029 तक बड़ा Plan | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-10-25",
+  "slug": "euclid-new-comet",
+  "title": "Telescope ने गलती से ढूंढ लिया नया Comet! ☄️ Euclid की खोज | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-10-25",
+  "slug": "mars-canyon-active",
+  "title": "Mars की Grand Canyon अभी भी हिल रही है! 🔴 Marsquake का राज़ | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-10-26",
+  "slug": "jaxa-mmx-phobos",
+  "title": "Japan चला Mars के चाँद से मिट्टी लाने! 🚀 MMX Mission | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-10-26",
+  "slug": "riken-silicon-qubits",
+  "title": "Quantum Computer में बड़ी कामयाबी! ⚛️ 5 Qubits एक साथ 99.9% | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-10-26",
+  "slug": "dark-energy-supernovae",
+  "title": "Universe का सबसे बड़ा राज़ बदल रहा है? 🌌 Dark Energy | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-10-27",
+  "slug": "satleo-tapas1",
+  "title": "Gujarat के Startup का Camera पहुँचा Space में! 🛰️ Thermal Eye | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-10-27",
+  "slug": "d-rex-fungus",
+  "title": "Traffic Cone जितना बड़ा Mushroom! 🍄 'D-rex' की खोज | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-10-27",
+  "slug": "helicon-fusion",
+  "title": "Radio Waves से चलेगा Fusion Reactor! ⚡ सूरज जैसी Energy | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-10-28",
+  "slug": "spider-rem-sleep",
+  "title": "मकड़ियाँ भी सपने देखती हैं? 🕷️ REM Sleep की खोज | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-10-28",
+  "slug": "fruit-eating-dinosaur",
+  "title": "फल खाने वाला Dinosaur! 🦖🍓 'Hell Chicken' की खोज | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-10-28",
+  "slug": "openai-maths-claim",
+  "title": "AI ने Solve की Maths की बड़ी पहेलियाँ? 🤖 OpenAI का दावा | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-10-29",
+  "slug": "rubin-dwarf-planet",
+  "title": "Pluto के पार मिला नया Dwarf Planet? 🪐 Rubin की खोज | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-10-29",
+  "slug": "manastu-green-fuel",
+  "title": "Satellite का Green Fuel! 🇮🇳 Manastu Space को ₹116 करोड़ | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-10-29",
+  "slug": "thwaites-glacier",
+  "title": "'Doomsday Glacier' दोगुना ख़तरनाक! 🧊 Antarctica की चेतावनी | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-10-30",
+  "slug": "mars-meteorite-sahara",
+  "title": "Sahara में मिला Mars का 410 करोड़ साल पुराना पत्थर! 🪨🔴 | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-10-30",
+  "slug": "marine-amphibian",
+  "title": "समुद्र में रहने वाला पहला Amphibian! 🐸🌊 23.7 करोड़ साल पुराना | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-10-30",
+  "slug": "artemis-radiation",
+  "title": "चाँद पर Radiation कितना ख़तरनाक? ☢️🌙 Artemis I का डेटा | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-10-31",
+  "slug": "nvs03-launch-success",
+  "title": "ISRO का Mission Success! 🚀 NVS-03 से मज़बूत होगा NavIC | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-10-31",
+  "slug": "hera-didymos",
+  "title": "Asteroid के पास पहुँचा Hera! ☄️ 2 Asteroids पहली बार अलग दिखे | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-10-31",
+  "slug": "beta-pictoris-cats-tail",
+  "title": "63 प्रकाश वर्ष दूर Dwarf Planets की टक्कर! 💥 'Cat's Tail' का राज़ | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-01",
+  "slug": "tree-muscle-wood",
+  "title": "पेड़ों में भी होती हैं 'Muscles'! 🌳💪 सीधे खड़े होने का राज़ | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-01",
+  "slug": "hubble-cosmic-fog",
+  "title": "Universe का 'कोहरा' कैसे हटा? 🌌 Hubble का नया Twist | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-01",
+  "slug": "morocco-ancient-wall",
+  "title": "4000 साल पुरानी रहस्यमयी दीवार! 🏰 Africa का इतिहास बदला | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-02",
+  "slug": "swift-reentry",
+  "title": "NASA का Swift Telescope गिरेगा धरती पर! 🔥🛰️ क्या है ख़तरा? | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-02",
+  "slug": "google-suncatcher",
+  "title": "Space में चला AI Data Center! 🤖🛰️ Google का Suncatcher | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-02",
+  "slug": "giant-crane-dna",
+  "title": "150 साल पुराना राज़ खुला! 🦩 'Extinct' पक्षी आज भी ज़िंदा | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-03",
+  "slug": "icecube-neutrinos",
+  "title": "बर्फ़ में पकड़े 'भूत कण'! 👻❄️ IceCube का Neutrino राज़ | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-03",
+  "slug": "nasa-uvex",
+  "title": "NASA का नया UV Telescope पक्का! 🔭💜 2031 में Launch | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-03",
+  "slug": "lhc-light-ion-plasma",
+  "title": "छोटी टक्कर में Big Bang वाला पदार्थ! 💥⚛️ CERN की खोज | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-04",
+  "slug": "voyager1-light-day",
+  "title": "Voyager 1 पहुँचेगा 1 'Light-Day' दूर! 🚀🌌 49 साल का सफ़र | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-04",
+  "slug": "brazil-frogs-fungus",
+  "title": "50 साल बाद खुला मेंढकों के ग़ायब होने का राज़! 🐸🔍 | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-04",
+  "slug": "dinosaur-blood-traces",
+  "title": "Dinosaur की हड्डी में खून के निशान?! 🦖🩸 11.5 करोड़ साल पुरानी | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-05",
+  "slug": "3i-atlas-heavy-hydrogen",
+  "title": "दूसरे तारे से आए Comet में अजीब 'भारी हाइड्रोजन'! ☄️ 3I/ATLAS | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-05",
+  "slug": "amber-lizard-tail",
+  "title": "9.9 करोड़ साल पुरानी छिपकली की पूँछ! 🦎 Amber में क़ैद राज़ | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-05",
+  "slug": "earth-made-water",
+  "title": "धरती ने ख़ुद बनाया अपना पानी?! 💧🌍 नई Lab रिसर्च | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-06",
+  "slug": "china-moon-roadmap",
+  "title": "China का चाँद Plan: 2030 से पहले इंसान! 🌙🚀 पूरा Roadmap | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-06",
+  "slug": "blue-origin-northstar",
+  "title": "Blue Origin का नया Northstar Engine! 🚀🔥 3D-Printed ताक़त | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-06",
+  "slug": "hubble-reboost-rfi",
+  "title": "Hubble को बचाने का Plan! 🔭🛟 NASA ने मांगे Ideas | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-07",
+  "slug": "iisc-chandrasekhar-limit",
+  "title": "IISc ने चुनौती दी चंद्रशेखर लिमिट को! ⭐🇮🇳 मरे तारों का राज़ | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-07",
+  "slug": "satellite-radio-noise",
+  "title": "Satellites कर रहे हैं 'शोर'! 📡🛰️ Telescope और GPS पर असर | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-07",
+  "slug": "moon-new-crater",
+  "title": "चाँद पर नया गड्ढा, Colosseum से भी बड़ा! 🌙💥 | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-07",
+  "slug": "china-vs-india-space",
+  "title": "China vs India: Space की दौड़ में कौन कहाँ? 🇨🇳🚀🇮🇳 पूरा 3D Comparison | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-07",
+  "slug": "india-moon-missions",
+  "title": "भारत के Moon Missions: Chandrayaan 1, 2, 3 की पूरी कहानी! 🌙🇮🇳 | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-08",
+  "slug": "hot-deep-rock",
+  "title": "धरती के 90 km अंदर गई चट्टान, निकली ज़्यादा गर्म! 🌋🪨 | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-08",
+  "slug": "thailand-giant-rodent",
+  "title": "30 किलो का चूहा! 🐀🦴 Thailand में मिला प्राचीन दानव | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-08",
+  "slug": "rubin-milky-way-companions",
+  "title": "Milky Way के 2 छुपे साथी मिले! 🌌🔭 Rubin Telescope का कमाल | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-08",
+  "slug": "musk-mars-documentary",
+  "title": "Elon Musk और मंगल का सपना 🔴 | पूरी Documentary (Hindi) | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-09",
+  "slug": "chandra-hypersoft-xray",
+  "title": "अंतरिक्ष में 84 रहस्यमयी चीज़ें! 🔭✨ NASA Chandra की खोज | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-09",
+  "slug": "amazon-orange-killifish",
+  "title": "Amazon में मिली नई नारंगी मछली! 🐟🧡 पर ख़तरे में | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-09",
+  "slug": "escapade-earth-slingshot",
+  "title": "NASA के जुड़वाँ यान धरती से गुलेल बनकर मंगल की ओर! 🚀🔴 | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-10",
+  "slug": "mars-jupiter-conjunction",
+  "title": "आसमान में मंगल और बृहस्पति एकदम पास! 🔴🪐 15-16 नवंबर को देखो | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-10",
+  "slug": "robot-builds-in-space",
+  "title": "Robot ने अंतरिक्ष में ख़ुद बनाया ढाँचा! 🤖🛰️ पहली बार | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-10",
+  "slug": "starfish-otter-lost",
+  "title": "अंतरिक्ष का 'मैकेनिक' यान हुआ ख़ामोश! 🛰️📡 Software की गलती | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-11",
+  "slug": "new-howler-monkeys",
+  "title": "Amazon में मिलीं बंदरों की 2 नई प्रजातियाँ! 🐒🌳 85 साल बाद | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-11",
+  "slug": "webb-flip-hidden-planet",
+  "title": "Webb ने तारे की चमक मिटाई, दिखा छुपा ग्रह! 🔭🪐 नई तकनीक | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-11",
+  "slug": "flores-giant-megapode",
+  "title": "'Hobbit' गुफा में मिला विशाल प्राचीन पक्षी! 🐦🦴 Indonesia | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-12",
+  "slug": "mars-volcano-signs",
+  "title": "मंगल पर ज्वालामुखी अब भी ज़िंदा? 🌋🔴 ESA की नई खोज | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-12",
+  "slug": "stiff-neck-first-land-animals",
+  "title": "धरती के पहले जानवरों की गर्दन अकड़ी हुई थी! 🦎🦴 नई खोज | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-12",
+  "slug": "escapade-flyby-success",
+  "title": "NASA की गुलेल चाल कामयाब! 🚀✅ जुड़वाँ यान मंगल की राह पर | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-13",
+  "slug": "neanderthal-flat-feet",
+  "title": "Neanderthals के पैर थे सपाट! 🦶🏔️ पर एक ख़ास वजह से | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-13",
+  "slug": "antimatter-positron-trapped",
+  "title": "Antimatter का एक कण, महीनों तक क़ैद! ⚛️🔬 Physics का कमाल | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-14",
+  "slug": "starship-flight-15",
+  "title": "Starship Flight 15: Orbit पहुँचा, पर Booster नहीं पकड़ा गया! 🚀 | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-14",
+  "slug": "shipwreck-padlock-code",
+  "title": "400 साल पुराना ताला, X-ray से खुला कोड! 🔒🚢 | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-15",
+  "slug": "starship-ship-caught",
+  "title": "SpaceX ने पहली बार Starship को हवा में पकड़ा! 🚀🥢 इतिहास बना | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-16",
+  "slug": "webb-quasar-pair",
+  "title": "Webb ने देखा ब्रह्मांड का सबसे पुराना 'जुड़वाँ' Quasar जोड़ा! 🕳️🕳️ | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-17",
+  "slug": "why-satellites-dont-fall",
+  "title": "Satellite नीचे क्यों नहीं गिरता? 🛰️🌍 30 सेकंड में समझो | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-17",
+  "slug": "dead-star-8-minute-pulse",
+  "title": "हर 8 मिनट में 'धड़कता' मरा हुआ तारा! 💫📡 नई खोज | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-17",
+  "slug": "euclid-first-comet",
+  "title": "Euclid Telescope ने ढूंढा अपना पहला नया धूमकेतु! ☄️🔭 | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-18",
+  "slug": "voyager1-reached-light-day",
+  "title": "Voyager 1 पहुँच गया 1 'Light-Day' दूर! 🚀✅ इतिहास बना | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-19",
+  "slug": "mercury-elongation",
+  "title": "21 नवंबर की सुबह देखो बुध ग्रह! ☿️🌅 साल का अच्छा मौका | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-20",
+  "slug": "euclid-dr1",
+  "title": "Euclid ने गिने 1 अरब से ज़्यादा objects! 🔭🌌 ब्रह्मांड का 3D नक्शा | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-21",
+  "slug": "cern-rare-decay",
+  "title": "10 अरब में 1 बार होने वाली घटना! ⚛️ CERN की 40 साल की खोज | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-22",
+  "slug": "bepicolombo-mercury-orbit",
+  "title": "8 साल बाद बुध ग्रह पहुँचा BepiColombo! ☿️🚀 | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-23",
+  "slug": "andromeda-star-merger",
+  "title": "एक तारे ने दूसरे तारे को निगल लिया! ⭐💥 Webb ने देखा | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-24",
+  "slug": "deep-sea-nodule-life",
+  "title": "समुद्र की तलहटी के पत्थरों में छुपी दुनिया! 🪨🦠 4,100+ जीव | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-25",
+  "slug": "earth-core-carbon",
+  "title": "धरती के केंद्र से रिस रहा अंतरिक्ष का कार्बन? 🌋☄️ Hawaii का राज़ | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-26",
+  "slug": "hera-dart-crater",
+  "title": "NASA की टक्कर का गड्ढा पहली बार दिखा! ☄️💥 Hera ने देखा Dimorphos | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-27",
+  "slug": "alma-vaporized-rock",
+  "title": "नए तारे के पास भाप बनकर उड़ रहे पत्थर! ⭐🪨 ALMA की खोज | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-28",
+  "slug": "ozone-hole-2026",
+  "title": "अंटार्कटिका के ऊपर ओज़ोन छेद 48 साल में 7वाँ सबसे बड़ा! 🌍🛡️ NASA रिपोर्ट | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-28",
+  "slug": "homo-erectus-china",
+  "title": "चीन की गुफा में मिले दाँत: होमो इरेक्टस 2 लाख साल ज़्यादा जिया! 🦷🌳 | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-29",
+  "slug": "deepest-volcano",
+  "title": "समुद्र के 6 किलोमीटर नीचे फटा ज्वालामुखी! 🌋🌊 Mariana Trench की खोज | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-29",
+  "slug": "spacex-million-sats",
+  "title": "SpaceX को 10 लाख सैटेलाइट की मंज़ूरी! 🛰️🤖 अंतरिक्ष में AI डेटा सेंटर | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-30",
+  "slug": "moon-nuclear-reactor",
+  "title": "चाँद पर न्यूक्लियर बिजलीघर! ⚛️🌙 NASA का 2030 प्लान | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-11-30",
+  "slug": "cygnus-xl-ng25",
+  "title": "स्पेस स्टेशन के लिए 5 टन सामान लेकर उड़ा Cygnus XL! 🚀📦 | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-12-01",
+  "slug": "riemann-ai-proof",
+  "title": "गणित की सबसे बड़ी पहेली हल? 🧮🤖 Riemann Hypothesis और AI | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-12-01",
+  "slug": "blackhole-was-star",
+  "title": "जिसे ब्लैक होल समझा, वो निकला तेज़ घूमता तारा! ⭐🌀 | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-12-02",
+  "slug": "gaia-dr4-black-holes",
+  "title": "Gaia ने ढूँढे 23 नए छुपे ब्लैक होल! 🕳️✨ आकाशगंगा का सबसे बड़ा नक्शा | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-12-02",
+  "slug": "most-distant-quasar",
+  "title": "ब्रह्मांड का सबसे दूर का क्वेसर मिला! 🌌💥 Big Bang के 63 करोड़ साल बाद | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-12-03",
+  "slug": "europa-clipper-flyby",
+  "title": "NASA का यान धरती के पास से गुज़रा, अब जुपिटर की ओर! 🚀🪐 Europa Clipper | 3D Gyaan",
+  "url": null
+ },
+ {
+  "date": "2026-12-03",
+  "slug": "tardigrade-secret",
+  "title": "सूखकर भी ज़िंदा रहने वाला जीव! 🐻💧 टार्डिग्रेड का राज़ खुला | 3D Gyaan",
+  "url": null
+ }
+]

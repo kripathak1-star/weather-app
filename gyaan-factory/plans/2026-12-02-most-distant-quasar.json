@@ -1,0 +1,245 @@
+{
+ "title": "ब्रह्मांड का सबसे दूर का क्वेसर मिला! 🌌💥 Big Bang के 63 करोड़ साल बाद | 3D Gyaan",
+ "caption_keywords": [
+  "quasar",
+  "euclid",
+  "webb",
+  "black hole",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "सबसे दूर का",
+  "line2": "क्वेसर! 🌌",
+  "badge": "🔭 EUCLID"
+ },
+ "meta": {
+  "categoryId": "28",
+  "tags": [
+   "quasar",
+   "euclid",
+   "james webb",
+   "most distant quasar",
+   "supermassive black hole",
+   "astronomy hindi",
+   "3d gyaan"
+  ],
+  "description": "Euclid टेलीस्कोप के डेटा से वैज्ञानिकों को अब तक का सबसे दूर का क्वेसर मिला, जो Big Bang के सिर्फ़ करीब 63 करोड़ साल बाद का है। इसके अंदर सूरज से करीब 36 करोड़ गुना भारी ब्लैक होल है! 🌌 सब 3D में।\n\nSources:\n- CBS News (AP): https://www.cbsnews.com/news/quasar-farthest-oldest-found/\n- The Daily Galaxy: https://dailygalaxy.com/2026/12/record-breaking-quasar-discovered/\n- Nature World News: https://www.natureworldnews.com/articles/74043/20261124/euclid-webb-confirm-most-distant-quasar-yet-630-million-years-after-big-bang.htm\n\nAI-generated narration & visuals.\n#Quasar #Euclid #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, वैज्ञानिकों ने ब्रह्मांड का अब तक का सबसे दूर का क्वेसर ढूँढ लिया है!",
+   "caption": "Bhai, vaigyanikon ne brahmaand ka ab tak ka sabse door ka quasar dhoondh liya hai!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigtext",
+     "text": "सबसे दूर! 🌌",
+     "show": 0.3
+    },
+    {
+     "kind": "stamp",
+     "text": "RECORD 🥇",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "रिकॉर्ड तोड़ क्वेसर। चलो समझते हैं!",
+   "caption": "Record tod quasar. Chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "QUASAR",
+     "vs": "💥",
+     "c": "RECORD"
+    }
+   ]
+  },
+  {
+   "voice": "क्वेसर एक गैलेक्सी का बहुत चमकीला केंद्र होता है, जहाँ एक विशाल ब्लैक होल गैस निगल रहा होता है।",
+   "caption": "Quasar ek galaxy ka bahut chamkeela kendra hota hai, jahaan ek vishaal black hole gas nigal raha hota hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "क्वेसर क्या? 💡"
+    },
+    {
+     "kind": "stk",
+     "text": "🕳️ + 🔥 gas = quasar",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "इसका नाम है J पंद्रह सौ चार, और ये Euclid टेलीस्कोप के डेटा में मिला।",
+   "caption": "Iska naam hai J1504, aur ye Euclid telescope ke data mein mila.",
+   "shots": [
+    {
+     "type": "planet",
+     "body": "telescope"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "किसने ढूँढा? 🔭"
+    },
+    {
+     "kind": "stk",
+     "text": "🔭 Euclid · J1504+6252",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "इसकी रोशनी तब की है, जब ब्रह्मांड बस करीब तिरसठ करोड़ साल का था!",
+   "caption": "Iski roshni tab ki hai, jab brahmaand bas kareeb tirsath crore saal ka tha!",
+   "shots": [
+    {
+     "type": "bars",
+     "items": [
+      {
+       "label": "BIG BANG → QUASAR",
+       "value": 0.63
+      },
+      {
+       "label": "BIG BANG → NOW",
+       "value": 13.8
+      }
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कितना पुराना? ⏳"
+    },
+    {
+     "kind": "stamp",
+     "text": "~63 करोड़ साल",
+     "color": "red",
+     "f": 0.6,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "Webb और Hubble ने इसकी पुष्टि की। इसके अंदर का ब्लैक होल सूरज से करीब छत्तीस करोड़ गुना भारी है।",
+   "caption": "Webb aur Hubble ne iski pushti ki. Iske andar ka black hole sooraj se kareeb chhattees crore guna bhaari hai.",
+   "shots": [
+    {
+     "type": "planet",
+     "body": "telescope"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कितना भारी? ⚖️"
+    },
+    {
+     "kind": "stk",
+     "text": "~36 करोड़ × सूरज",
+     "f": 0.4,
+     "color": "r"
+    }
+   ]
+  },
+  {
+   "voice": "बड़ा सवाल ये है कि इतना बड़ा ब्लैक होल इतनी जल्दी कैसे बन गया? वैज्ञानिक अभी इसका जवाब ढूँढ रहे हैं।",
+   "caption": "Bada sawaal ye hai ki itna bada black hole itni jaldi kaise ban gaya? Vaigyanik abhi iska jawaab dhoondh rahe hain.",
+   "shots": [
+    {
+     "type": "globeWide",
+     "spin": true,
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "रहस्य ❓"
+    },
+    {
+     "kind": "stk",
+     "text": "🤔 इतनी जल्दी कैसे?",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "भारत भी बड़े टेलीस्कोप प्रोजेक्ट्स में हिस्सा ले रहा है, ताकि ऐसे सवालों के जवाब मिल सकें।",
+   "caption": "Bharat bhi bade telescope projects mein hissa le raha hai, taaki aise sawaalon ke jawaab mil sakein.",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 22,
+     "lon": 79,
+     "dist": 1.4,
+     "cities": true
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "भारत 🇮🇳"
+    },
+    {
+     "kind": "stk",
+     "text": "🔭 बड़े टेलीस्कोप",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "ब्रह्मांड का कौन सा रहस्य तुम सुलझाना चाहोगे? कमेंट करो, और थ्री डी ज्ञान को सब्सक्राइब करो!",
+   "caption": "Brahmaand ka kaun sa rahasya tum suljhaana chahoge? Comment karo, aur 3D Gyaan ko subscribe karo!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "कौन सा रहस्य सुलझाओगे?",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: CBS/AP, Daily Galaxy"
+    }
+   ]
+  }
+ ]
+}
