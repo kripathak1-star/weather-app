@@ -1,0 +1,248 @@
+{
+ "title": "बादलों के पार देखने वाले सैटेलाइट लॉन्च! 🛰️📡 SpaceX रडार मिशन | 3D Gyaan",
+ "caption_keywords": [
+  "spacex",
+  "radar",
+  "satellite",
+  "iceye",
+  "mda",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "बादलों के",
+  "line2": "पार देखो! 📡",
+  "badge": "🚀 SPACEX"
+ },
+ "meta": {
+  "categoryId": "28",
+  "tags": [
+   "spacex",
+   "falcon 9",
+   "radar satellite",
+   "sar",
+   "iceye",
+   "mda chorus",
+   "space news hindi",
+   "3d gyaan"
+  ],
+  "description": "SpaceX के Falcon 9 ने 4 दिसंबर को कनाडा की MDA और फ़िनलैंड की ICEYE के रडार सैटेलाइट लॉन्च किए, जो बादल और अंधेरे में भी धरती देख सकते हैं! 🛰️📡 साथ में एक रहस्यमयी सैटेलाइट भी गया। सब 3D में।\n\nSources:\n- Space.com: https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video\n- SpaceQ: https://spaceq.ca/mda-chorus-radar-satellites-launch-falcon-9/\n- The News: https://www.thenews.com.pk/latest/1426379-spacex-falcon-9-lifts-off-four-radar-satellites-and-one-mystery-spacecraft-into-orbit\n\nAI-generated narration & visuals.\n#SpaceX #Radar #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, ऐसे सैटेलाइट लॉन्च हुए हैं जो बादलों के पार और रात के अंधेरे में भी धरती देख सकते हैं!",
+   "caption": "Bhai, aise satellite launch hue hain jo baadlon ke paar aur raat ke andhere mein bhi dharti dekh sakte hain!",
+   "shots": [
+    {
+     "type": "rocket",
+     "lat": 28.56,
+     "lon": -80.58
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigtext",
+     "text": "बादलों के पार 📡",
+     "show": 0.3
+    },
+    {
+     "kind": "stamp",
+     "text": "SPACEX 🚀",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "रडार सैटेलाइट का कमाल। चलो समझते हैं!",
+   "caption": "Radar satellite ka kamaal. Chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "RADAR",
+     "vs": "📡",
+     "c": "EARTH"
+    }
+   ]
+  },
+  {
+   "voice": "चार दिसंबर को SpaceX का Falcon 9 फ्लोरिडा के केप कैनावेरल से उड़ा।",
+   "caption": "Chaar December ko SpaceX ka Falcon 9 Florida ke Cape Canaveral se uda.",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 28.56,
+     "lon": -80.58,
+     "dist": 0.9,
+     "pins": [
+      {
+       "lat": 28.56,
+       "lon": -80.58,
+       "label": "Cape Canaveral",
+       "color": "red"
+      }
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कब? 📅"
+    },
+    {
+     "kind": "stk",
+     "text": "📅 4 Dec · Florida",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "इसमें कनाडा की कंपनी MDA और फ़िनलैंड की ICEYE के रडार सैटेलाइट थे।",
+   "caption": "Ismein Canada ki company MDA aur Finland ki ICEYE ke radar satellite the.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hero"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "किसके? 🛰️"
+    },
+    {
+     "kind": "stk",
+     "text": "🇨🇦 MDA + 🇫🇮 ICEYE",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "रडार सैटेलाइट अपनी तरंगें भेजकर तस्वीर बनाते हैं, इसलिए बादल या अंधेरा इन्हें नहीं रोक पाता।",
+   "caption": "Radar satellite apni tarangen bhejkar tasveer banaate hain, isliye baadal ya andhera inhe nahin rok paata.",
+   "shots": [
+    {
+     "type": "globeWide",
+     "spin": true,
+     "sats": true
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कैसे? 📡"
+    },
+    {
+     "kind": "stamp",
+     "text": "बादल? कोई बात नहीं!",
+     "color": "green",
+     "f": 0.6,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "इस उड़ान में एक पाँचवाँ सैटेलाइट भी था, जिसका नाम रोज़ है, पर उसका काम अभी बताया नहीं गया।",
+   "caption": "Is udaan mein ek paanchvaan satellite bhi tha, jiska naam Rose hai, par uska kaam abhi bataaya nahin gaya.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "swarm"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "रहस्य! ❓"
+    },
+    {
+     "kind": "stk",
+     "text": "🌹 'Rose' · mystery",
+     "f": 0.4,
+     "color": "r"
+    }
+   ]
+  },
+  {
+   "voice": "रॉकेट का पहला हिस्सा पंद्रहवीं बार उड़ा और वापस लौट आया!",
+   "caption": "Rocket ka pehla hissa pandrahvi baar uda aur waapas laut aaya!",
+   "shots": [
+    {
+     "type": "rocket",
+     "lat": 28.5,
+     "lon": -80.5
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कमाल ♻️"
+    },
+    {
+     "kind": "stk",
+     "text": "♻️ 15th flight",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "भारत के पास भी ISRO के रडार सैटेलाइट हैं, जो बाढ़ और खेती पर नज़र रखने में मदद करते हैं।",
+   "caption": "Bharat ke paas bhi ISRO ke radar satellite hain, jo baadh aur kheti par nazar rakhne mein madad karte hain.",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 22,
+     "lon": 79,
+     "dist": 1.4,
+     "cities": true
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "भारत 🇮🇳"
+    },
+    {
+     "kind": "stk",
+     "text": "📡 ISRO radar sats",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "रडार सैटेलाइट से और क्या देख सकते हैं? कमेंट करो, और थ्री डी ज्ञान को सब्सक्राइब करो!",
+   "caption": "Radar satellite se aur kya dekh sakte hain? Comment karo, aur 3D Gyaan ko subscribe karo!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "रडार से और क्या दिखेगा?",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: Space.com, SpaceQ"
+    }
+   ]
+  }
+ ]
+}
