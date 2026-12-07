@@ -1,0 +1,215 @@
+{
+ "title": "10 लाख गुना तेज़ तरीके से मिला नया पल्सर! ⭐🔄 | 3D Gyaan",
+ "caption_keywords": [
+  "pulsar",
+  "nasa",
+  "fermi",
+  "space",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "नया पल्सर",
+  "line2": "261 चक्कर/सेकंड! ⭐",
+  "badge": "🚀 SPACE"
+ },
+ "meta": {
+  "categoryId": "28",
+  "tags": [
+   "pulsar",
+   "nasa fermi",
+   "neutron star",
+   "space news hindi",
+   "astronomy",
+   "3d gyaan"
+  ],
+  "description": "वैज्ञानिकों ने NASA के Fermi टेलीस्कोप के 15 साल के मुफ़्त डेटा में एक नए तरीके से छुपा पल्सर ढूँढा। ये तारा एक सेकंड में 261 बार घूमता है! ⭐ सब 3D में।\n\nSources:\n- NASA Science: https://science.nasa.gov/open-science/fermi-data-pulsar-discovery/\n- Universe Today: https://www.universetoday.com/\n- Lifeboat (summary): https://lifeboat.com/blog/2026/11/nasa-science-data-powers-new-method-to-discover-hard-to-find-pulsars\n\nAI-generated narration & visuals.\n#Space #Pulsar #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, एक नए तरीके से वैज्ञानिकों ने एक छुपा हुआ घूमता तारा ढूँढ निकाला!",
+   "caption": "Bhai, ek naye tareeke se vaigyaanikon ne ek chhupa hua ghoomta taara dhoondh nikaala!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigtext",
+     "text": "नया पल्सर ⭐",
+     "show": 0.3
+    },
+    {
+     "kind": "stamp",
+     "text": "NASA DATA 📡",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "पल्सर क्या होता है? चलो समझते हैं!",
+   "caption": "Pulsar kya hota hai? Chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "PULSAR",
+     "vs": "🔄",
+     "c": "HUNT"
+    }
+   ]
+  },
+  {
+   "voice": "पल्सर एक मरे हुए तारे का बचा हुआ बहुत भारी हिस्सा है, जो लट्टू की तरह तेज़ी से घूमता है।",
+   "caption": "Pulsar ek mare hue taare ka bacha hua bahut bhaari hissa hai, jo lattoo ki tarah tezi se ghoomta hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "पल्सर = ? 🤔"
+    },
+    {
+     "kind": "stk",
+     "text": "⭐ Neutron Star",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "ये नया पल्सर एक सेकंड में दो सौ इकसठ बार घूमता है!",
+   "caption": "Ye naya pulsar ek second mein do sau iksath baar ghoomta hai!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कितना तेज़? 🌀"
+    },
+    {
+     "kind": "stamp",
+     "text": "261 / सेकंड!",
+     "color": "green",
+     "f": 0.7,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "इसे NASA के फ़र्मी टेलीस्कोप के पंद्रह साल के डेटा में ढूँढा गया, जो सबके लिए मुफ़्त है।",
+   "caption": "Ise NASA ke Fermi telescope ke pandrah saal ke data mein dhoondha gaya, jo sabke liye muft hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "डेटा 📡"
+    },
+    {
+     "kind": "stk",
+     "text": "🛰️ Fermi · 15 साल",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "NASA के मुताबिक, कोड तोड़ने वाले गणित से बना ये तरीका पहले से करीब दस लाख गुना तेज़ है। एक आम कंप्यूटर पर करीब दस घंटे लगे!",
+   "caption": "NASA ke mutaabik, code todne waale ganit se bana ye tareeka pehle se kareeb das laakh guna tez hai. Ek aam computer par kareeb das ghante lage!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कमाल 🔐"
+    },
+    {
+     "kind": "stk",
+     "text": "⚡ ~10 लाख गुना तेज़",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "इसका मतलब, मुफ़्त डेटा से कोई भी स्टूडेंट भी बड़ी खोज कर सकता है!",
+   "caption": "Iska matlab, muft data se koi bhi student bhi badi khoj kar sakta hai!",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 22,
+     "lon": 79,
+     "dist": 1.4,
+     "cities": true
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "भारत 🇮🇳"
+    },
+    {
+     "kind": "stk",
+     "text": "🎓 तुम भी!",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "तुम्हें अंतरिक्ष की कौन सी चीज़ सबसे अजीब लगती है? कमेंट करो, और थ्री डी ज्ञान को सब्सक्राइब करो!",
+   "caption": "Tumhe antariksh ki kaun si cheez sabse ajeeb lagti hai? Comment karo, aur 3D Gyaan ko subscribe karo!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "सबसे अजीब चीज़?",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: NASA, Universe Today"
+    }
+   ]
+  }
+ ]
+}
