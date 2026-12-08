@@ -1,0 +1,249 @@
+{
+ "title": "चाँद के नीचे छुपी 4 विशाल सुरंगें? 🌕🕳️ | 3D Gyaan",
+ "caption_keywords": [
+  "moon",
+  "lava tube",
+  "grail",
+  "nasa",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "चाँद के नीचे",
+  "line2": "4 सुरंगें? 🕳️",
+  "badge": "🌕 SPACE"
+ },
+ "meta": {
+  "categoryId": "28",
+  "tags": [
+   "moon",
+   "lava tubes",
+   "grail",
+   "nasa",
+   "moon base",
+   "space news hindi",
+   "3d gyaan"
+  ],
+  "description": "NASA के GRAIL मिशन के गुरुत्व (gravity) डेटा से वैज्ञानिकों को चाँद की सतह के नीचे 4 संभावित लावा सुरंगों के संकेत मिले हैं — जो भविष्य में अंतरिक्ष यात्रियों का घर बन सकती हैं! अभी ये पक्का नहीं है। 🌕🕳️ सब 3D में।\n\nSources:\n- Newsweek: https://newsweek.com/scientists-find-evidence-of-4-huge-hidden-tunnels-on-the-moon-12797948\n- EarthSky: https://earthsky.org/space/huge-new-lava-tubes-on-the-moon-grail-gravity-data/\n- GadgetReview: https://www.gadgetreview.com/gravity-data-reveals-four-candidate-lava-tubes-beneath-the-moon\n\nAI-generated narration & visuals.\n#Moon #Space #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, चाँद की ज़मीन के नीचे चार बड़ी सुरंगें छुपी हो सकती हैं!",
+   "caption": "Bhai, chaand ki zameen ke neeche chaar badi surangen chhupi ho sakti hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigtext",
+     "text": "4 सुरंगें? 🕳️",
+     "show": 0.3
+    },
+    {
+     "kind": "stamp",
+     "text": "MOON 🌕",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "ये कैसे पता चला? चलो समझते हैं!",
+   "caption": "Ye kaise pata chala? Chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "MOON",
+     "vs": "🕳️",
+     "c": "TUNNELS"
+    }
+   ]
+  },
+  {
+   "voice": "अमेरिका की यूनिवर्सिटी ऑफ़ इलिनॉय शिकागो के वैज्ञानिकों ने NASA के ग्रेल मिशन का गुरुत्व डेटा देखा।",
+   "caption": "America ki University of Illinois Chicago ke vaigyaanikon ne NASA ke GRAIL mission ka gravity data dekha.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कैसे? 🛰️"
+    },
+    {
+     "kind": "stk",
+     "text": "📡 GRAIL gravity data",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "जहाँ नीचे खाली जगह होती है, वहाँ गुरुत्व थोड़ा कम मिलता है। ऐसे चार जगह संकेत मिले।",
+   "caption": "Jahaan neeche khaali jagah hoti hai, wahaan gravity thoda kam milta hai. Aise chaar jagah sanket mile.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "संकेत 🔍"
+    },
+    {
+     "kind": "stk",
+     "text": "⬇️ कम gravity = खाली जगह?",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "ये सुरंगें सतह से करीब सौ मीटर नीचे हैं, और शायद एक किलोमीटर से भी ज़्यादा चौड़ी!",
+   "caption": "Ye surangen satah se kareeb sau metre neeche hain, aur shaayad ek kilometre se bhi zyaada chaudi!",
+   "shots": [
+    {
+     "type": "bars",
+     "items": [
+      {
+       "label": "GEHRAAI ~100 m",
+       "value": 100
+      },
+      {
+       "label": "CHAUDAAI 1000+ m",
+       "value": 1000
+      }
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कितनी बड़ी? 📏"
+    },
+    {
+     "kind": "stamp",
+     "text": "1 km+ चौड़ी!",
+     "color": "green",
+     "f": 0.7,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "ऐसी लावा सुरंगें करोड़ों साल पहले बहते लावा से बनती हैं। मोटी चट्टान अंतरिक्ष यात्रियों को रेडिएशन से बचा सकती है।",
+   "caption": "Aisi lava surangen karodon saal pehle behte lava se banti hain. Moti chattaan antariksh yaatriyon ko radiation se bacha sakti hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "क्यों ज़रूरी? 🧑‍🚀"
+    },
+    {
+     "kind": "stk",
+     "text": "🛡️ Radiation से बचाव",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "पर ध्यान रहे, अभी ये पक्का नहीं है। इन्हें सच में देखने के लिए आगे और मिशन चाहिए।",
+   "caption": "Par dhyaan rahe, abhi ye pakka nahin hai. Inhe sach mein dekhne ke liye aage aur mission chahiye.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "पक्का? 🤔"
+    },
+    {
+     "kind": "stamp",
+     "text": "अभी उम्मीदवार",
+     "color": "gold",
+     "f": 0.7,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "भारत का चंद्रयान भी चाँद के राज़ खोल रहा है!",
+   "caption": "Bharat ka Chandrayaan bhi chaand ke raaz khol raha hai!",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 22,
+     "lon": 79,
+     "dist": 1.4,
+     "cities": true
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "भारत 🇮🇳"
+    },
+    {
+     "kind": "stk",
+     "text": "🚀 चंद्रयान",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "क्या तुम चाँद की सुरंग में रहना चाहोगे? कमेंट करो, और थ्री डी ज्ञान को सब्सक्राइब करो!",
+   "caption": "Kya tum chaand ki surang mein rehna chahoge? Comment karo, aur 3D Gyaan ko subscribe karo!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "चाँद पर रहोगे?",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: Newsweek, EarthSky"
+    }
+   ]
+  }
+ ]
+}
