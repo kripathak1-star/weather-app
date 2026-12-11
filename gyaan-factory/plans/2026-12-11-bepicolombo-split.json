@@ -1,0 +1,235 @@
+{
+ "title": "बुध के पास एक यान के हुए दो! 🪐✂️ | 3D Gyaan",
+ "caption_keywords": [
+  "bepicolombo",
+  "mercury",
+  "esa",
+  "jaxa",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "बुध के पास",
+  "line2": "1 यान के हुए 2! ✂️",
+  "badge": "🪐 SPACE"
+ },
+ "meta": {
+  "categoryId": "28",
+  "tags": [
+   "bepicolombo",
+   "mercury",
+   "esa",
+   "jaxa",
+   "mio",
+   "space news hindi",
+   "3d gyaan"
+  ],
+  "description": "यूरोप (ESA) और जापान (JAXA) का BepiColombo यान बुध ग्रह के पास पहुँचकर दो हिस्सों में बँट गया! अब दो अलग यान बुध की जाँच करेंगे। 🪐✂️ सब 3D में।\n\nSources:\n- ESA: https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury\n- ESA: https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december\n- Universe Magazine: https://universemagazine.com/en/bepicolombo-probes-successfully-separated-in-mercurys-orbit\n- SpacePolicyOnline: https://spacepolicyonline.com/events/esa-update-on-bepicolombo-after-mpo-mio-separation-dec-10-2026-darmstadt-germany-400-am-est-1000-am-cet/\n\nAI-generated narration & visuals.\n#Space #Mercury #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, बुध ग्रह के पास एक यान टूटकर दो यान बन गया! और ये प्लान के मुताबिक हुआ!",
+   "caption": "Bhai, Budh grah ke paas ek yaan tootkar do yaan ban gaya! Aur ye plan ke mutaabik hua!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigtext",
+     "text": "1 ➜ 2 ✂️",
+     "show": 0.3
+    },
+    {
+     "kind": "stamp",
+     "text": "MERCURY 🪐",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "ये पूरी कहानी क्या है? चलो समझते हैं!",
+   "caption": "Ye poori kahaani kya hai? Chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "ESA",
+     "vs": "🤝",
+     "c": "JAXA"
+    }
+   ]
+  },
+  {
+   "voice": "इस मिशन का नाम है बेपीकोलंबो। इसे यूरोप और जापान ने मिलकर बनाया है।",
+   "caption": "Is mission ka naam hai BepiColombo. Ise Europe aur Japan ne milkar banaaya hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "BepiColombo 🛰️"
+    },
+    {
+     "kind": "stk",
+     "text": "🇪🇺 + 🇯🇵",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "यह दो हज़ार अठारह में लॉन्च हुआ था, और सालों का सफ़र तय करके बुध तक पहुँचा।",
+   "caption": "Yeh do hazaar athaarah mein launch hua tha, aur saalon ka safar tay karke Budh tak pahuncha.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "2018 🚀"
+    },
+    {
+     "kind": "stk",
+     "text": "☀️ बुध तक सफ़र",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "नौ दिसंबर की रात, बुध की सतह से करीब आठ हज़ार आठ सौ किलोमीटर ऊपर, दोनों हिस्से अलग हो गए।",
+   "caption": "Nau December ki raat, Budh ki satah se kareeb 8,800 kilometre upar, dono hisse alag ho gaye.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "9 दिसंबर ✂️"
+    },
+    {
+     "kind": "stk",
+     "text": "📏 ~8,800 km ऊपर",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "एक है यूरोप का MPO, और दूसरा है जापान का मियो।",
+   "caption": "Ek hai Europe ka MPO, aur doosra hai Japan ka Mio.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "MPO 🇪🇺 · Mio 🇯🇵"
+    },
+    {
+     "kind": "stk",
+     "text": "🛰️🛰️ दो यान",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "ESA के मुताबिक दोनों यान ठीक हैं और पृथ्वी से बात कर रहे हैं।",
+   "caption": "ESA ke mutaabik dono yaan theek hain aur Prithvi se baat kar rahe hain.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "सब ठीक ✅"
+    },
+    {
+     "kind": "stk",
+     "text": "📡 संपर्क जारी",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "अब MPO धीरे-धीरे बुध के और करीब जाएगा, ताकि उसकी सतह की जाँच कर सके।",
+   "caption": "Ab MPO dheere-dheere Budh ke aur kareeb jaayega, taaki uski satah ki jaanch kar sake.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "आगे? 🔭"
+    },
+    {
+     "kind": "stk",
+     "text": "🪐 और करीब",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "क्या तुम्हें पता था कि बुध सूरज के सबसे पास वाला ग्रह है? कमेंट करो, और थ्री डी ज्ञान को सब्सक्राइब करो!",
+   "caption": "Kya tumhe pata tha ki Budh Sooraj ke sabse paas waala grah hai? Comment karo, aur 3D Gyaan ko subscribe karo!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "पता था?",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: ESA, Universe Magazine, SpacePolicyOnline"
+    }
+   ]
+  }
+ ]
+}
