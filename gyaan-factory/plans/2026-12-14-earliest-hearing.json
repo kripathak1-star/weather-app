@@ -1,0 +1,211 @@
+{
+ "title": "27 करोड़ साल पुरानी खोपड़ी ने खोला सुनने का राज़! 👂🦎 | 3D Gyaan",
+ "caption_keywords": [
+  "fossil",
+  "hearing",
+  "smithsonian",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "27 करोड़ साल पहले",
+  "line2": "सुनने का सबूत! 👂",
+  "badge": "🦎 FOSSIL"
+ },
+ "meta": {
+  "categoryId": "28",
+  "tags": [
+   "fossil",
+   "araeoscelis",
+   "hearing",
+   "smithsonian",
+   "paleontology",
+   "science news hindi",
+   "3d gyaan"
+  ],
+  "description": "अमेरिका के Smithsonian म्यूज़ियम के वैज्ञानिकों ने करीब 27 करोड़ साल पुरानी एक खोपड़ी में ज़मीन के जानवरों के हवा से आवाज़ सुनने का अब तक का सबसे पुराना सबूत ढूँढा! 👂🦎 सब 3D में।\n\nSources:\n- Phys.org: https://phys.org/news/2026-12-million-year-skull-earliest-fossil.html\n- Earth.com: https://www.earth.com/animals/smithsonian-drawer-fossil-skull-earliest-airborne-hearing/\n- RealClearScience: https://www.realclearscience.com/2026/12/14/earliest_fossil_evidence_of_airborne_hearing_among_land_animals_1226086.html\n\nAI-generated narration & visuals.\n#Science #Fossil #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, करीब सत्ताईस करोड़ साल पुरानी एक खोपड़ी ने बताया कि ज़मीन के जानवरों ने हवा में आवाज़ सुनना कब शुरू किया!",
+   "caption": "Bhai, kareeb sattaais crore saal puraani ek khopdi ne bataaya ki zameen ke jaanwaron ne hawa mein awaaz sunna kab shuru kiya!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigtext",
+     "text": "सुनने का राज़ 👂",
+     "show": 0.3
+    },
+    {
+     "kind": "stamp",
+     "text": "FOSSIL 🦎",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "ये पूरी कहानी क्या है? चलो समझते हैं!",
+   "caption": "Ye poori kahaani kya hai? Chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "खोपड़ी",
+     "vs": "👂",
+     "c": "आवाज़"
+    }
+   ]
+  },
+  {
+   "voice": "यह खोपड़ी उन्नीस सौ नवासी में अमेरिका के टेक्सस में मिली थी, और सालों तक म्यूज़ियम में रखी रही।",
+   "caption": "Yeh khopdi 1989 mein America ke Texas mein mili thi, aur saalon tak museum mein rakhi rahi.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "1989 🇺🇸"
+    },
+    {
+     "kind": "stk",
+     "text": "🏛️ म्यूज़ियम में बंद",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "यह अरायोसेलिस नाम के एक छोटे, छिपकली जैसे जानवर की है।",
+   "caption": "Yeh Araeoscelis naam ke ek chhote, chhipkali jaise jaanwar ki hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "Araeoscelis 🦎"
+    },
+    {
+     "kind": "stk",
+     "text": "छिपकली जैसा",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "Smithsonian के वैज्ञानिकों ने इसे माइक्रो सीटी स्कैन से अंदर तक देखा।",
+   "caption": "Smithsonian ke vaigyanikon ne ise micro CT scan se andar tak dekha.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "CT स्कैन 🔬"
+    },
+    {
+     "kind": "stk",
+     "text": "अंदर का नक्शा",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "कान की एक हड्डी खोपड़ी से पूरी तरह जुड़ी नहीं थी। यानी वो हवा की आवाज़ पकड़ सकती थी!",
+   "caption": "Kaan ki ek haddi khopdi se poori tarah judi nahi thi. Yaani wo hawa ki awaaz pakad sakti thi!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कान की हड्डी 👂"
+    },
+    {
+     "kind": "stk",
+     "text": "🔊 हवा की आवाज़",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "वैज्ञानिकों के मुताबिक यह खोज रेप्टाइल वाले कान की शुरुआत को करीब ढाई करोड़ साल पीछे ले जाती है।",
+   "caption": "Vaigyanikon ke mutaabik yeh khoj reptile waale kaan ki shuruaat ko kareeb dhaai crore saal peeche le jaati hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "~2.5 करोड़ साल ⏪"
+    },
+    {
+     "kind": "stk",
+     "text": "पहले से भी पहले",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "सोचो, अगर जानवर सुन न पाते तो दुनिया कैसी होती? कमेंट करो, और थ्री डी ज्ञान को सब्सक्राइब करो!",
+   "caption": "Socho, agar jaanwar sun na paate to duniya kaisi hoti? Comment karo, aur 3D Gyaan ko subscribe karo!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "बिना आवाज़ की दुनिया?",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: Phys.org, Earth.com, RealClearScience"
+    }
+   ]
+  }
+ ]
+}
