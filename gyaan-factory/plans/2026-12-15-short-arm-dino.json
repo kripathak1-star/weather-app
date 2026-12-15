@@ -1,0 +1,211 @@
+{
+ "title": "घोड़े जितना डायनासोर, पर छोटे-छोटे हाथ! 🦖💪 | 3D Gyaan",
+ "caption_keywords": [
+  "dinosaur",
+  "mongolia",
+  "fossil",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "नया डायनासोर",
+  "line2": "छोटे-छोटे हाथ! 🦖",
+  "badge": "🦴 FOSSIL"
+ },
+ "meta": {
+  "categoryId": "28",
+  "tags": [
+   "dinosaur",
+   "new species",
+   "mongolia",
+   "vividavenatrix",
+   "troodontid",
+   "science news hindi",
+   "3d gyaan"
+  ],
+  "description": "मंगोलिया में मिला एक नया डायनासोर, घोड़े जितना बड़ा पर हाथ बहुत छोटे! और इसके पंजे आज भी बहुत अच्छी हालत में हैं। 🦖 सब 3D में।\n\nSources:\n- Sci.News: https://www.sci.news/paleontology/vividavenatrix-pandonyx-15264.html\n- Popular Science: https://www.popsci.com/science/new-dinosaur-short-arms/\n- Sanford Herald: https://www.sanfordherald.com/news/national/new-dinosaur-species-with-unexpectedly-short-arms-discovered/article_6bea47b5-ba98-517e-b86d-edcc099fbbf0.html\n\nAI-generated narration & visuals.\n#Dinosaur #Science #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, मंगोलिया में एक नया डायनासोर मिला है, घोड़े जितना बड़ा, पर हाथ छोटे-छोटे!",
+   "caption": "Bhai, Mongolia mein ek naya dinosaur mila hai, ghode jitna bada, par haath chhote-chhote!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigtext",
+     "text": "नया डायनासोर 🦖",
+     "show": 0.3
+    },
+    {
+     "kind": "stamp",
+     "text": "MONGOLIA 🇲🇳",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "ये पूरी कहानी क्या है? चलो समझते हैं!",
+   "caption": "Ye poori kahaani kya hai? Chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "बड़ा शरीर",
+     "vs": "🦖",
+     "c": "छोटे हाथ"
+    }
+   ]
+  },
+  {
+   "voice": "इसका नाम रखा गया है विविडावेनाट्रिक्स। यह पक्षियों जैसे शिकारी डायनासोरों के परिवार का है।",
+   "caption": "Iska naam rakha gaya hai Vividavenatrix. Yeh pakshiyon jaise shikaari dinosauron ke parivaar ka hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "Vividavenatrix 🦴"
+    },
+    {
+     "kind": "stk",
+     "text": "🐦 पक्षी जैसा शिकारी",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "इसका कंकाल दो हज़ार दो में मंगोलिया के रेगिस्तान में मिला था।",
+   "caption": "Iska kankaal 2002 mein Mongolia ke registaan mein mila tha.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "2002 ⛏️"
+    },
+    {
+     "kind": "stk",
+     "text": "🏜️ मंगोलिया",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "वैज्ञानिकों के मुताबिक यह शिकारी डायनासोर के सबसे पूरे कंकालों में से एक है।",
+   "caption": "Vaigyanikon ke mutaabik yeh shikaari dinosaur ke sabse poore kankaalon mein se ek hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "लगभग पूरा 💀"
+    },
+    {
+     "kind": "stk",
+     "text": "✨ बेहद ख़ास",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "और इसके पंजों का बाहरी खोल भी बचा हुआ है, जो आमतौर पर नहीं मिलता!",
+   "caption": "Aur iske panjon ka baahari khol bhi bacha hua hai, jo aamtaur par nahi milta!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "पंजे 🦅"
+    },
+    {
+     "kind": "stk",
+     "text": "😮 खोल बचा",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "सबसे बड़ी बात, छोटे हाथ अलग-अलग डायनासोरों में कई बार अलग-अलग बने, सिर्फ़ टी रेक्स में नहीं!",
+   "caption": "Sabse badi baat, chhote haath alag-alag dinosauron mein kai baar alag-alag bane, sirf T. rex mein nahi!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कई बार 🔁"
+    },
+    {
+     "kind": "stk",
+     "text": "🦖 सिर्फ़ T. rex नहीं",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "डायनासोर के छोटे हाथ किस काम आते होंगे? कमेंट करो, और थ्री डी ज्ञान को सब्सक्राइब करो!",
+   "caption": "Dinosaur ke chhote haath kis kaam aate honge? Comment karo, aur 3D Gyaan ko subscribe karo!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "छोटे हाथ क्यों?",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: Sci.News, PopSci, AP"
+    }
+   ]
+  }
+ ]
+}
