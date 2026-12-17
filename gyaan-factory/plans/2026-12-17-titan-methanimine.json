@@ -1,0 +1,210 @@
+{
+ "title": "शनि के चाँद टाइटन पर मिला ज़िंदगी का एक कदम! 🪐🧪 | 3D Gyaan",
+ "caption_keywords": [
+  "titan",
+  "saturn",
+  "alma",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "टाइटन पर",
+  "line2": "नया अणु मिला! 🧪",
+  "badge": "🔭 ALMA"
+ },
+ "meta": {
+  "categoryId": "28",
+  "tags": [
+   "titan",
+   "saturn moon",
+   "methanimine",
+   "alma",
+   "space news hindi",
+   "3d gyaan"
+  ],
+  "description": "शनि के चाँद टाइटन की हवा में पहली बार पक्के तौर पर मेथेनिमीन नाम का अणु मिला, जो अमीनो एसिड बनने की राह का एक कदम हो सकता है! 🪐 सब 3D में।\n\nSources:\n- NRAO: https://public.nrao.edu/news/stepping-stone-to-amino-acids-discovered-on-titan/\n- ALMA Observatory: https://www.almaobservatory.org/en/press-releases/alma-detects-a-molecule-linked-to-prebiotic-chemistry-in-titans-atmosphere/\n- Phys.org: https://phys.org/news/2026-12-stone-amino-acids-titan.html\n\nAI-generated narration & visuals.\n#Titan #Space #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, शनि के चाँद टाइटन की हवा में एक ऐसा अणु मिला है जो ज़िंदगी की कहानी से जुड़ा हो सकता है!",
+   "caption": "Bhai, Shani ke chaand Titan ki hawa mein ek aisa anu mila hai jo zindagi ki kahaani se juda ho sakta hai!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigtext",
+     "text": "टाइटन 🪐",
+     "show": 0.3
+    },
+    {
+     "kind": "stamp",
+     "text": "SATURN'S MOON",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "ये क्या है? चलो समझते हैं!",
+   "caption": "Ye kya hai? Chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "टाइटन",
+     "vs": "🧪",
+     "c": "मेथेनिमीन"
+    }
+   ]
+  },
+  {
+   "voice": "चिली की ALMA दूरबीन से वैज्ञानिकों ने टाइटन की हवा में मेथेनिमीन ढूँढा।",
+   "caption": "Chile ki ALMA doorbeen se scientists ne Titan ki hawa mein methanimine dhoondha.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "ALMA 🔭"
+    },
+    {
+     "kind": "stk",
+     "text": "📡 रेडियो दूरबीन",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "कैसिनी यान को पहले इसके इशारे मिले थे, पर पक्का सबूत पहली बार मिला है।",
+   "caption": "Cassini yaan ko pehle iske ishaare mile the, par pakka saboot pehli baar mila hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "पहली बार ✅"
+    },
+    {
+     "kind": "stk",
+     "text": "🛰️ Cassini: सिर्फ़ इशारे",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "हर अणु रेडियो तरंगों में अपना फिंगरप्रिंट छोड़ता है, और तीनों लाइनें मेथेनिमीन से मिलीं।",
+   "caption": "Har anu radio tarangon mein apna fingerprint chhodta hai, aur teeno lines methanimine se mileen.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "3 लाइनें 🧬"
+    },
+    {
+     "kind": "stk",
+     "text": "🔍 फिंगरप्रिंट मैच",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "यह अणु ग्लाइसीन और एडेनिन जैसे ज़िंदगी के ज़रूरी अणुओं की तरफ़ एक कदम हो सकता है।",
+   "caption": "Yeh anu glycine aur adenine jaise zindagi ke zaroori anuon ki taraf ek kadam ho sakta hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "ग्लाइसीन · एडेनिन"
+    },
+    {
+     "kind": "stk",
+     "text": "🧪 ज़िंदगी के ईंट",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "पर ध्यान रहे, इसका मतलब यह नहीं कि टाइटन पर ज़िंदगी है!",
+   "caption": "Par dhyaan rahe, iska matlab yeh nahi ki Titan par zindagi hai!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "ज़िंदगी? ❌"
+    },
+    {
+     "kind": "stk",
+     "text": "⚠️ अभी कोई सबूत नहीं",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "तुम्हें क्या लगता है, टाइटन पर कभी ज़िंदगी मिलेगी? कमेंट में बताओ!",
+   "caption": "Tumhe kya lagta hai, Titan par kabhi zindagi milegi? Comment mein batao!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "टाइटन पर ज़िंदगी मिलेगी? 🤔",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: NRAO, ALMA, Phys.org"
+    }
+   ]
+  }
+ ]
+}
