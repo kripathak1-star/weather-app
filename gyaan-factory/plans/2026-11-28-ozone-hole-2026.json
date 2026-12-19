@@ -1,0 +1,266 @@
+{
+ "title": "अंटार्कटिका के ऊपर ओज़ोन छेद 48 साल में 7वाँ सबसे बड़ा! 🌍🛡️ NASA रिपोर्ट | 3D Gyaan",
+ "caption_keywords": [
+  "ozone",
+  "antarctica",
+  "nasa",
+  "noaa",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "ओज़ोन छेद",
+  "line2": "बड़ा हुआ! 🛡️",
+  "badge": "🌍 NASA"
+ },
+ "meta": {
+  "categoryId": "28",
+  "tags": [
+   "ozone hole",
+   "ozone layer",
+   "antarctica",
+   "nasa",
+   "noaa",
+   "copernicus",
+   "climate hindi",
+   "3d gyaan"
+  ],
+  "description": "NASA और NOAA के मुताबिक 2026 का अंटार्कटिक ओज़ोन छेद 48 साल में सातवाँ सबसे बड़ा रहा। फिर भी ओज़ोन परत 2070 के दशक तक ठीक होने की राह पर है। सब 3D में।\n\nSources:\n- NASA: https://science.nasa.gov/earth/2026-ozone-hole/\n- ABC7 News: https://abc7news.com/story/ozone-hole-2026-is-largest-decade-long-term-recovery-remains-track-report/20015972/\n- DLR: https://www.dlr.de/en/eoc/latest/news/2026/ozone-hole-2026-one-of-the-largest-in-years\n- Copernicus (via Down To Earth): https://www.downtoearth.org.in/climate-change/ozone-hole-reaches-notable-threshold-early-again-as-area-increases-above-average-in-2026-copernicus\n\nAI-generated narration & visuals.\n#Ozone #NASA #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, धरती की ढाल में इस साल बड़ा छेद दिखा! अंटार्कटिका के ऊपर ओज़ोन छेद अड़तालीस साल में सातवाँ सबसे बड़ा रहा।",
+   "caption": "Bhai, dharti ki dhaal mein is saal bada chhed dikha! Antarctica ke upar ozone chhed adtaalees saal mein saatvaan sabse bada raha.",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": -80,
+     "lon": 0,
+     "dist": 1.6
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigcount",
+     "value": 7,
+     "suffix": "वाँ",
+     "label": "48 साल में सबसे बड़ा"
+    },
+    {
+     "kind": "stamp",
+     "text": "NASA 🛰️",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "ओज़ोन छेद की पूरी कहानी, चलो समझते हैं!",
+   "caption": "Ozone chhed ki poori kahaani, chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "OZONE",
+     "vs": "🛡️",
+     "c": "HOLE"
+    }
+   ]
+  },
+  {
+   "voice": "ओज़ोन परत सूरज की खतरनाक अल्ट्रावायलेट किरणों से हमें बचाती है।",
+   "caption": "Ozone parat sooraj ki khatarnaak ultraviolet kirnon se humein bachaati hai.",
+   "shots": [
+    {
+     "type": "globeWide",
+     "spin": true,
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "ओज़ोन क्या? 🛡️"
+    },
+    {
+     "kind": "stk",
+     "text": "☀️ UV से बचाव",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "NASA और NOAA के मुताबिक, अठारह सितंबर को ये छेद सबसे बड़ा था, रिकॉर्ड छेद का करीब नब्बे प्रतिशत।",
+   "caption": "NASA aur NOAA ke mutaabik, atthaarah September ko ye chhed sabse bada tha, record chhed ka kareeb nabbe pratishat.",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": -85,
+     "lon": 60,
+     "dist": 1.2,
+     "pins": [
+      {
+       "lat": -90,
+       "lon": 0,
+       "label": "South Pole",
+       "color": "red"
+      }
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कितना बड़ा? 📏"
+    },
+    {
+     "kind": "stk",
+     "text": "📅 18 Sept · peak",
+     "f": 0.3,
+     "color": "r"
+    },
+    {
+     "kind": "stk",
+     "text": "~90% of record",
+     "f": 0.65,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "वजह थी एक बहुत ताकतवर ध्रुवीय भंवर, यानी पोलर वोर्टेक्स, जिसने वहाँ की हवा को बहुत ठंडा रखा।",
+   "caption": "Wajah thi ek bahut taakatwar dhruveey bhanwar, yaani polar vortex, jisne wahaan ki hawa ko bahut thanda rakha.",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": -70,
+     "lon": 120,
+     "dist": 1.8
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "क्यों? 🌀"
+    },
+    {
+     "kind": "stk",
+     "text": "🌀 Polar vortex",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "पिछले साल यानी दो हज़ार पच्चीस में यही छेद काफ़ी छोटा था।",
+   "caption": "Pichhle saal yaani do hazaar pachchees mein yahi chhed kaafi chhota tha.",
+   "shots": [
+    {
+     "type": "bars",
+     "items": [
+      {
+       "label": "2025 · SMALL",
+       "value": 4
+      },
+      {
+       "label": "2026 · BIG",
+       "value": 9
+      }
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "पिछला साल? 📉"
+    },
+    {
+     "kind": "stk",
+     "text": "2025 छोटा · 2026 बड़ा",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "अच्छी खबर ये है कि वैज्ञानिकों के मुताबिक ओज़ोन परत दो हज़ार सत्तर के दशक तक ठीक होने की राह पर है।",
+   "caption": "Achhi khabar ye hai ki vaigyanikon ke mutaabik ozone parat do hazaar sattar ke dashak tak theek hone ki raah par hai.",
+   "shots": [
+    {
+     "type": "globeWide",
+     "spin": true,
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "अच्छी खबर ✅"
+    },
+    {
+     "kind": "stamp",
+     "text": "2070s तक ठीक 🌱",
+     "color": "green",
+     "f": 0.6,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "ये मुमकिन हुआ क्योंकि दुनिया ने मॉन्ट्रियल समझौते से ओज़ोन खराब करने वाले केमिकल्स पर रोक लगाई। भारत भी इसका हिस्सा है।",
+   "caption": "Ye mumkin hua kyonki duniya ne Montreal samjhaute se ozone kharaab karne waale chemicals par rok lagaayi. Bharat bhi iska hissa hai.",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 22,
+     "lon": 79,
+     "dist": 1.4,
+     "cities": true
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "भारत 🇮🇳"
+    },
+    {
+     "kind": "stk",
+     "text": "📜 Montreal Protocol",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "क्या तुम्हें पता था कि ओज़ोन परत हमें बचाती है? कमेंट करो, और थ्री डी ज्ञान को सब्सक्राइब करो!",
+   "caption": "Kya tumhe pata tha ki ozone parat humein bachaati hai? Comment karo, aur 3D Gyaan ko subscribe karo!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "ओज़ोन के बारे में पता था?",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: NASA, NOAA, DLR, Copernicus"
+    }
+   ]
+  }
+ ]
+}

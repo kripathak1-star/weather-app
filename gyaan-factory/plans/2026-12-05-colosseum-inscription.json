@@ -1,0 +1,257 @@
+{
+ "title": "कोलोसियम की 'भूतिया लिखावट' का नया राज़! 🏛️🔍 | 3D Gyaan",
+ "caption_keywords": [
+  "colosseum",
+  "rome",
+  "inscription",
+  "history",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "कोलोसियम का",
+  "line2": "छिपा नाम! 🏛️",
+  "badge": "🔍 HISTORY"
+ },
+ "meta": {
+  "categoryId": "27",
+  "tags": [
+   "colosseum",
+   "rome",
+   "ghost inscription",
+   "domitian",
+   "laser scan",
+   "history hindi",
+   "3d gyaan"
+  ],
+  "description": "रोम के कोलोसियम पर कभी कांसे के अक्षरों में एक लिखावट थी, जो अब सिर्फ़ छेदों के रूप में बची है। लेज़र स्कैन से वैज्ञानिकों का नया अनुमान है कि इसमें सम्राट डोमिशियन का नाम था! 🏛️🔍 सब 3D में।\n\nSources:\n- Phys.org: https://phys.org/news/2026-12-colosseum-laser-scans-lost-inscription.html\n- Gizmodo: https://gizmodo.com/historians-thought-the-colosseums-ghost-inscription-credited-war-plunder-they-may-be-wrong-2000848172\n- Archaeology Magazine: https://archaeologymag.com/2026/12/ghost-inscription-in-the-colosseum-domitian/\n\nAI-generated narration & visuals.\n#Colosseum #History #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, रोम के कोलोसियम पर एक 'भूतिया लिखावट' है, और अब उसका नया मतलब निकला है!",
+   "caption": "Bhai, Rome ke Colosseum par ek 'bhootiya likhaavat' hai, aur ab uska naya matlab nikla hai!",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 41.89,
+     "lon": 12.49,
+     "dist": 1.2,
+     "pins": [
+      {
+       "lat": 41.89,
+       "lon": 12.49,
+       "label": "Colosseum, Rome",
+       "color": "red"
+      }
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigtext",
+     "text": "भूतिया लिखावट 👻",
+     "show": 0.3
+    },
+    {
+     "kind": "stamp",
+     "text": "ROME 🏛️",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "कोलोसियम का छिपा नाम। चलो समझते हैं!",
+   "caption": "Colosseum ka chhipa naam. Chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "COLOSSEUM",
+     "vs": "🔍",
+     "c": "SECRET"
+    }
+   ]
+  },
+  {
+   "voice": "कोलोसियम पर कभी कांसे के अक्षर लगे थे। अक्षर तो गायब हो गए, पर उन्हें लगाने के छेद आज भी बचे हैं।",
+   "caption": "Colosseum par kabhi kaanse ke akshar lage the. Akshar to gaayab ho gaye, par unhe lagaane ke chhed aaj bhi bache hain.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "क्या है? 🕳️"
+    },
+    {
+     "kind": "stk",
+     "text": "🕳️ सिर्फ़ छेद बचे",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "उन्नीस सौ पंचानवे में एक विद्वान ने इन छेदों से अंदाज़ा लगाया था कि इसमें सम्राट टाइटस का नाम था।",
+   "caption": "Unnees sau pachaanve mein ek vidvaan ne in chhedon se andaaza lagaaya tha ki ismein samraat Titus ka naam tha.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "पुराना अनुमान 📜"
+    },
+    {
+     "kind": "stk",
+     "text": "1995 · Titus?",
+     "f": 0.4,
+     "color": "r"
+    }
+   ]
+  },
+  {
+   "voice": "अब ब्रिटेन की वॉरिक यूनिवर्सिटी के वैज्ञानिकों ने लेज़र से इन छेदों को बहुत बारीकी से स्कैन किया।",
+   "caption": "Ab Britain ki Warwick University ke vaigyanikon ne laser se in chhedon ko bahut baareeki se scan kiya.",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 52.38,
+     "lon": -1.56,
+     "dist": 1.3,
+     "pins": [
+      {
+       "lat": 52.38,
+       "lon": -1.56,
+       "label": "Warwick",
+       "color": "green"
+      }
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "नई जाँच 🔬"
+    },
+    {
+     "kind": "stk",
+     "text": "🔦 Laser scan",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "उनका नया अनुमान है कि लिखावट में सम्राट डोमिशियन का नाम था, जिसने कोलोसियम का काम पूरा करवाया।",
+   "caption": "Unka naya anumaan hai ki likhaavat mein samraat Domitian ka naam tha, jisne Colosseum ka kaam poora karvaaya.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "नया अनुमान 💡"
+    },
+    {
+     "kind": "stamp",
+     "text": "Domitian?",
+     "color": "green",
+     "f": 0.6,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "पर वैज्ञानिक खुद कहते हैं कि इसे पक्का साबित नहीं किया जा सकता। ये सिर्फ़ एक मज़बूत अनुमान है।",
+   "caption": "Par vaigyanik khud kehte hain ki ise pakka saabit nahin kiya ja sakta. Ye sirf ek mazboot anumaan hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "सावधानी ⚠️"
+    },
+    {
+     "kind": "stk",
+     "text": "🔍 पक्का नहीं",
+     "f": 0.4,
+     "color": "r"
+    }
+   ]
+  },
+  {
+   "voice": "भारत में भी पुरातत्व वाले ऐसे ही नए तरीकों से पुराने शिलालेख पढ़ रहे हैं। इतिहास अभी भी बदल रहा है!",
+   "caption": "Bharat mein bhi puraatatva waale aise hi naye tareekon se puraane shilaalekh padh rahe hain. Itihaas abhi bhi badal raha hai!",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 22,
+     "lon": 79,
+     "dist": 1.4,
+     "cities": true
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "भारत 🇮🇳"
+    },
+    {
+     "kind": "stk",
+     "text": "📜 पुराने शिलालेख",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "तुम्हें कौन सी ऐतिहासिक जगह सबसे ज़्यादा पसंद है? कमेंट करो, और थ्री डी ज्ञान को सब्सक्राइब करो!",
+   "caption": "Tumhe kaun si aitihaasik jagah sabse zyaada pasand hai? Comment karo, aur 3D Gyaan ko subscribe karo!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "पसंदीदा ऐतिहासिक जगह?",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: Phys.org, Gizmodo, Archaeology Mag"
+    }
+   ]
+  }
+ ]
+}

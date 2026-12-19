@@ -1,0 +1,231 @@
+{
+ "title": "वेलोसिरैप्टर एक नहीं, कई प्रजातियाँ थीं! 🦖 | 3D Gyaan",
+ "caption_keywords": [
+  "velociraptor",
+  "dinosaur",
+  "mongolia",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "वेलोसिरैप्टर",
+  "line2": "एक नहीं, कई! 🦖",
+  "badge": "🦴 DINO"
+ },
+ "meta": {
+  "categoryId": "28",
+  "tags": [
+   "velociraptor",
+   "dinosaur",
+   "paleontology",
+   "mongolia",
+   "amnh",
+   "science hindi",
+   "3d gyaan"
+  ],
+  "description": "जुरासिक पार्क वाला मशहूर डायनासोर वेलोसिरैप्टर! एक नई स्टडी कहती है कि जिन जीवाश्मों को एक ही प्रजाति माना जाता था, वो असल में चार अलग-अलग जानवर थे — इनमें दो नई वेलोसिरैप्टर प्रजातियाँ और एक नया रिश्तेदार शामिल है। 🦖 सब 3D में।\n\nSources:\n- National Geographic: https://www.nationalgeographic.com/science/article/velociraptor-mongoliensis-four-species\n- American Museum of Natural History: https://www.amnh.org/about/press-center/velociraptor-species-multiple\n\nAI-generated narration & visuals.\n#Dinosaur #Velociraptor #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, मशहूर डायनासोर वेलोसिरैप्टर असल में एक नहीं, कई प्रजातियाँ था!",
+   "caption": "Bhai, mashhoor dinosaur Velociraptor asal mein ek nahin, kai prajaatiyaan tha!",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 44,
+     "lon": 103,
+     "dist": 1.2,
+     "pins": [
+      {
+       "lat": 44,
+       "lon": 103,
+       "label": "Gobi, Mongolia",
+       "color": "red"
+      }
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigtext",
+     "text": "एक नहीं, कई 🦖",
+     "show": 0.3
+    },
+    {
+     "kind": "stamp",
+     "text": "RAPTOR 🦴",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "ये कैसे पता चला? चलो समझते हैं!",
+   "caption": "Ye kaise pata chala? Chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "VELOCI",
+     "vs": "🦖",
+     "c": "RAPTOR"
+    }
+   ]
+  },
+  {
+   "voice": "वेलोसिरैप्टर के जीवाश्म मंगोलिया के गोबी रेगिस्तान से मिले हैं। अब तक ज़्यादातर को एक ही प्रजाति माना जाता था।",
+   "caption": "Velociraptor ke jeevaashm Mongolia ke Gobi registaan se mile hain. Ab tak zyaadatar ko ek hi prajaati maana jaata tha.",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 44,
+     "lon": 103,
+     "dist": 0.7,
+     "pins": [
+      {
+       "lat": 44,
+       "lon": 103,
+       "label": "Gobi Desert",
+       "color": "red"
+      }
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कहाँ? 📍"
+    },
+    {
+     "kind": "stk",
+     "text": "🏜️ गोबी रेगिस्तान",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "अमेरिकन म्यूज़ियम ऑफ़ नेचुरल हिस्ट्री की टीम ने खोपड़ी की उन बनावटों को देखा जो बचपन से नहीं बदलतीं।",
+   "caption": "American Museum of Natural History ki team ne khopdi ki un banaawaton ko dekha jo bachpan se nahin badaltin.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कैसे? 🔬"
+    },
+    {
+     "kind": "stk",
+     "text": "💀 खोपड़ी का अध्ययन",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "नतीजा: ये जीवाश्म चार अलग जानवरों के निकले, जिनमें दो नई वेलोसिरैप्टर प्रजातियाँ और एक नया रिश्तेदार है।",
+   "caption": "Nateeja: ye jeevaashm chaar alag jaanwaron ke nikle, jinmein do nayi Velociraptor prajaatiyaan aur ek naya rishtedaar hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "नतीजा 📊"
+    },
+    {
+     "kind": "stamp",
+     "text": "4 जानवर!",
+     "color": "green",
+     "f": 0.7,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "एक नई प्रजाति का नाम गाल्तूल है, जिसका मंगोलियाई में मतलब है ज्वालामुखी!",
+   "caption": "Ek nayi prajaati ka naam Galtuul hai, jiska Mongolian mein matlab hai jwaalaamukhi!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "नाम 🌋"
+    },
+    {
+     "kind": "stk",
+     "text": "🌋 V. galtuul",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "दूसरे वैज्ञानिक इसे लेकर उत्साहित हैं, पर सावधान भी। वो इस तरीके को और जाँचना चाहते हैं।",
+   "caption": "Doosre vaigyaanik ise lekar utsaahit hain, par saavdhaan bhi. Wo is tareeke ko aur jaanchna chahte hain.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "पक्का? 🤔"
+    },
+    {
+     "kind": "stk",
+     "text": "🔍 और जाँच बाकी",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "तुम्हारा पसंदीदा डायनासोर कौन सा है? कमेंट करो, और थ्री डी ज्ञान को सब्सक्राइब करो!",
+   "caption": "Tumhara pasandeeda dinosaur kaun sa hai? Comment karo, aur 3D Gyaan ko subscribe karo!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "पसंदीदा डायनासोर?",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: NatGeo, AMNH"
+    }
+   ]
+  }
+ ]
+}

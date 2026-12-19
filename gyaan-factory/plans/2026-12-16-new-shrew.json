@@ -1,0 +1,211 @@
+{
+ "title": "88 साल बाद अमेरिका में मिला नया जानवर! 🐭🏔️ | 3D Gyaan",
+ "caption_keywords": [
+  "shrew",
+  "colorado",
+  "mammal",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "88 साल बाद",
+  "line2": "नया जानवर मिला! 🐭",
+  "badge": "🔬 NEW SPECIES"
+ },
+ "meta": {
+  "categoryId": "28",
+  "tags": [
+   "new species",
+   "shrew",
+   "colorado",
+   "sorex miipuvuchi",
+   "new mammal",
+   "science news hindi",
+   "3d gyaan"
+  ],
+  "description": "अमेरिका के कोलोराडो के पहाड़ों में एक नई छोटी सी छछूंदर (shrew) मिली है, 1938 के बाद अमेरिका का पहला नया ज़मीनी स्तनधारी! 🐭 सब 3D में।\n\nSources:\n- Newswise (CU Boulder): https://www.newswise.com/articles/cu-scientists-discover-first-new-land-mammal-from-the-us-in-eight-decades\n- New Atlas: https://newatlas.com/biology/first-us-land-mammal/\n- Interesting Engineering: https://interestingengineering.com/science/us-finds-new-land-mammal-in-80-years\n- Scientific American: https://scientificamerican.com/article/scientists-discover-first-new-u-s-land-mammal-in-eight-decades\n\nAI-generated narration & visuals.\n#NewSpecies #Science #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, अमेरिका में अठासी साल बाद एक बिल्कुल नया ज़मीनी जानवर मिला है!",
+   "caption": "Bhai, America mein 88 saal baad ek bilkul naya zameeni jaanwar mila hai!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigtext",
+     "text": "नया जानवर 🐭",
+     "show": 0.3
+    },
+    {
+     "kind": "stamp",
+     "text": "COLORADO 🇺🇸",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "ये कौन सा जानवर है? चलो समझते हैं!",
+   "caption": "Ye kaun sa jaanwar hai? Chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "1938",
+     "vs": "➡️",
+     "c": "2026"
+    }
+   ]
+  },
+  {
+   "voice": "यह एक छोटी सी छछूंदर है, जिसे अंग्रेज़ी में श्रू कहते हैं। इसका नाम है सोरेक्स मीपुवुची।",
+   "caption": "Yeh ek chhoti si chhachhundar hai, jise English mein shrew kehte hain. Iska naam hai Sorex miipuvuchi.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "Sorex miipuvuchi 🐭"
+    },
+    {
+     "kind": "stk",
+     "text": "🔬 नई प्रजाति",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "यह कोलोराडो के सैन ह्वान पहाड़ों में मिली, सात हज़ार छह सौ से आठ हज़ार पाँच सौ फ़ीट की ऊँचाई पर।",
+   "caption": "Yeh Colorado ke San Juan pahaadon mein mili, 7,600 se 8,500 feet ki oonchaai par.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "San Juan ⛰️"
+    },
+    {
+     "kind": "stk",
+     "text": "📏 7,600–8,500 ft",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "नाम यूट भाषा के शब्द से आया है, जिसका मतलब है छोटा।",
+   "caption": "Naam Ute bhasha ke shabd se aaya hai, jiska matlab hai chhota.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "Miipʉvʉchi"
+    },
+    {
+     "kind": "stk",
+     "text": "💬 मतलब: छोटा",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "वैज्ञानिकों ने DNA और खोपड़ी के 3D स्कैन से साबित किया कि यह कोलोराडो की बाकी ग्यारह छछूंदरों से अलग है।",
+   "caption": "Scientists ne DNA aur khopdi ke 3D scan se saabit kiya ki yeh Colorado ki baaki 11 chhachhundaron se alag hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "DNA + 3D स्कैन 🧬"
+    },
+    {
+     "kind": "stk",
+     "text": "✅ 11 से अलग",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "अब तक इसके सिर्फ़ नौ जानवर मिले हैं, सिर्फ़ दो जगहों पर!",
+   "caption": "Ab tak iske sirf 9 jaanwar mile hain, sirf 2 jagahon par!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "सिर्फ़ 9 🐭"
+    },
+    {
+     "kind": "stk",
+     "text": "📍 2 जगह",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "तुम्हें क्या लगता है, धरती पर अभी और कितने जानवर छुपे हैं? कमेंट में बताओ!",
+   "caption": "Tumhe kya lagta hai, dharti par abhi aur kitne jaanwar chhupe hain? Comment mein batao!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "और कितने जानवर छुपे हैं? 🤔",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: CU Boulder, New Atlas, Interesting Eng., SciAm"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "scenes": [
+  {
+   "voice": "अभी इसरो के पास दो लॉन्च पैड हैं। दो हज़ार उनतीस तक होंगे चार!",
+   "caption": "Abhi ISRO ke paas do launch pad hain. 2029 tak honge chaar!",
+   "title": "2 → 4 LAUNCH PADS"
+  },
+  {
+   "voice": "तीसरा पैड श्रीहरिकोटा में ही बनेगा, और चौथा तमिलनाडु के कुलसेकरपट्टिनम में।",
+   "caption": "Teesra pad Sriharikota mein hi banega, aur chautha Tamil Nadu ke Kulasekarapattinam mein.",
+   "title": "NEW PADS ON THE MAP"
+  },
+  {
+   "voice": "कुलसेकरपट्टिनम का नया स्पेसपोर्ट छोटे SSLV रॉकेट्स के लिए होगा।",
+   "caption": "Kulasekarapattinam ka naya spaceport chhote SSLV rockets ke liye hoga.",
+   "title": "KULASEKARAPATTINAM SPACEPORT"
+  },
+  {
+   "voice": "तीसरा पैड अगली पीढ़ी के भारी रॉकेट्स और गगनयान जैसे मिशन को मदद देगा।",
+   "caption": "Teesra pad agli peedhi ke bhaari rockets aur Gaganyaan jaise mission ko madad dega.",
+   "title": "GAGANYAAN"
+  },
+  {
+   "voice": "मतलब ज़्यादा लॉन्च, और चाँद तक के बड़े सपने!",
+   "caption": "Matlab zyaada launch, aur Chaand tak ke bade sapne!",
+   "title": "NEXT STOP: MOON"
+  },
+  {
+   "voice": "कैसा लगा? थ्री डी ज्ञान को फॉलो करो!",
+   "caption": "Kaisa laga? 3D Gyaan ko follow karo!",
+   "title": "FOLLOW 3D GYAAN"
+  }
+ ]
+}

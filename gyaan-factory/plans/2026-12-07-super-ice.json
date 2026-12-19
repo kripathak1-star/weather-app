@@ -1,0 +1,239 @@
+{
+ "title": "कंक्रीट जितनी मज़बूत बर्फ़ बना दी! 🧊💪 | 3D Gyaan",
+ "caption_keywords": [
+  "ice",
+  "concrete",
+  "material",
+  "science",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "सुपर बर्फ़",
+  "line2": "10 गुना मज़बूत! 🧊",
+  "badge": "💪 SCIENCE"
+ },
+ "meta": {
+  "categoryId": "28",
+  "tags": [
+   "super ice",
+   "biopykrete",
+   "pykrete",
+   "materials science",
+   "science hindi",
+   "3d gyaan"
+  ],
+  "description": "इज़राइल की हिब्रू यूनिवर्सिटी के वैज्ञानिकों ने बर्फ़ में पौधों से बने नैनो-रेशे और एक खास प्रोटीन मिलाकर ऐसी बर्फ़ बनाई जो आम बर्फ़ से करीब 10 गुना मज़बूत है! 🧊💪 सब 3D में।\n\nSources:\n- SciTechDaily: https://scitechdaily.com/scientists-create-super-ice-thats-10-times-stronger-and-rivals-concrete-in-strength/\n- Interesting Engineering: https://interestingengineering.com/innovation/super-ice-created-rivals-concrete-in-strength\n- TechSpot: https://techspot.com/news/114195-scientists-create-super-ice-10-times-stronger-than.html\n\nAI-generated narration & visuals.\n#Science #SuperIce #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, वैज्ञानिकों ने ऐसी बर्फ़ बनाई है जो दबाने पर लगभग कंक्रीट जितनी मज़बूत है!",
+   "caption": "Bhai, vaigyaanikon ne aisi barf banaayi hai jo dabaane par lagbhag concrete jitni mazboot hai!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigtext",
+     "text": "सुपर बर्फ़ 🧊",
+     "show": 0.3
+    },
+    {
+     "kind": "stamp",
+     "text": "10x 💪",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "बर्फ़ और कंक्रीट? चलो समझते हैं!",
+   "caption": "Barf aur concrete? Chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "ICE",
+     "vs": "💪",
+     "c": "CONCRETE"
+    }
+   ]
+  },
+  {
+   "voice": "ये काम इज़राइल की हिब्रू यूनिवर्सिटी ऑफ़ यरूशलम के वैज्ञानिकों ने किया।",
+   "caption": "Ye kaam Israel ki Hebrew University of Jerusalem ke vaigyaanikon ne kiya.",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 31.8,
+     "lon": 35.2,
+     "dist": 1.0,
+     "pins": [
+      {
+       "lat": 31.8,
+       "lon": 35.2,
+       "label": "Jerusalem",
+       "color": "red"
+      }
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कहाँ? 📍"
+    },
+    {
+     "kind": "stk",
+     "text": "🔬 लैब में",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "उन्होंने पानी में पौधों से बने बहुत बारीक सेल्यूलोज़ नैनो-रेशे और एक खास प्रोटीन मिलाकर जमा दिया।",
+   "caption": "Unhone paani mein paudhon se bane bahut baareek cellulose nano-reshe aur ek khaas protein milaakar jama diya.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कैसे? 🧪"
+    },
+    {
+     "kind": "stk",
+     "text": "🌿 Cellulose + 🧬 Protein",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "टेस्ट में ये आम बर्फ़ से करीब दस गुना ज़्यादा दबाव झेल पाई!",
+   "caption": "Test mein ye aam barf se kareeb das guna zyaada dabaav jhel paayi!",
+   "shots": [
+    {
+     "type": "bars",
+     "items": [
+      {
+       "label": "AAM BARF",
+       "value": 1
+      },
+      {
+       "label": "SUPER BARF",
+       "value": 10
+      }
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कितनी मज़बूत? 📊"
+    },
+    {
+     "kind": "stamp",
+     "text": "~10 गुना!",
+     "color": "green",
+     "f": 0.7,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "ये आइडिया दूसरे विश्व युद्ध के ज़माने की पाइक्रीट नाम की चीज़ से आया, जिसमें बर्फ़ में लकड़ी का बुरादा मिलाया जाता था।",
+   "caption": "Ye idea doosre vishwa yuddh ke zamaane ki Pykrete naam ki cheez se aaya, jismein barf mein lakdi ka buraada milaaya jaata tha.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "पुराना आइडिया 📜"
+    },
+    {
+     "kind": "stk",
+     "text": "🪵 Pykrete",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "अभी ये लैब में है। आगे देखना है कि बार-बार पिघलने और जमने पर ये कैसी रहती है। शायद ठंडी जगहों पर निर्माण में काम आए!",
+   "caption": "Abhi ye lab mein hai. Aage dekhna hai ki baar-baar pighalne aur jamne par ye kaisi rehti hai. Shaayad thandi jagahon par nirmaan mein kaam aaye!",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 34,
+     "lon": 77.5,
+     "dist": 1.3,
+     "pins": [
+      {
+       "lat": 34,
+       "lon": 77.5,
+       "label": "Ladakh",
+       "color": "red"
+      }
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "आगे? 🏔️"
+    },
+    {
+     "kind": "stk",
+     "text": "❄️ ठंडी जगहें",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "तुम सुपर बर्फ़ से क्या बनाओगे? कमेंट करो, और थ्री डी ज्ञान को सब्सक्राइब करो!",
+   "caption": "Tum super barf se kya banaoge? Comment karo, aur 3D Gyaan ko subscribe karo!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "सुपर बर्फ़ से क्या बनाओगे?",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: SciTechDaily, Interesting Eng., TechSpot"
+    }
+   ]
+  }
+ ]
+}

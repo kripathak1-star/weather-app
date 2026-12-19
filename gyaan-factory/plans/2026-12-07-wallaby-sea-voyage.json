@@ -1,0 +1,240 @@
+{
+ "title": "42,000 साल पहले इंसान समुद्र पार ले गए कंगारू जैसे जानवर! 🦘🌊 | 3D Gyaan",
+ "caption_keywords": [
+  "wallaby",
+  "indonesia",
+  "ice age",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "42,000 साल",
+  "line2": "समुद्री सफ़र! 🦘",
+  "badge": "🌊 HISTORY"
+ },
+ "meta": {
+  "categoryId": "27",
+  "tags": [
+   "wallaby",
+   "tanimbar",
+   "indonesia",
+   "ice age",
+   "archaeology",
+   "history hindi",
+   "3d gyaan"
+  ],
+  "description": "42,000 साल पहले इंसान ज़िंदा वॉलबी (छोटे कंगारू जैसे जानवर) को 100 किलोमीटर से ज़्यादा खुले समुद्र के पार इंडोनेशिया के एक द्वीप पर ले गए! 🦘🌊 सब 3D में।\n\nSources:\n- EurekAlert (ANU): https://www.eurekalert.org/news-releases/1154512\n- Live Science: https://livescience.com/archaeology/42-000-years-ago-humans-brought-wallabies-to-a-remote-indonesian-island-as-a-supply-of-fresh-meat-unearthed-bones-reveal\n- Scimex: https://www.scimex.org/newsfeed/wallabies-the-first-animals-humans-carried-across-the-sea-42-000-years-ago\n\nAI-generated narration & visuals.\n#Archaeology #IceAge #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, बयालीस हज़ार साल पहले इंसान ज़िंदा जानवरों को नाव में समुद्र पार ले गए थे!",
+   "caption": "Bhai, bayaalees hazaar saal pehle insaan zinda jaanwaron ko naav mein samudra paar le gaye the!",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": -7.5,
+     "lon": 131.5,
+     "dist": 1.2,
+     "pins": [
+      {
+       "lat": -7.5,
+       "lon": 131.5,
+       "label": "Tanimbar, Indonesia",
+       "color": "red"
+      }
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigtext",
+     "text": "42,000 साल 🦘",
+     "show": 0.3
+    },
+    {
+     "kind": "stamp",
+     "text": "SEA TRIP 🌊",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "कौन से जानवर? चलो समझते हैं!",
+   "caption": "Kaun se jaanwar? Chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "WALLABY",
+     "vs": "🌊",
+     "c": "VOYAGE"
+    }
+   ]
+  },
+  {
+   "voice": "ये थे वॉलबी, यानी छोटे कंगारू जैसे जानवर। इनकी हड्डियाँ इंडोनेशिया के तनिम्बार द्वीपों में मिलीं।",
+   "caption": "Ye the wallaby, yaani chhote kangaroo jaise jaanwar. Inki haddiyaan Indonesia ke Tanimbar dweepon mein milin.",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": -7.5,
+     "lon": 131.5,
+     "dist": 0.7,
+     "pins": [
+      {
+       "lat": -7.5,
+       "lon": 131.5,
+       "label": "Fordata Island",
+       "color": "red"
+      }
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कहाँ? 📍"
+    },
+    {
+     "kind": "stk",
+     "text": "🦴 900+ हड्डियाँ",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "ये वॉलबी वहाँ के नहीं थे, और उन तक पहुँचने के लिए सौ किलोमीटर से ज़्यादा खुला समुद्र पार करना पड़ता।",
+   "caption": "Ye wallaby wahaan ke nahin the, aur un tak pahunchne ke liye sau kilometre se zyaada khula samudra paar karna padta.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कैसे पहुँचे? 🤔"
+    },
+    {
+     "kind": "stk",
+     "text": "🌊 100+ km समुद्र",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "अब तक ऐसा सबसे पुराना सबूत इससे करीब बीस हज़ार साल नया था। ये रिकॉर्ड बहुत पीछे चला गया!",
+   "caption": "Ab tak aisa sabse puraana saboot isse kareeb bees hazaar saal naya tha. Ye record bahut peeche chala gaya!",
+   "shots": [
+    {
+     "type": "bars",
+     "items": [
+      {
+       "label": "PURANA RECORD",
+       "value": 22
+      },
+      {
+       "label": "NAYA · 42k saal",
+       "value": 42
+      }
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "रिकॉर्ड 📜"
+    },
+    {
+     "kind": "stamp",
+     "text": "20,000 साल पीछे!",
+     "color": "green",
+     "f": 0.7,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "वैज्ञानिकों का अंदाज़ा है कि शायद इन्हें ताज़े खाने के लिए ज़िंदा रखा गया। पर कुछ विशेषज्ञ कहते हैं कि तब समुद्र नीचा था, तो रास्ता छोटा रहा होगा।",
+   "caption": "Vaigyaanikon ka andaaza hai ki shaayad inhe taaze khaane ke liye zinda rakha gaya. Par kuch visheshagya kehte hain ki tab samudra neecha tha, to raasta chhota raha hoga.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "क्यों? 🍖"
+    },
+    {
+     "kind": "stk",
+     "text": "❓ अभी सवाल बाकी",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "सोचो, बिना नक्शे और इंजन के, उस ज़माने के इंसान कितने बहादुर नाविक थे!",
+   "caption": "Socho, bina naqshe aur engine ke, us zamaane ke insaan kitne bahaadur naavik the!",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": -5,
+     "lon": 125,
+     "dist": 1.5
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "वाह 🛶"
+    },
+    {
+     "kind": "stk",
+     "text": "🧭 Ice Age नाविक",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "तुम्हें क्या लगता है, वो इन्हें क्यों ले गए? कमेंट करो, और थ्री डी ज्ञान को सब्सक्राइब करो!",
+   "caption": "Tumhe kya lagta hai, wo inhe kyon le gaye? Comment karo, aur 3D Gyaan ko subscribe karo!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "क्यों ले गए होंगे?",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: ANU/EurekAlert, Live Science, Scimex"
+    }
+   ]
+  }
+ ]
+}

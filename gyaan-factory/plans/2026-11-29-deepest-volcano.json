@@ -1,0 +1,264 @@
+{
+ "title": "समुद्र के 6 किलोमीटर नीचे फटा ज्वालामुखी! 🌋🌊 Mariana Trench की खोज | 3D Gyaan",
+ "caption_keywords": [
+  "volcano",
+  "mariana",
+  "trench",
+  "ocean",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "6 KM नीचे",
+  "line2": "ज्वालामुखी! 🌋",
+  "badge": "🌊 DEEP SEA"
+ },
+ "meta": {
+  "categoryId": "28",
+  "tags": [
+   "mariana trench",
+   "deep sea volcano",
+   "explosive eruption",
+   "challenger deep",
+   "ocean science",
+   "geology hindi",
+   "3d gyaan"
+  ],
+  "description": "मारियाना ट्रेंच में वैज्ञानिकों को धरती के अब तक के सबसे गहरे विस्फोटक ज्वालामुखी के सबूत मिले, समुद्र में करीब 6 किलोमीटर नीचे! 🌋🌊 सब 3D में।\n\nSources:\n- Reuters (via The Globe and Mail): https://www.theglobeandmail.com/world/article-deepest-explosive-volcanic-eruption-pacific-ocean-mariana-trench-jason/\n- bdnews24: https://bdnews24.com/science/yha2oveijl\n- Baird Maritime: https://www.bairdmaritime.com/work-boat-world/research-environment-training/deepest-known-explosive-volcanic-eruption-found-in-pacific-abyss\n\nAI-generated narration & visuals.\n#MarianaTrench #Volcano #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, समुद्र में करीब छह किलोमीटर नीचे एक ज्वालामुखी फटा था, और वैज्ञानिकों को अब इसके सबूत मिले हैं!",
+   "caption": "Bhai, samudra mein kareeb chhah kilometre neeche ek jwaalaamukhi phata tha, aur vaigyanikon ko ab iske saboot mile hain!",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 11.3,
+     "lon": 142.2,
+     "dist": 1.4,
+     "pins": [
+      {
+       "lat": 11.3,
+       "lon": 142.2,
+       "label": "Mariana Trench",
+       "color": "red"
+      }
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigtext",
+     "text": "6 KM नीचे 🌋",
+     "show": 0.3
+    },
+    {
+     "kind": "stamp",
+     "text": "रिकॉर्ड! 🥇",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "धरती का सबसे गहरा विस्फोटक ज्वालामुखी। चलो समझते हैं!",
+   "caption": "Dharti ka sabse gehra visphotak jwaalaamukhi. Chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "DEEP",
+     "vs": "🌋",
+     "c": "VOLCANO"
+    }
+   ]
+  },
+  {
+   "voice": "ये जगह है प्रशांत महासागर की मारियाना ट्रेंच, दुनिया की सबसे गहरी खाई, चैलेंजर डीप के पास।",
+   "caption": "Ye jagah hai Prashaant Mahaasaagar ki Mariana Trench, duniya ki sabse gehri khaai, Challenger Deep ke paas.",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 11.3,
+     "lon": 142.2,
+     "dist": 0.7,
+     "pins": [
+      {
+       "lat": 11.3,
+       "lon": 142.2,
+       "label": "Challenger Deep",
+       "color": "red"
+      }
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कहाँ? 📍"
+    },
+    {
+     "kind": "stk",
+     "text": "🌊 Mariana Trench",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "वैज्ञानिकों ने जेसन नाम का रिमोट से चलने वाला रोबोट नीचे भेजा, जिसने वहाँ से पत्थर इकट्ठा किए।",
+   "caption": "Vaigyanikon ne Jason naam ka remote se chalne waala robot neeche bheja, jisne wahaan se patthar ikattha kiye.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "boatWide"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कैसे? 🤖"
+    },
+    {
+     "kind": "stk",
+     "text": "🤖 ROV Jason",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "ये पाइरोक्लास्टिक पत्थर और ज्वालामुखी कांच थे, जो सिर्फ़ विस्फोटक ज्वालामुखी से बनते हैं।",
+   "caption": "Ye pyroclastic patthar aur jwaalaamukhi kaanch the, jo sirf visphotak jwaalaamukhi se bante hain.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "boatClose"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "क्या मिला? 🪨"
+    },
+    {
+     "kind": "stk",
+     "text": "🪨 Volcanic glass",
+     "f": 0.4,
+     "color": "r"
+    }
+   ]
+  },
+  {
+   "voice": "हैरानी की बात ये है कि इतने गहरे पानी का भारी दबाव आमतौर पर ऐसे धमाके को रोक देता है। पहले पाँच किलोमीटर से नीचे ऐसा कभी नहीं दिखा था।",
+   "caption": "Hairaani ki baat ye hai ki itne gehre paani ka bhaari dabaav aamtaur par aise dhamaake ko rok deta hai. Pehle paanch kilometre se neeche aisa kabhi nahin dikha tha.",
+   "shots": [
+    {
+     "type": "bars",
+     "items": [
+      {
+       "label": "OLD RECORD · 5 KM",
+       "value": 5
+      },
+      {
+       "label": "NEW · ~6.5 KM",
+       "value": 6.5
+      }
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "क्यों खास? 😲"
+    },
+    {
+     "kind": "stamp",
+     "text": "पहली बार! 🥇",
+     "color": "red",
+     "f": 0.7,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "अभी ये पता नहीं कि ये पत्थर किस ज्वालामुखी से आए। वैज्ञानिक उसे ढूँढ रहे हैं।",
+   "caption": "Abhi ye pata nahin ki ye patthar kis jwaalaamukhi se aaye. Vaigyanik use dhoondh rahe hain.",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 13,
+     "lon": 144,
+     "dist": 1.1
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "अगला सवाल ❓"
+    },
+    {
+     "kind": "stk",
+     "text": "🔍 Volcano कहाँ?",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "मतलब हमारे समुद्र की गहराई में अभी भी कई राज़ छिपे हैं। भारत का समुद्रयान मिशन भी गहरे समुद्र में जाने की तैयारी कर रहा है।",
+   "caption": "Matlab hamaare samudra ki gehraai mein abhi bhi kai raaz chhipe hain. Bharat ka Samudrayaan mission bhi gehre samudra mein jaane ki taiyaari kar raha hai.",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 12,
+     "lon": 80,
+     "dist": 1.4,
+     "cities": true
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "भारत 🇮🇳"
+    },
+    {
+     "kind": "stk",
+     "text": "🌊 Samudrayaan",
+     "f": 0.5,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "तुम समुद्र की गहराई में जाना चाहोगे? कमेंट करो, और थ्री डी ज्ञान को सब्सक्राइब करो!",
+   "caption": "Tum samudra ki gehraai mein jaana chahoge? Comment karo, aur 3D Gyaan ko subscribe karo!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "गहरे समुद्र में जाओगे?",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: Reuters, Globe and Mail, bdnews24"
+    }
+   ]
+  }
+ ]
+}

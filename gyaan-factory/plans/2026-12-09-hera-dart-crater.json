@@ -1,0 +1,215 @@
+{
+ "title": "नासा ने एस्टेरॉयड पर जो गड्ढा बनाया, अब दिख गया! ☄️💥 | 3D Gyaan",
+ "caption_keywords": [
+  "hera",
+  "dart",
+  "asteroid",
+  "esa",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "एस्टेरॉयड पर",
+  "line2": "स्टेडियम जितना गड्ढा! ☄️",
+  "badge": "💥 SPACE"
+ },
+ "meta": {
+  "categoryId": "28",
+  "tags": [
+   "hera",
+   "dart",
+   "dimorphos",
+   "asteroid",
+   "esa",
+   "planetary defence",
+   "space news hindi",
+   "3d gyaan"
+  ],
+  "description": "2022 में NASA का DART यान जानबूझकर एस्टेरॉयड डाइमॉर्फस से टकराया था। अब यूरोप के Hera यान ने वहाँ पहुँचकर उस टक्कर से बना स्टेडियम जितना बड़ा गड्ढा देख लिया! ☄️💥 सब 3D में।\n\nSources:\n- DLR: https://www.dlr.de/en/latest/news/2026/asteroid-defence-hera-spacecraft-reaches-its-destination/heras-afc-camera-examines-the-dart-crater\n- Sci.News: https://sci.news/space/hera-crater-asteroid-moonlet-dimorphos-15224.html\n- Popular Science: https://popsci.com/science/dart-mission-hera-asteroid-photos\n\nAI-generated narration & visuals.\n#Space #Asteroid #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, जिस एस्टेरॉयड से NASA ने यान टकराया था, अब उसका गड्ढा दिख गया!",
+   "caption": "Bhai, jis asteroid se NASA ne yaan takraaya tha, ab uska gaddha dikh gaya!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigtext",
+     "text": "गड्ढा मिला 💥",
+     "show": 0.3
+    },
+    {
+     "kind": "stamp",
+     "text": "HERA ☄️",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "ये पूरी कहानी क्या है? चलो समझते हैं!",
+   "caption": "Ye poori kahaani kya hai? Chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "DART",
+     "vs": "💥",
+     "c": "HERA"
+    }
+   ]
+  },
+  {
+   "voice": "दो हज़ार बाईस में NASA का DART यान जानबूझकर डाइमॉर्फस नाम के छोटे एस्टेरॉयड से टकराया था।",
+   "caption": "Do hazaar baais mein NASA ka DART yaan jaanboojhkar Dimorphos naam ke chhote asteroid se takraaya tha.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "2022 🚀"
+    },
+    {
+     "kind": "stk",
+     "text": "🎯 जानबूझकर टक्कर",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "मकसद था देखना कि क्या हम खतरनाक एस्टेरॉयड का रास्ता बदल सकते हैं। और रास्ता बदल भी गया!",
+   "caption": "Maqsad tha dekhna ki kya hum khatarnaak asteroid ka raasta badal sakte hain. Aur raasta badal bhi gaya!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "क्यों? 🛡️"
+    },
+    {
+     "kind": "stk",
+     "text": "🌍 पृथ्वी की सुरक्षा",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "अब यूरोप के हेरा यान ने वहाँ पहुँचकर देखा कि टक्कर से स्टेडियम जितना बड़ा गड्ढा बना है।",
+   "caption": "Ab Europe ke Hera yaan ne wahaan pahunchkar dekha ki takkar se stadium jitna bada gaddha bana hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "क्या दिखा? 🔭"
+    },
+    {
+     "kind": "stamp",
+     "text": "स्टेडियम जितना!",
+     "color": "green",
+     "f": 0.7,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "वैज्ञानिक कहते हैं, एस्टेरॉयड में गड्ढा भी बना और उसका आकार भी बदल गया! आसपास सैकड़ों छोटे पत्थर भी घूमते दिखे।",
+   "caption": "Vaigyaanik kehte hain, asteroid mein gaddha bhi bana aur uska aakaar bhi badal gaya! Aaspaas saikdon chhote patthar bhi ghoomte dikhe.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "और? 🪨"
+    },
+    {
+     "kind": "stk",
+     "text": "🪨 सैकड़ों पत्थर",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "हेरा अगले कुछ महीनों तक इस एस्टेरॉयड का पूरा नक्शा बनाएगा।",
+   "caption": "Hera agle kuch maheenon tak is asteroid ka poora naqsha banaayega.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "आगे? 🗺️"
+    },
+    {
+     "kind": "stk",
+     "text": "🛰️ नक्शा बनेगा",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "क्या ऐसे मिशन पृथ्वी को बचा सकते हैं? कमेंट करो, और थ्री डी ज्ञान को सब्सक्राइब करो!",
+   "caption": "Kya aise mission Prithvi ko bacha sakte hain? Comment karo, aur 3D Gyaan ko subscribe karo!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "पृथ्वी बचेगी?",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: DLR, Sci.News, PopSci"
+    }
+   ]
+  }
+ ]
+}

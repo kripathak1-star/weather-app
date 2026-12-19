@@ -1,0 +1,210 @@
+{
+ "title": "24 दिन चुप रहने के बाद Voyager 1 फिर बोला! 🛰️📡 | 3D Gyaan",
+ "caption_keywords": [
+  "voyager",
+  "nasa",
+  "space",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "24 दिन बाद",
+  "line2": "Voyager 1 फिर बोला! 📡",
+  "badge": "🛰️ SPACE"
+ },
+ "meta": {
+  "categoryId": "28",
+  "tags": [
+   "voyager 1",
+   "nasa",
+   "voyager",
+   "interstellar",
+   "space news hindi",
+   "3d gyaan"
+  ],
+  "description": "इंसान का सबसे दूर गया यान Voyager 1 करीब 24 दिन चुप रहा। अब NASA ने उसे फिर से बात करवा दी, वो भी 1981 के पुराने नोट्स की मदद से! 🛰️📡 सब 3D में।\n\nSources:\n- Nature World News: https://www.natureworldnews.com/articles/74385/20261211/nasas-voyager-1-sends-engineering-data-again-after-24-day-silence.htm\n- Heise: https://www.heise.de/en/news/NASA-Voyager-1-sends-data-again-thanks-to-1981-notes-11557073.html\n- Daily Galaxy: https://dailygalaxy.com/2026/12/voyager-1-breaks-weeks-of-silence/\n- Yahoo Tech: https://tech.yahoo.com/science/articles/voyager-1-sending-data-again-121847513.html\n\nAI-generated narration & visuals.\n#Space #Voyager1 #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, इंसान का सबसे दूर गया यान, वॉयेजर वन, चौबीस दिन चुप रहने के बाद फिर बोल पड़ा!",
+   "caption": "Bhai, insaan ka sabse door gaya yaan, Voyager 1, chaubees din chup rehne ke baad phir bol pada!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigtext",
+     "text": "फिर बोला 📡",
+     "show": 0.3
+    },
+    {
+     "kind": "stamp",
+     "text": "VOYAGER 1 🛰️",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "ये पूरी कहानी क्या है? चलो समझते हैं!",
+   "caption": "Ye poori kahaani kya hai? Chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "NASA",
+     "vs": "📡",
+     "c": "VOYAGER"
+    }
+   ]
+  },
+  {
+   "voice": "वॉयेजर वन उन्नीस सौ सतहत्तर में लॉन्च हुआ था, और अब तारों के बीच की जगह में है।",
+   "caption": "Voyager 1 1977 mein launch hua tha, aur ab taaron ke beech ki jagah mein hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "1977 🚀"
+    },
+    {
+     "kind": "stk",
+     "text": "✨ तारों के बीच",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "चौदह नवंबर से इसका डेटा आना बंद हो गया था।",
+   "caption": "Chaudah November se iska data aana band ho gaya tha.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "14 नवंबर 🔇"
+    },
+    {
+     "kind": "stk",
+     "text": "📉 डेटा बंद",
+     "f": 0.4,
+     "color": "r"
+    }
+   ]
+  },
+  {
+   "voice": "NASA के इंजीनियरों ने इसका डेटा कंप्यूटर रीसेट किया, और उन्नीस सौ इक्यासी के पुराने नोट्स की मदद ली!",
+   "caption": "NASA ke engineers ne iska data computer reset kiya, aur 1981 ke puraane notes ki madad li!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "1981 📒"
+    },
+    {
+     "kind": "stk",
+     "text": "🔧 पुराने नोट्स से इलाज",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "आठ दिसंबर को इसका इंजीनियरिंग डेटा फिर से आने लगा।",
+   "caption": "Aath December ko iska engineering data phir se aane laga.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "8 दिसंबर ✅"
+    },
+    {
+     "kind": "stk",
+     "text": "📡 डेटा वापस",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "लेकिन साइंस डेटा अभी वापस नहीं आया है। इंजीनियर अभी भी जाँच कर रहे हैं।",
+   "caption": "Lekin science data abhi waapas nahi aaya hai. Engineer abhi bhi jaanch kar rahe hain.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "अभी बाकी ⏳"
+    },
+    {
+     "kind": "stk",
+     "text": "🔬 साइंस डेटा?",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "क्या तुम्हें लगता है वॉयेजर और कितने साल चलेगा? कमेंट करो, और थ्री डी ज्ञान को सब्सक्राइब करो!",
+   "caption": "Kya tumhe lagta hai Voyager aur kitne saal chalega? Comment karo, aur 3D Gyaan ko subscribe karo!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "कितने साल और?",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: Nature World News, Heise, Daily Galaxy"
+    }
+   ]
+  }
+ ]
+}

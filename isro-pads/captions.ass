@@ -1,0 +1,35 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,62,&H00FFFFFF,&H0000C8FF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,5,2,2,130,130,800,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.00,0:00:04.07,Cap,,0,0,0,,{\fad(80,60)}ABHI ISRO KE
+Dialogue: 0,0:00:04.07,0:00:05.14,Cap,,0,0,0,,{\fad(80,60)}PAAS DO LAUNCH
+Dialogue: 0,0:00:05.14,0:00:06.21,Cap,,0,0,0,,{\fad(80,60)}PAD HAIN. 2029
+Dialogue: 0,0:00:06.21,0:00:07.28,Cap,,0,0,0,,{\fad(80,60)}TAK HONGE CHAAR!
+Dialogue: 0,0:00:09.48,0:00:10.43,Cap,,0,0,0,,{\fad(80,60)}TEESRA PAD SRIHARIKOTA
+Dialogue: 0,0:00:10.43,0:00:11.39,Cap,,0,0,0,,{\fad(80,60)}MEIN HI BANEGA,
+Dialogue: 0,0:00:11.39,0:00:12.34,Cap,,0,0,0,,{\fad(80,60)}AUR CHAUTHA TAMIL
+Dialogue: 0,0:00:12.34,0:00:13.30,Cap,,0,0,0,,{\fad(80,60)}NADU KE KULASEKARAPATTINAM
+Dialogue: 0,0:00:13.30,0:00:14.25,Cap,,0,0,0,,{\fad(80,60)}MEIN.
+Dialogue: 0,0:00:16.45,0:00:17.51,Cap,,0,0,0,,{\fad(80,60)}KULASEKARAPATTINAM KA NAYA
+Dialogue: 0,0:00:17.51,0:00:18.56,Cap,,0,0,0,,{\fad(80,60)}SPACEPORT CHHOTE SSLV
+Dialogue: 0,0:00:18.56,0:00:19.62,Cap,,0,0,0,,{\fad(80,60)}ROCKETS KE LIYE
+Dialogue: 0,0:00:19.62,0:00:20.68,Cap,,0,0,0,,{\fad(80,60)}HOGA.
+Dialogue: 0,0:00:22.88,0:00:23.77,Cap,,0,0,0,,{\fad(80,60)}TEESRA PAD AGLI
+Dialogue: 0,0:00:23.77,0:00:24.66,Cap,,0,0,0,,{\fad(80,60)}PEEDHI KE BHAARI
+Dialogue: 0,0:00:24.66,0:00:25.55,Cap,,0,0,0,,{\fad(80,60)}ROCKETS AUR GAGANYAAN
+Dialogue: 0,0:00:25.55,0:00:26.45,Cap,,0,0,0,,{\fad(80,60)}JAISE MISSION KO
+Dialogue: 0,0:00:26.45,0:00:27.34,Cap,,0,0,0,,{\fad(80,60)}MADAD DEGA.
+Dialogue: 0,0:00:29.54,0:00:30.47,Cap,,0,0,0,,{\fad(80,60)}MATLAB ZYAADA LAUNCH,
+Dialogue: 0,0:00:30.47,0:00:31.41,Cap,,0,0,0,,{\fad(80,60)}AUR CHAAND TAK
+Dialogue: 0,0:00:31.41,0:00:32.34,Cap,,0,0,0,,{\fad(80,60)}KE BADE SAPNE!
+Dialogue: 0,0:00:34.54,0:00:35.20,Cap,,0,0,0,,{\fad(80,60)}KAISA LAGA? 3D
+Dialogue: 0,0:00:35.20,0:00:35.86,Cap,,0,0,0,,{\fad(80,60)}GYAAN KO FOLLOW
+Dialogue: 0,0:00:35.86,0:00:36.53,Cap,,0,0,0,,{\fad(80,60)}KARO!

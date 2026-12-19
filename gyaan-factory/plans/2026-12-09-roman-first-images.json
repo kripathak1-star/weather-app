@@ -1,0 +1,213 @@
+{
+ "title": "NASA के नए टेलीस्कोप की पहली तस्वीरें आ गईं! 🔭✨ | 3D Gyaan",
+ "caption_keywords": [
+  "roman",
+  "nasa",
+  "telescope",
+  "space",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "नया टेलीस्कोप",
+  "line2": "पहली तस्वीरें! 🔭",
+  "badge": "✨ NASA"
+ },
+ "meta": {
+  "categoryId": "28",
+  "tags": [
+   "nancy grace roman",
+   "nasa",
+   "space telescope",
+   "first images",
+   "space news hindi",
+   "3d gyaan"
+  ],
+  "description": "NASA ने अपने नए नैन्सी ग्रेस रोमन स्पेस टेलीस्कोप की पहली 7 तस्वीरें जारी कीं — करीना नेबुला, लार्ज मैजेलैनिक क्लाउड और दूर की आकाशगंगाओं के झुंड! 🔭✨ सब 3D में।\n\nSources:\n- NASA: https://nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope\n- National Geographic: https://www.nationalgeographic.com/science/article/nasa-nancy-grace-roman-space-telescope-first-images\n- PetaPixel: https://petapixel.com/2026/12/07/the-300-megapixel-roman-space-telescopes-first-seven-photos/\n\nAI-generated narration & visuals.\n#NASA #Space #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, NASA के नए स्पेस टेलीस्कोप ने अपनी पहली तस्वीरें भेज दी हैं!",
+   "caption": "Bhai, NASA ke naye space telescope ne apni pehli tasveeren bhej di hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigtext",
+     "text": "पहली तस्वीरें 🔭",
+     "show": 0.3
+    },
+    {
+     "kind": "stamp",
+     "text": "NASA ✨",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "कौन सा टेलीस्कोप? चलो समझते हैं!",
+   "caption": "Kaun sa telescope? Chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "ROMAN",
+     "vs": "🔭",
+     "c": "TELESCOPE"
+    }
+   ]
+  },
+  {
+   "voice": "इसका नाम है नैन्सी ग्रेस रोमन स्पेस टेलीस्कोप। इसकी पहली सात तस्वीरें सात दिसंबर को सैन फ्रांसिस्को में दिखाई गईं।",
+   "caption": "Iska naam hai Nancy Grace Roman Space Telescope. Iski pehli saat tasveeren saat December ko San Francisco mein dikhaai gayin.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कब? 📅"
+    },
+    {
+     "kind": "stk",
+     "text": "🖼️ 7 तस्वीरें",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "इसमें करीना नेबुला, लार्ज मैजेलैनिक क्लाउड और आकाशगंगाओं का एक दूर का झुंड दिखता है।",
+   "caption": "Ismein Carina Nebula, Large Magellanic Cloud aur aakaashgangaon ka ek door ka jhund dikhta hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "क्या दिखा? 🌌"
+    },
+    {
+     "kind": "stk",
+     "text": "🌫️ Carina · ☁️ LMC",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "इसका कैमरा तीन सौ मेगापिक्सल का है, और ये आसमान का बहुत बड़ा हिस्सा एक साथ देखता है।",
+   "caption": "Iska camera teen sau megapixel ka hai, aur ye aasmaan ka bahut bada hissa ek saath dekhta hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कैमरा 📸"
+    },
+    {
+     "kind": "stamp",
+     "text": "300 MP!",
+     "color": "green",
+     "f": 0.7,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "एक खास यंत्र ने एक तारे की लगभग सारी रोशनी रोक दी, ताकि उसके पास की धुंधली चीज़ें दिख सकें।",
+   "caption": "Ek khaas yantra ne ek taare ki lagbhag saari roshni rok di, taaki uske paas ki dhundhli cheezen dikh saken.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कमाल 🌟"
+    },
+    {
+     "kind": "stk",
+     "text": "🕶️ Coronagraph",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "पूरा वैज्ञानिक काम जनवरी दो हज़ार सत्ताईस तक शुरू होने की उम्मीद है।",
+   "caption": "Poora vaigyaanik kaam January do hazaar sattaais tak shuru hone ki ummeed hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "आगे? 🚀"
+    },
+    {
+     "kind": "stk",
+     "text": "📆 Jan 2027",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "तुम इस टेलीस्कोप से सबसे पहले क्या देखना चाहोगे? कमेंट करो, और थ्री डी ज्ञान को सब्सक्राइब करो!",
+   "caption": "Tum is telescope se sabse pehle kya dekhna chahoge? Comment karo, aur 3D Gyaan ko subscribe karo!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "क्या देखना चाहोगे?",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: NASA, NatGeo, PetaPixel"
+    }
+   ]
+  }
+ ]
+}

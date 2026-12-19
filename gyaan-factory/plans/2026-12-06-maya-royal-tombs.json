@@ -1,0 +1,266 @@
+{
+ "title": "1500 साल से बंद माया राजाओं की कब्रें मिलीं! 👑🏺 ग्वाटेमाला | 3D Gyaan",
+ "caption_keywords": [
+  "maya",
+  "guatemala",
+  "tomb",
+  "archaeology",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "1500 साल",
+  "line2": "बंद कब्रें! 👑",
+  "badge": "🏺 MAYA"
+ },
+ "meta": {
+  "categoryId": "27",
+  "tags": [
+   "maya",
+   "guatemala",
+   "royal tomb",
+   "la honradez",
+   "archaeology",
+   "history hindi",
+   "3d gyaan"
+  ],
+  "description": "ग्वाटेमाला के जंगलों में पुरातत्वविदों को माया सभ्यता की दो शाही कब्रें मिलीं, जो 1500 साल से भी ज़्यादा समय से बंद थीं! अंदर जेड का लॉकेट, सीपियों का हार और मिट्टी के बर्तन मिले। 👑🏺 सब 3D में।\n\nSources:\n- Reuters (via Yahoo News): https://www.yahoo.com/news/science/articles/archaeologists-two-royal-tombs-maya-205344221.html\n- GMA News (Reuters): https://www.gmanetwork.com/news/scitech/science/1011776/archaeologists-find-two-royal-tombs-at-maya-sites-in-guatemala/story/\n- Arkeonews: https://arkeonews.net/two-royal-tombs-sealed-for-over-1500-years-discovered-beneath-an-ancient-maya-palace/\n\nAI-generated narration & visuals.\n#Maya #Archaeology #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, ग्वाटेमाला के जंगल में पंद्रह सौ साल से बंद राजाओं की कब्रें मिली हैं!",
+   "caption": "Bhai, Guatemala ke jungle mein pandrah sau saal se band raajaon ki kabren mili hain!",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 17.6,
+     "lon": -89.4,
+     "dist": 1.2,
+     "pins": [
+      {
+       "lat": 17.6,
+       "lon": -89.4,
+       "label": "Petén, Guatemala",
+       "color": "red"
+      }
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigtext",
+     "text": "1500 साल बंद 👑",
+     "show": 0.3
+    },
+    {
+     "kind": "stamp",
+     "text": "MAYA 🏺",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "माया राजाओं का खज़ाना। चलो समझते हैं!",
+   "caption": "Maya raajaon ka khazaana. Chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "MAYA",
+     "vs": "👑",
+     "c": "TOMBS"
+    }
+   ]
+  },
+  {
+   "voice": "ये कब्रें ग्वाटेमाला के पेटेन इलाके में, ला होनराडेज़ नाम की जगह पर एक पुराने महल के नीचे मिलीं।",
+   "caption": "Ye kabren Guatemala ke Petén ilaake mein, La Honradez naam ki jagah par ek puraane mahal ke neeche milin.",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 17.6,
+     "lon": -89.4,
+     "dist": 0.7,
+     "pins": [
+      {
+       "lat": 17.6,
+       "lon": -89.4,
+       "label": "La Honradez",
+       "color": "red"
+      }
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कहाँ? 📍"
+    },
+    {
+     "kind": "stk",
+     "text": "🏛️ महल के नीचे",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "ये कब्रें करीब तीन सौ से चार सौ ईसवी की हैं। महल को चोरों ने लूट लिया था, पर कब्रें बच गईं!",
+   "caption": "Ye kabren kareeb teen sau se chaar sau isvi ki hain. Mahal ko choron ne loot liya tha, par kabren bach gayin!",
+   "shots": [
+    {
+     "type": "bars",
+     "items": [
+      {
+       "label": "TOMBS · ~300-400 AD",
+       "value": 400
+      },
+      {
+       "label": "TODAY · 2026",
+       "value": 2026
+      }
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कितनी पुरानी? ⏳"
+    },
+    {
+     "kind": "stamp",
+     "text": "बची रहीं! 🛡️",
+     "color": "green",
+     "f": 0.7,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "अंदर बारिश के देवता से जुड़ा जेड का लॉकेट, सीपियों का हार और तेरह मिट्टी के बर्तन मिले।",
+   "caption": "Andar baarish ke devta se juda jade ka locket, seepiyon ka haar aur terah mitti ke bartan mile.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "क्या मिला? 💎"
+    },
+    {
+     "kind": "stk",
+     "text": "💚 Jade · 🐚 Shells · 🏺 13 pots",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "एक पूरा पत्थर का तवा भी मिला, जिसे माया इलाके का सबसे पुराना तवा माना जा रहा है!",
+   "caption": "Ek poora patthar ka tawa bhi mila, jise Maya ilaake ka sabse puraana tawa maana ja raha hai!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "खास चीज़ 🍳"
+    },
+    {
+     "kind": "stk",
+     "text": "🪨 सबसे पुराना तवा",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "इस खुदाई में ग्वाटेमाला, मेक्सिको और अमेरिका के करीब पचास विशेषज्ञों ने साथ काम किया।",
+   "caption": "Is khudaai mein Guatemala, Mexico aur America ke kareeb pachaas visheshagyon ne saath kaam kiya.",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 20,
+     "lon": -95,
+     "dist": 1.5
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "टीम 🤝"
+    },
+    {
+     "kind": "stk",
+     "text": "👷 ~50 experts",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "भारत में भी हड़प्पा और दूसरी जगहों पर ऐसी खुदाई हमारे पुराने इतिहास के राज़ खोलती है!",
+   "caption": "Bharat mein bhi Harappa aur doosri jagahon par aisi khudaai hamaare puraane itihaas ke raaz kholti hai!",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 22,
+     "lon": 79,
+     "dist": 1.4,
+     "cities": true
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "भारत 🇮🇳"
+    },
+    {
+     "kind": "stk",
+     "text": "🏺 हमारा इतिहास",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "तुम कौन सी पुरानी सभ्यता के बारे में जानना चाहोगे? कमेंट करो, और थ्री डी ज्ञान को सब्सक्राइब करो!",
+   "caption": "Tum kaun si puraani sabhyata ke baare mein jaanna chahoge? Comment karo, aur 3D Gyaan ko subscribe karo!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "कौन सी सभ्यता पसंद?",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: Reuters, GMA, Arkeonews"
+    }
+   ]
+  }
+ ]
+}

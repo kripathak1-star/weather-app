@@ -1,0 +1,241 @@
+{
+ "title": "जिसे ब्लैक होल समझा, वो निकला तेज़ घूमता तारा! ⭐🌀 | 3D Gyaan",
+ "caption_keywords": [
+  "black hole",
+  "star",
+  "magellanic",
+  "ngc 1850",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "ब्लैक होल",
+  "line2": "नहीं, तारा! ⭐",
+  "badge": "🔭 SPACE"
+ },
+ "meta": {
+  "categoryId": "28",
+  "tags": [
+   "black hole",
+   "ngc 1850",
+   "large magellanic cloud",
+   "spinning star",
+   "astronomy hindi",
+   "space news hindi",
+   "3d gyaan"
+  ],
+  "description": "2022 में वैज्ञानिकों को लगा था कि NGC 1850 BH1 में एक छुपा ब्लैक होल है। अब नई स्टडी कहती है कि वो असल में एक बहुत तेज़ घूमता चमकीला तारा है! ⭐🌀 सब 3D में।\n\nSources:\n- Phys.org: https://phys.org/news/2026-11-black-hole-rapidly-star.html\n- The Daily Galaxy: https://dailygalaxy.com/2026/11/astronomers-thought-they-found-black-hole/\n\nAI-generated narration & visuals.\n#BlackHole #Astronomy #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, जिसे वैज्ञानिक ब्लैक होल समझ रहे थे, वो असल में एक तेज़ घूमता तारा निकला!",
+   "caption": "Bhai, jise vaigyanik black hole samajh rahe the, wo asal mein ek tez ghoomta taara nikla!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigtext",
+     "text": "ब्लैक होल? नहीं! ⭐",
+     "show": 0.3
+    },
+    {
+     "kind": "stamp",
+     "text": "ट्विस्ट! 🌀",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "अंतरिक्ष का बड़ा ट्विस्ट। चलो समझते हैं!",
+   "caption": "Antariksh ka bada twist. Chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "BLACK HOLE",
+     "vs": "❌",
+     "c": "STAR"
+    }
+   ]
+  },
+  {
+   "voice": "ये सिस्टम है NGC अठारह सौ पचास BH वन, हमारे पड़ोसी गैलेक्सी लार्ज मैजेलैनिक क्लाउड में।",
+   "caption": "Ye system hai NGC atthaarah sau pachaas BH1, hamaare padosi galaxy Large Magellanic Cloud mein.",
+   "shots": [
+    {
+     "type": "planet",
+     "body": "telescope"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कहाँ? 🌌"
+    },
+    {
+     "kind": "stk",
+     "text": "🌌 Large Magellanic Cloud",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "दो हज़ार बाईस में एक स्टडी ने कहा था कि यहाँ एक साधारण तारे के साथ एक शांत, छुपा ब्लैक होल है।",
+   "caption": "Do hazaar baais mein ek study ne kaha tha ki yahaan ek saadhaaran taare ke saath ek shaant, chhupa black hole hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "पहले क्या सोचा? 🕳️"
+    },
+    {
+     "kind": "stk",
+     "text": "2022 · hidden black hole?",
+     "f": 0.4,
+     "color": "r"
+    }
+   ]
+  },
+  {
+   "voice": "पर लिवरपूल की नई स्टडी कहती है कि वहाँ दो चमकीले तारे हैं। साथी तारा ज़्यादा भारी, ज़्यादा गर्म और बहुत तेज़ घूमने वाला है।",
+   "caption": "Par Liverpool ki nayi study kehti hai ki wahaan do chamkeele taare hain. Saathi taara zyaada bhaari, zyaada garm aur bahut tez ghoomne waala hai.",
+   "shots": [
+    {
+     "type": "planet",
+     "body": "telescope"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "नया सच ⭐⭐"
+    },
+    {
+     "kind": "stk",
+     "text": "⭐ + ⭐ = 2 stars",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "ये तारा करीब दो सौ अस्सी किलोमीटर प्रति सेकंड की रफ़्तार से घूम रहा है!",
+   "caption": "Ye taara kareeb do sau assi kilometre prati second ki raftaar se ghoom raha hai!",
+   "shots": [
+    {
+     "type": "bars",
+     "items": [
+      {
+       "label": "SPIN · ~280 KM/S",
+       "value": 280
+      }
+     ]
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कितना तेज़? 🌀"
+    },
+    {
+     "kind": "stamp",
+     "text": "~280 km/s!",
+     "color": "red",
+     "f": 0.6,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "सबक ये है कि विज्ञान में नए डेटा से पुराने नतीजे बदल सकते हैं, और यही विज्ञान की ताकत है।",
+   "caption": "Sabak ye hai ki vigyaan mein naye data se puraane nateeje badal sakte hain, aur yahi vigyaan ki taakat hai.",
+   "shots": [
+    {
+     "type": "globeWide",
+     "spin": true,
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "सबक 💡"
+    },
+    {
+     "kind": "stk",
+     "text": "🔬 Science updates itself",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "भारत का AstroSat भी ऐसे तारों और ब्लैक होल्स पर नज़र रखता है।",
+   "caption": "Bharat ka AstroSat bhi aise taaron aur black holes par nazar rakhta hai.",
+   "shots": [
+    {
+     "type": "globe",
+     "lat": 22,
+     "lon": 79,
+     "dist": 1.4,
+     "cities": true
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "भारत 🇮🇳"
+    },
+    {
+     "kind": "stk",
+     "text": "🛰️ AstroSat",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "तुम्हें ब्लैक होल ज़्यादा पसंद हैं या तारे? कमेंट करो, और थ्री डी ज्ञान को सब्सक्राइब करो!",
+   "caption": "Tumhe black hole zyaada pasand hain ya taare? Comment karo, aur 3D Gyaan ko subscribe karo!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "ब्लैक होल या तारे?",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: Phys.org, Daily Galaxy"
+    }
+   ]
+  }
+ ]
+}
