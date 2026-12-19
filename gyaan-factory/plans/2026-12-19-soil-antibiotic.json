@@ -1,0 +1,211 @@
+{
+ "title": "खेत की मिट्टी से मिली TB से लड़ने वाली नई दवा! 🌱💊 | 3D Gyaan",
+ "caption_keywords": [
+  "antibiotic",
+  "tb",
+  "canada",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "मिट्टी में मिली",
+  "line2": "TB की नई दवा! 💊",
+  "badge": "🧪 NATURE"
+ },
+ "meta": {
+  "categoryId": "28",
+  "tags": [
+   "new antibiotic",
+   "saskemycin",
+   "tuberculosis",
+   "tb",
+   "mcmaster",
+   "science news hindi",
+   "3d gyaan"
+  ],
+  "description": "कनाडा के एक खेत की मिट्टी से वैज्ञानिकों को एक नया एंटीबायोटिक मिला, सैस्केमाइसिन, जो लैब में TB के बैक्टीरिया पर बहुत असरदार रहा! 💊 अभी जानवरों पर टेस्ट बाकी है। सब 3D में।\n\nSources:\n- Nature: https://www.nature.com/articles/d41586-026-04104-w\n- McMaster University: https://healthsci.mcmaster.ca/from-saskatchewan-soil-to-mcmaster-labs-researchers-discover-a-first-of-its-kind-antibiotic-that-takes-aim-against-drug-resistant-tuberculosis-and-potentially-much-more/\n- CTV News: https://www.ctvnews.ca/regina/article/mcmaster-researchers-find-antibiotic-in-sask-soil-that-can-target-infectious-diseases/\n- ScienceAlert: https://www.sciencealert.com/powerful-antibiotic-found-in-a-clump-of-dirt-packs-a-deadly-punch-against-tuberculosis\n\nAI-generated narration & visuals.\n#Antibiotic #TB #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, कनाडा के एक खेत की मिट्टी में एक नई दवा छुपी थी, जो TB के बैक्टीरिया से लड़ सकती है!",
+   "caption": "Bhai, Canada ke ek khet ki mitti mein ek nayi dawa chhupi thi, jo TB ke bacteria se lad sakti hai!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigtext",
+     "text": "नई दवा 💊",
+     "show": 0.3
+    },
+    {
+     "kind": "stamp",
+     "text": "CANADA 🇨🇦",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "ये कैसे हुआ? चलो समझते हैं!",
+   "caption": "Ye kaise hua? Chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "मिट्टी",
+     "vs": "➡️",
+     "c": "दवा"
+    }
+   ]
+  },
+  {
+   "voice": "मिट्टी का यह नमूना कई साल पहले सस्केचवान के एक खेत से लिया गया था।",
+   "caption": "Mitti ka yeh namoona kai saal pehle Saskatchewan ke ek khet se liya gaya tha.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "Saskatchewan 🌾"
+    },
+    {
+     "kind": "stk",
+     "text": "🌱 खेत की मिट्टी",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "मैकमास्टर यूनिवर्सिटी के वैज्ञानिकों ने उसके एक बैक्टीरिया में नया एंटीबायोटिक ढूँढा, नाम है सैस्केमाइसिन।",
+   "caption": "McMaster University ke scientists ne uske ek bacteria mein naya antibiotic dhoondha, naam hai saskemycin.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "Saskemycin 💊"
+    },
+    {
+     "kind": "stk",
+     "text": "🔬 McMaster",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "लैब में यह TB के बैक्टीरिया पर बहुत ज़्यादा असरदार निकला।",
+   "caption": "Lab mein yeh TB ke bacteria par bahut zyada asardaar nikla.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "TB 🦠"
+    },
+    {
+     "kind": "stk",
+     "text": "✅ लैब में असरदार",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "यह बैक्टीरिया के राइबोसोम की ऐसी जगह पर वार करता है, जहाँ आज की दवाएँ नहीं पहुँचतीं।",
+   "caption": "Yeh bacteria ke ribosome ki aisi jagah par vaar karta hai, jahan aaj ki dawaayein nahi pahunchtin.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "राइबोसोम 🎯"
+    },
+    {
+     "kind": "stk",
+     "text": "🆕 नई जगह पर वार",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "पर ध्यान रहे, अभी यह सिर्फ़ लैब में टेस्ट हुआ है, अगला कदम जानवरों पर टेस्ट है।",
+   "caption": "Par dhyaan rahe, abhi yeh sirf lab mein test hua hai, agla kadam jaanwaron par test hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "अभी दवा नहीं ⚠️"
+    },
+    {
+     "kind": "stk",
+     "text": "🐭 अगला: जानवरों पर टेस्ट",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "तुम्हें क्या लगता है, मिट्टी में और कितनी दवाएँ छुपी होंगी? कमेंट में बताओ!",
+   "caption": "Tumhe kya lagta hai, mitti mein aur kitni dawaayein chhupi hongi? Comment mein batao!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "मिट्टी में और कितनी दवाएँ? 🤔",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: Nature, McMaster, CTV, ScienceAlert"
+    }
+   ]
+  }
+ ]
+}
