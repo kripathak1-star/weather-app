@@ -1,0 +1,211 @@
+{
+ "title": "समुद्र के अंदर मिली पानी की 'चिमनी'! 🌊⬆️ | 3D Gyaan",
+ "caption_keywords": [
+  "ocean",
+  "antarctic",
+  "atlantic",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "समुद्र में",
+  "line2": "पानी की चिमनी! 🌊",
+  "badge": "🌍 NATURE"
+ },
+ "meta": {
+  "categoryId": "28",
+  "tags": [
+   "ocean",
+   "antarctic bottom water",
+   "atlantic",
+   "ocean circulation",
+   "nature study",
+   "science news hindi",
+   "3d gyaan"
+  ],
+  "description": "अंटार्कटिका का ठंडा गहरा पानी अटलांटिक महासागर में 2,000 मीटर से ज़्यादा ऊपर उठता मिला, अब तक का सबसे बड़ा ऐसा उठाव! 🌊 सब 3D में।\n\nSources:\n- University of Exeter: https://news.exeter.ac.uk/faculty-of-environment-science-and-economy/scientists-discover-chimney-of-antarctic-water-rising-in-atlantic/\n- Phys.org: https://phys.org/news/2026-12-hidden-atlantic-chimney-deep-antarctic.html\n- EurekAlert: https://www.eurekalert.org/news-releases/1156164\n\nAI-generated narration & visuals.\n#Ocean #Science #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, अटलांटिक महासागर के अंदर पानी की एक छुपी हुई चिमनी मिली है!",
+   "caption": "Bhai, Atlantic mahasagar ke andar paani ki ek chhupi hui chimney mili hai!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigtext",
+     "text": "पानी की चिमनी 🌊",
+     "show": 0.3
+    },
+    {
+     "kind": "stamp",
+     "text": "ATLANTIC 🌍",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "ये क्या है? चलो समझते हैं!",
+   "caption": "Ye kya hai? Chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "अंटार्कटिका",
+     "vs": "➡️",
+     "c": "अटलांटिक"
+    }
+   ]
+  },
+  {
+   "voice": "अंटार्कटिका का बहुत ठंडा पानी समुद्र की तली में डूबकर उत्तर की तरफ़ बहता है।",
+   "caption": "Antarctica ka bahut thanda paani samudra ki tali mein doobkar uttar ki taraf behta hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "अंटार्कटिका 🧊"
+    },
+    {
+     "kind": "stk",
+     "text": "⬇️ तली में बहाव",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "वैज्ञानिकों ने पाया कि इसका कुछ हिस्सा समुद्र तल की एक दरार से शॉर्टकट लेता है।",
+   "caption": "Scientists ne paaya ki iska kuch hissa samudra tal ki ek daraar se shortcut leta hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "दरार से शॉर्टकट"
+    },
+    {
+     "kind": "stk",
+     "text": "🗺️ समुद्र तल",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "और यह पानी दो हज़ार मीटर से भी ज़्यादा ऊपर उठ जाता है, अब तक का सबसे बड़ा ऐसा उठाव!",
+   "caption": "Aur yeh paani 2,000 meter se bhi zyada upar uth jaata hai, ab tak ka sabse bada aisa uthaav!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "2,000+ मीटर ⬆️"
+    },
+    {
+     "kind": "stk",
+     "text": "🏆 सबसे बड़ा उठाव",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "यह पता चला एक खास गैस से, जिसे उन्नीस सौ छियानवे में समुद्र में छोड़ा गया था।",
+   "caption": "Yeh pata chala ek khaas gas se, jise 1996 mein samudra mein chhoda gaya tha.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "1996 🧪"
+    },
+    {
+     "kind": "stk",
+     "text": "🔍 ट्रेसर गैस",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "इससे हमें समझ आता है कि महासागर का पानी पूरी दुनिया में कैसे घूमता है।",
+   "caption": "Isse humein samajh aata hai ki mahasagar ka paani poori duniya mein kaise ghoomta hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "महासागर का चक्र 🔄"
+    },
+    {
+     "kind": "stk",
+     "text": "🌍 पूरी दुनिया",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "तुम्हें क्या लगता है, समुद्र में और क्या-क्या छुपा है? कमेंट में बताओ!",
+   "caption": "Tumhe kya lagta hai, samudra mein aur kya-kya chhupa hai? Comment mein batao!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "समुद्र में और क्या छुपा है? 🤔",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: Univ. of Exeter, Phys.org, EurekAlert"
+    }
+   ]
+  }
+ ]
+}
