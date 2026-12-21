@@ -1,0 +1,210 @@
+{
+ "title": "आज साल का सबसे छोटा दिन! पर क्यों? ☀️🌍 | 3D Gyaan",
+ "caption_keywords": [
+  "solstice",
+  "earth",
+  "tilt",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "सबसे छोटा दिन",
+  "line2": "पर क्यों? 🌍",
+  "badge": "☀️ SOLSTICE"
+ },
+ "meta": {
+  "categoryId": "28",
+  "tags": [
+   "winter solstice",
+   "shortest day",
+   "earth tilt",
+   "21 december",
+   "science hindi",
+   "3d gyaan"
+  ],
+  "description": "21 दिसंबर को उत्तरी गोलार्ध में साल का सबसे छोटा दिन और सबसे लंबी रात है। इसकी वजह है धरती का 23.5 डिग्री झुकाव! 🌍 सब 3D में।\n\nSources:\n- Royal Museums Greenwich: https://www.rmg.co.uk/stories/time/when-winter-solstice-shortest-day\n- Live Science: https://www.livescience.com/space/winter-solstice-2026-when-does-winter-begin-in-the-northern-hemisphere\n- The Weather Network: https://www.theweathernetwork.com/en/news/science/explainers/when-is-the-winter-solstice-the-shortest-day-longest-night-of-2026\n\nAI-generated narration & visuals.\n#WinterSolstice #Earth #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, आज इक्कीस दिसंबर को उत्तरी गोलार्ध में साल का सबसे छोटा दिन और सबसे लंबी रात है!",
+   "caption": "Bhai, aaj 21 December ko uttari golardh mein saal ka sabse chhota din aur sabse lambi raat hai!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigtext",
+     "text": "सबसे छोटा दिन ☀️",
+     "show": 0.3
+    },
+    {
+     "kind": "stamp",
+     "text": "21 DEC 🗓️",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "पर ऐसा क्यों होता है? चलो समझते हैं!",
+   "caption": "Par aisa kyon hota hai? Chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "छोटा दिन",
+     "vs": "🌍",
+     "c": "लंबी रात"
+    }
+   ]
+  },
+  {
+   "voice": "असली वजह है धरती का झुकाव। हमारी धरती लगभग साढ़े तेईस डिग्री झुकी हुई है।",
+   "caption": "Asli wajah hai dharti ka jhukaav. Hamari dharti lagbhag saadhe teis degree jhuki hui hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "23.5° 🌍"
+    },
+    {
+     "kind": "stk",
+     "text": "↗️ धरती का झुकाव",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "दिसंबर में उत्तरी हिस्सा सूरज से दूर की तरफ़ झुका होता है, इसलिए धूप कम मिलती है।",
+   "caption": "December mein uttari hissa suraj se door ki taraf jhuka hota hai, isliye dhoop kam milti hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "सूरज से दूर ☀️"
+    },
+    {
+     "kind": "stk",
+     "text": "⬇️ कम धूप",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "मज़े की बात, सबसे जल्दी सूरज आज नहीं डूबता, वो कुछ दिन पहले होता है!",
+   "caption": "Maze ki baat, sabse jaldi suraj aaj nahi doobta, woh kuch din pehle hota hai!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "मज़ेदार फ़ैक्ट 🤯"
+    },
+    {
+     "kind": "stk",
+     "text": "🌇 सबसे जल्दी सूर्यास्त: पहले",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "और सबसे ठंडा दिन भी आमतौर पर आज नहीं, बाद में आता है।",
+   "caption": "Aur sabse thanda din bhi aamtaur par aaj nahi, baad mein aata hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "सबसे ठंडा? ❄️"
+    },
+    {
+     "kind": "stk",
+     "text": "📅 बाद में आता है",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "अच्छी खबर, कल से दिन फिर धीरे-धीरे लंबे होने लगेंगे, जून तक!",
+   "caption": "Achhi khabar, kal se din phir dheere-dheere lambe hone lagenge, June tak!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कल से लंबे दिन 🌞"
+    },
+    {
+     "kind": "stk",
+     "text": "📈 जून तक",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "तुम्हें छोटे दिन पसंद हैं या लंबे? कमेंट में बताओ!",
+   "caption": "Tumhe chhote din pasand hain ya lambe? Comment mein batao!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "छोटे दिन या लंबे दिन? 🤔",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: RMG, Live Science, Weather Network"
+    }
+   ]
+  }
+ ]
+}
