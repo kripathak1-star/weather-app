@@ -1,0 +1,211 @@
+{
+ "title": "अंतरिक्ष की 490 'लहरें' पकड़ी गईं! 🌌🕳️ | 3D Gyaan",
+ "caption_keywords": [
+  "ligo",
+  "black hole",
+  "gravitational",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "490 लहरें",
+  "line2": "ब्लैक होल की टक्कर! 🕳️",
+  "badge": "📡 LIGO"
+ },
+ "meta": {
+  "categoryId": "28",
+  "tags": [
+   "gravitational waves",
+   "ligo",
+   "black hole",
+   "virgo",
+   "kagra",
+   "space news hindi",
+   "3d gyaan"
+  ],
+  "description": "LIGO, Virgo और KAGRA ने अपनी लिस्ट में 100 नए ग्रैविटेशनल वेव सिग्नल जोड़े, अब कुल लगभग 490! ज़्यादातर ब्लैक होल की टक्कर से। 🕳️ सब 3D में।\n\nSources:\n- Caltech: https://www.caltech.edu/about/news/ligo-virgo-and-kagra-detect-nearly-500-gravitational-wave-signals\n- Phys.org: https://phys.org/news/2026-12-ligo-virgo-kagra-gravitational.html\n\nAI-generated narration & visuals.\n#GravitationalWaves #BlackHole #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, वैज्ञानिकों ने अंतरिक्ष की लगभग पाँच सौ लहरें पकड़ ली हैं!",
+   "caption": "Bhai, scientists ne antariksh ki lagbhag 500 lehrein pakad li hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigtext",
+     "text": "490 लहरें 🌌",
+     "show": 0.3
+    },
+    {
+     "kind": "stamp",
+     "text": "LIGO · VIRGO · KAGRA",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "ये लहरें क्या हैं? चलो समझते हैं!",
+   "caption": "Ye lehrein kya hain? Chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "ब्लैक होल",
+     "vs": "💥",
+     "c": "ब्लैक होल"
+    }
+   ]
+  },
+  {
+   "voice": "जब दो ब्लैक होल आपस में टकराते हैं, तो अंतरिक्ष में लहरें उठती हैं, इन्हें ग्रैविटेशनल वेव कहते हैं।",
+   "caption": "Jab do black hole aapas mein takraate hain, to antariksh mein lehrein uthti hain, inhe gravitational waves kehte hain.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "ग्रैविटेशनल वेव 🌊"
+    },
+    {
+     "kind": "stk",
+     "text": "🕳️💥🕳️ टक्कर",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "अमेरिका, यूरोप और जापान की डिटेक्टर टीमों ने अपनी लिस्ट में सौ नए सिग्नल जोड़े।",
+   "caption": "America, Europe aur Japan ki detector teams ne apni list mein 100 naye signal jode.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "+100 नए 📡"
+    },
+    {
+     "kind": "stk",
+     "text": "🇺🇸 🇪🇺 🇯🇵",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "अब कुल सिग्नल हो गए लगभग चार सौ नब्बे!",
+   "caption": "Ab kul signal ho gaye lagbhag 490!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "कुल 490 🔢"
+    },
+    {
+     "kind": "stk",
+     "text": "📈 लिस्ट बढ़ी",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "नए सिग्नल ज़्यादातर ब्लैक होल की टक्करों से आए, कुछ तो सूरज से सौ गुना से भी भारी!",
+   "caption": "Naye signal zyaadatar black hole ki takkaron se aaye, kuch to suraj se 100 guna se bhi bhaari!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "100× सूरज ☀️"
+    },
+    {
+     "kind": "stk",
+     "text": "🕳️ भारी ब्लैक होल",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "ये पूरा डेटा सबके लिए खुला है, कोई भी इसे देख सकता है!",
+   "caption": "Ye poora data sabke liye khula hai, koi bhi ise dekh sakta hai!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "ओपन डेटा 🔓"
+    },
+    {
+     "kind": "stk",
+     "text": "🌍 सबके लिए",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "तुम्हें क्या लगता है, ब्लैक होल के अंदर क्या होता होगा? कमेंट में बताओ!",
+   "caption": "Tumhe kya lagta hai, black hole ke andar kya hota hoga? Comment mein batao!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "ब्लैक होल के अंदर क्या है? 🤔",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: Caltech, Phys.org"
+    }
+   ]
+  }
+ ]
+}
