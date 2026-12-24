@@ -1,0 +1,211 @@
+{
+ "title": "पहली बार पूरा रॉकेट वापस पकड़ा गया! 🚀🦾 | 3D Gyaan",
+ "caption_keywords": [
+  "starship",
+  "spacex",
+  "rocket",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "पूरा रॉकेट",
+  "line2": "वापस पकड़ा! 🚀",
+  "badge": "🛰️ STARSHIP"
+ },
+ "meta": {
+  "categoryId": "28",
+  "tags": [
+   "starship",
+   "spacex",
+   "flight 16",
+   "rocket catch",
+   "reusable rocket",
+   "space news hindi",
+   "3d gyaan"
+  ],
+  "description": "SpaceX ने Starship Flight 16 में पहली बार एक ही मिशन में रॉकेट के दोनों हिस्से वापस पकड़ लिए, बूस्टर और शिप दोनों! 🚀 सब 3D में।\n\nSources:\n- Spokesman-Review (Reuters): https://www.spokesman.com/stories/2026/dec/22/spacexs-starship-lands-in-texas-completing-first-f/\n- Space.com: https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites\n- R&D World: https://www.rdworldonline.com/spacex-completes-first-full-orbital-rocket-recovery-with-starship-flight-16-double-catch/\n\nAI-generated narration & visuals.\n#Starship #SpaceX #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, पहली बार किसी ऑर्बिटल रॉकेट के दोनों हिस्से एक ही मिशन में वापस पकड़ लिए गए!",
+   "caption": "Bhai, pehli baar kisi orbital rocket ke dono hisse ek hi mission mein wapas pakad liye gaye!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigtext",
+     "text": "डबल कैच 🦾",
+     "show": 0.3
+    },
+    {
+     "kind": "stamp",
+     "text": "STARSHIP FLIGHT 16",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "ये कैसे हुआ? चलो समझते हैं!",
+   "caption": "Ye kaise hua? Chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "बूस्टर",
+     "vs": "+",
+     "c": "शिप"
+    }
+   ]
+  },
+  {
+   "voice": "SpaceX का स्टारशिप दो हिस्सों का है, नीचे बड़ा बूस्टर और ऊपर शिप।",
+   "caption": "SpaceX ka Starship do hisson ka hai, neeche bada booster aur upar ship.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "2 हिस्से 🚀"
+    },
+    {
+     "kind": "stk",
+     "text": "⬇️ बूस्टर · ⬆️ शिप",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "इक्कीस दिसंबर को लॉन्च के करीब साढ़े छह मिनट बाद टावर की बाँहों ने बूस्टर को पकड़ लिया।",
+   "caption": "21 December ko launch ke kareeb saadhe chhe minute baad tower ki baahon ne booster ko pakad liya.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "6.5 मिनट ⏱️"
+    },
+    {
+     "kind": "stk",
+     "text": "🦾 टावर ने पकड़ा",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "शिप ने धरती के चौदह चक्कर लगाए और चौबीस स्टारलिंक सैटेलाइट छोड़े।",
+   "caption": "Ship ne dharti ke 14 chakkar lagaye aur 24 Starlink satellite chhode.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "14 चक्कर 🌍"
+    },
+    {
+     "kind": "stk",
+     "text": "🛰️ 24 सैटेलाइट",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "फिर करीब बाईस घंटे बाद शिप भी टेक्सस लौटकर टावर की बाँहों में आ गया!",
+   "caption": "Phir kareeb 22 ghante baad ship bhi Texas lautkar tower ki baahon mein aa gaya!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "22 घंटे बाद ✅"
+    },
+    {
+     "kind": "stk",
+     "text": "🏠 टेक्सस वापसी",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "पूरा रॉकेट दोबारा इस्तेमाल हो सके, तो अंतरिक्ष में जाना बहुत सस्ता हो सकता है।",
+   "caption": "Poora rocket dobara istemaal ho sake, to antariksh mein jaana bahut sasta ho sakta hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "दोबारा इस्तेमाल ♻️"
+    },
+    {
+     "kind": "stk",
+     "text": "💰 सस्ता सफ़र",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "तुम्हें क्या लगता है, आम लोग कब अंतरिक्ष जा पाएँगे? कमेंट में बताओ!",
+   "caption": "Tumhe kya lagta hai, aam log kab antariksh ja paayenge? Comment mein batao!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "आम लोग कब अंतरिक्ष जाएँगे? 🤔",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: Reuters, Space.com, R&D World"
+    }
+   ]
+  }
+ ]
+}
