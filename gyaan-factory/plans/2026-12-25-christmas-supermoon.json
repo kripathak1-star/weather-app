@@ -1,0 +1,210 @@
+{
+ "title": "क्रिसमस पर दिखा 8 साल का सबसे करीबी चाँद! 🌕🎄 | 3D Gyaan",
+ "caption_keywords": [
+  "supermoon",
+  "moon",
+  "christmas",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "सुपरमून 🌕",
+  "line2": "8 साल में सबसे करीब!",
+  "badge": "🎄 X-MAS"
+ },
+ "meta": {
+  "categoryId": "28",
+  "tags": [
+   "supermoon",
+   "christmas supermoon",
+   "full moon",
+   "moon",
+   "space hindi",
+   "3d gyaan"
+  ],
+  "description": "क्रिसमस ईव पर दिखा सुपरमून, 2018 के बाद सबसे करीबी पूरा चाँद! पर सुपरमून होता क्या है? 🌕 सब 3D में।\n\nSources:\n- Space.com: https://www.space.com/stargazing/christmas-eve-supermoon-the-closest-full-moon-since-2018-rises-tonight-heres-what-to-expect\n- The Weather Channel: https://weather.com/2026/12/18/science/space/christmas-eve-supermoon-closest-since-2018\n- BBC Sky at Night: https://www.skyatnightmagazine.com/news/christmas-eve-supermoon-2026\n\nAI-generated narration & visuals.\n#Supermoon #Moon #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, क्रिसमस ईव पर जो चाँद दिखा, वो दो हज़ार अठारह के बाद का सबसे करीबी पूरा चाँद था!",
+   "caption": "Bhai, Christmas Eve par jo chaand dikha, woh 2018 ke baad ka sabse kareebi poora chaand tha!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigtext",
+     "text": "सुपरमून 🌕",
+     "show": 0.3
+    },
+    {
+     "kind": "stamp",
+     "text": "CHRISTMAS EVE 🎄",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "सुपरमून होता क्या है? चलो समझते हैं!",
+   "caption": "Supermoon hota kya hai? Chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "धरती",
+     "vs": "↔️",
+     "c": "चाँद"
+    }
+   ]
+  },
+  {
+   "voice": "चाँद धरती के चारों ओर गोल नहीं, थोड़े अंडे जैसे रास्ते पर घूमता है।",
+   "caption": "Chaand dharti ke chaaron or gol nahi, thode ande jaise raaste par ghoomta hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "अंडे जैसा रास्ता 🥚"
+    },
+    {
+     "kind": "stk",
+     "text": "🔄 चाँद की कक्षा",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "इसलिए कभी वो धरती के पास होता है, कभी दूर।",
+   "caption": "Isliye kabhi woh dharti ke paas hota hai, kabhi door.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "पास ↔️ दूर"
+    },
+    {
+     "kind": "stk",
+     "text": "🌍🌕 दूरी बदलती है",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "जब पूरा चाँद सबसे पास वाले हिस्से के करीब हो, तो उसे सुपरमून कहते हैं, थोड़ा बड़ा और ज़्यादा चमकीला।",
+   "caption": "Jab poora chaand sabse paas waale hisse ke kareeb ho, to use supermoon kehte hain, thoda bada aur zyada chamkeela.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "बड़ा + चमकीला ✨"
+    },
+    {
+     "kind": "stk",
+     "text": "🌕 सुपरमून",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "इस बार चाँद करीब तीन लाख छप्पन हज़ार किलोमीटर दूर था।",
+   "caption": "Is baar chaand kareeb 3 lakh 56 hazaar kilometer door tha.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "~3,56,000 km 📏"
+    },
+    {
+     "kind": "stk",
+     "text": "🌍 ➡️ 🌕",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "दिसंबर के इस पूरे चाँद को कोल्ड मून भी कहते हैं, क्योंकि यह सर्दियों में आता है।",
+   "caption": "December ke is poore chaand ko Cold Moon bhi kehte hain, kyonki yeh sardiyon mein aata hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "Cold Moon ❄️"
+    },
+    {
+     "kind": "stk",
+     "text": "🌕 दिसंबर का चाँद",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "क्या तुमने यह सुपरमून देखा? कमेंट में बताओ!",
+   "caption": "Kya tumne yeh supermoon dekha? Comment mein batao!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "तुमने सुपरमून देखा? 🌕",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: Space.com, Weather Channel, Sky at Night"
+    }
+   ]
+  }
+ ]
+}
