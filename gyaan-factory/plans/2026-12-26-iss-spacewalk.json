@@ -1,0 +1,211 @@
+{
+ "title": "क्रिसमस ईव पर अंतरिक्ष में मरम्मत! 🛰️🔧 | 3D Gyaan",
+ "caption_keywords": [
+  "iss",
+  "spacewalk",
+  "nasa",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "स्पेस स्टेशन",
+  "line2": "की मरम्मत! 🔧",
+  "badge": "🧑‍🚀 SPACEWALK"
+ },
+ "meta": {
+  "categoryId": "28",
+  "tags": [
+   "iss",
+   "spacewalk",
+   "anil menon",
+   "nasa",
+   "space station repair",
+   "space news hindi",
+   "3d gyaan"
+  ],
+  "description": "स्पेस स्टेशन का एक कूलिंग लूप बंद हो गया, तो अनिल मेनन और जोशुआ कुट्रिक ने क्रिसमस ईव पर स्पेसवॉक करके मरम्मत शुरू की! एक अटके क्लैंप की वजह से काम अभी बाकी है। 🛰️ सब 3D में।\n\nSources:\n- Space.com: https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line\n- Phys.org: https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html\n- UPI: https://www.upi.com/Top_News/US/2026/12/24/nasa-spacewalk-repair-cooling-loop/9291798131786\n\nAI-generated narration & visuals.\n#ISS #Spacewalk #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, क्रिसमस ईव पर दो अंतरिक्ष यात्री स्पेस स्टेशन के बाहर निकले, मरम्मत करने!",
+   "caption": "Bhai, Christmas Eve par do antariksh yaatri space station ke baahar nikle, marammat karne!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigtext",
+     "text": "स्पेसवॉक 🧑‍🚀",
+     "show": 0.3
+    },
+    {
+     "kind": "stamp",
+     "text": "ISS 🛰️",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "क्या खराब हुआ था? चलो समझते हैं!",
+   "caption": "Kya kharaab hua tha? Chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "खराब पंप",
+     "vs": "🔧",
+     "c": "स्पेसवॉक"
+    }
+   ]
+  },
+  {
+   "voice": "स्टेशन को ठंडा रखने के दो कूलिंग लूप हैं। इक्कीस दिसंबर को इनमें से एक का पंप बंद हो गया।",
+   "caption": "Station ko thanda rakhne ke do cooling loop hain. 21 December ko inmein se ek ka pump band ho gaya.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "2 कूलिंग लूप ❄️"
+    },
+    {
+     "kind": "stk",
+     "text": "⚠️ 1 का पंप बंद",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "चौबीस दिसंबर को अनिल मेनन और जोशुआ कुट्रिक बाहर निकले, पुराना पंप हटाने।",
+   "caption": "24 December ko Anil Menon aur Joshua Kutryk baahar nikle, puraana pump hataane.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "मेनन + कुट्रिक 🧑‍🚀"
+    },
+    {
+     "kind": "stk",
+     "text": "📅 24 दिसंबर",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "उन्होंने कई लाइनें और कनेक्शन खोल दिए, पर एक क्लैंप अटक गया।",
+   "caption": "Unhone kai lines aur connection khol diye, par ek clamp atak gaya.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "क्लैंप अटका 🔩"
+    },
+    {
+     "kind": "stk",
+     "text": "⏸️ काम बाकी",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "इसलिए पंप बदलने के लिए एक और स्पेसवॉक करनी होगी।",
+   "caption": "Isliye pump badalne ke liye ek aur spacewalk karni hogi.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "अगला स्पेसवॉक 🔜"
+    },
+    {
+     "kind": "stk",
+     "text": "🔧 पंप बदलना है",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "अच्छी बात, क्रू सुरक्षित है और दूसरा कूलिंग लूप ठीक चल रहा है।",
+   "caption": "Achhi baat, crew surakshit hai aur doosra cooling loop theek chal raha hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "क्रू सुरक्षित ✅"
+    },
+    {
+     "kind": "stk",
+     "text": "❄️ दूसरा लूप चालू",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "तुम अंतरिक्ष में मरम्मत करने जाओगे? कमेंट में बताओ!",
+   "caption": "Tum antariksh mein marammat karne jaaoge? Comment mein batao!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "तुम स्पेसवॉक करोगे? 🧑‍🚀",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: Space.com, Phys.org, UPI"
+    }
+   ]
+  }
+ ]
+}
