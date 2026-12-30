@@ -1,0 +1,211 @@
+{
+ "title": "3 स्पेसवॉक के बाद स्पेस स्टेशन ठीक हो गया! 🛰️✅ | 3D Gyaan",
+ "caption_keywords": [
+  "iss",
+  "spacewalk",
+  "nasa",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "स्पेस स्टेशन",
+  "line2": "ठीक हो गया! ✅",
+  "badge": "🧑‍🚀 3 SPACEWALKS"
+ },
+ "meta": {
+  "categoryId": "28",
+  "tags": [
+   "iss",
+   "spacewalk",
+   "anil menon",
+   "nasa",
+   "space station repair",
+   "space news hindi",
+   "3d gyaan"
+  ],
+  "description": "तीन स्पेसवॉक के बाद अनिल मेनन और जोशुआ कुट्रिक ने स्पेस स्टेशन का खराब कूलिंग लूप फिर से चालू कर दिया! 🛰️ सब 3D में।\n\nSources:\n- Space.com: https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today\n- NationPress: https://www.nationpress.com/international/anil-menon-helps-fix-iss-cooling-in-3rd-spacewalk\n\nAI-generated narration & visuals.\n#ISS #Spacewalk #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, स्पेस स्टेशन का खराब कूलिंग सिस्टम आखिरकार ठीक हो गया!",
+   "caption": "Bhai, space station ka kharaab cooling system aakhirkaar theek ho gaya!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigtext",
+     "text": "ठीक हो गया ✅",
+     "show": 0.3
+    },
+    {
+     "kind": "stamp",
+     "text": "ISS 🛰️",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "पूरी कहानी, तीन स्पेसवॉक में!",
+   "caption": "Poori kahaani, teen spacewalk mein!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "खराब पंप",
+     "vs": "➡️",
+     "c": "नया पंप"
+    }
+   ]
+  },
+  {
+   "voice": "इक्कीस दिसंबर को स्टेशन के दो कूलिंग लूप में से एक बंद हो गया था।",
+   "caption": "21 December ko station ke do cooling loop mein se ek band ho gaya tha.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "21 दिसंबर ⚠️"
+    },
+    {
+     "kind": "stk",
+     "text": "❄️ 1 लूप बंद",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "चौबीस दिसंबर की पहली स्पेसवॉक में एक क्लैंप अटक गया।",
+   "caption": "24 December ki pehli spacewalk mein ek clamp atak gaya.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "स्पेसवॉक 1 🔩"
+    },
+    {
+     "kind": "stk",
+     "text": "क्लैंप अटका",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "सत्ताईस दिसंबर को दूसरी स्पेसवॉक में नया पंप लगाया गया।",
+   "caption": "27 December ko doosri spacewalk mein naya pump lagaaya gaya.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "स्पेसवॉक 2 🔧"
+    },
+    {
+     "kind": "stk",
+     "text": "नया पंप लगा",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "उनतीस दिसंबर की तीसरी स्पेसवॉक के बाद नया पंप चालू हुआ, और लूप फिर से काम करने लगा।",
+   "caption": "29 December ki teesri spacewalk ke baad naya pump chaalu hua, aur loop phir se kaam karne laga.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "स्पेसवॉक 3 ✅"
+    },
+    {
+     "kind": "stk",
+     "text": "❄️ लूप चालू",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "ये काम किया अनिल मेनन और जोशुआ कुट्रिक ने। शाबाश!",
+   "caption": "Ye kaam kiya Anil Menon aur Joshua Kutryk ne. Shaabaash!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "मेनन + कुट्रिक 🧑‍🚀"
+    },
+    {
+     "kind": "stk",
+     "text": "👏 शाबाश",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "तुम्हें कौन सी स्पेसवॉक सबसे मुश्किल लगी? कमेंट में बताओ!",
+   "caption": "Tumhe kaun si spacewalk sabse mushkil lagi? Comment mein batao!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "तुम स्पेसवॉक करोगे? 🧑‍🚀",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: Space.com, NationPress"
+    }
+   ]
+  }
+ ]
+}
