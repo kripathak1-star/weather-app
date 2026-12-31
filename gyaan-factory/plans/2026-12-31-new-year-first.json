@@ -1,0 +1,211 @@
+{
+ "title": "नया साल 2027 सबसे पहले कहाँ आया? 🎆🌍 | 3D Gyaan",
+ "caption_keywords": [
+  "new",
+  "year",
+  "2027",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "2027 सबसे पहले",
+  "line2": "कहाँ आया? 🎆",
+  "badge": "🌍 UTC+14"
+ },
+ "meta": {
+  "categoryId": "28",
+  "tags": [
+   "new year 2027",
+   "kiritimati",
+   "kiribati",
+   "time zones",
+   "happy new year",
+   "science hindi",
+   "3d gyaan"
+  ],
+  "description": "भारत से साढ़े आठ घंटे पहले नया साल किरीतिमाती द्वीप पर आ गया! और सबसे आखिर में कहाँ आता है? टाइम ज़ोन का खेल, सब 3D में। 🎆\n\nSources:\n- Mental Floss: https://www.mentalfloss.com/geography/cities/first-last-places-world-celebrate-new-year-s-2027\n- WION: https://www.wionews.com/trending/new-year-2027-which-country-celebrates-first-and-which-one-rings-in-last-check-here-1798522471799/amp\n- Mappr: https://www.mappr.co/new-years-eve-around-the-world/\n\nAI-generated narration & visuals.\n#NewYear2027 #HappyNewYear #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, भारत से साढ़े आठ घंटे पहले ही एक जगह पर नया साल आ गया था!",
+   "caption": "Bhai, Bharat se saadhe aath ghante pehle hi ek jagah par naya saal aa gaya tha!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigtext",
+     "text": "2027 🎆",
+     "show": 0.3
+    },
+    {
+     "kind": "stamp",
+     "text": "नया साल 🎉",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "कहाँ? और क्यों? चलो समझते हैं!",
+   "caption": "Kahaan? Aur kyon? Chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "सबसे पहले",
+     "vs": "🌍",
+     "c": "सबसे आखिर"
+    }
+   ]
+  },
+  {
+   "voice": "धरती घूमती है, इसलिए हर जगह आधी रात अलग समय पर आती है। इसे टाइम ज़ोन कहते हैं।",
+   "caption": "Dharti ghoomti hai, isliye har jagah aadhi raat alag samay par aati hai. Ise time zone kehte hain.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "टाइम ज़ोन 🕛"
+    },
+    {
+     "kind": "stk",
+     "text": "🌍 धरती घूमती है",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "सबसे पहले नया साल आता है किरीबाती देश के किरीतिमाती द्वीप पर।",
+   "caption": "Sabse pehle naya saal aata hai Kiribati desh ke Kiritimati dweep par.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "किरीतिमाती 🏝️"
+    },
+    {
+     "kind": "stk",
+     "text": "🥇 सबसे पहले",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "वहाँ का समय UTC प्लस चौदह है, यानी दुनिया में सबसे आगे।",
+   "caption": "Wahaan ka samay UTC plus chaudah hai, yaani duniya mein sabse aage.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "UTC +14 ⏰"
+    },
+    {
+     "kind": "stk",
+     "text": "सबसे आगे",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "भारत में नया साल वहाँ से साढ़े आठ घंटे बाद आया।",
+   "caption": "Bharat mein naya saal wahaan se saadhe aath ghante baad aaya.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "भारत 🇮🇳"
+    },
+    {
+     "kind": "stk",
+     "text": "⏳ 8.5 घंटे बाद",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "और सबसे आखिर में, बेकर और हाउलैंड नाम के खाली द्वीपों पर, करीब छब्बीस घंटे बाद।",
+   "caption": "Aur sabse aakhir mein, Baker aur Howland naam ke khaali dweepon par, kareeb chhabbees ghante baad.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "बेकर द्वीप 🏁"
+    },
+    {
+     "kind": "stk",
+     "text": "~26 घंटे बाद",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "तुमने नया साल कहाँ मनाया? कमेंट में बताओ! हैप्पी न्यू ईयर!",
+   "caption": "Tumne naya saal kahaan manaaya? Comment mein batao! Happy New Year!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "हैप्पी न्यू ईयर 🎆",
+     "q": "तुमने नया साल कहाँ मनाया? 🎉",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: Mental Floss, WION, Mappr"
+    }
+   ]
+  }
+ ]
+}
