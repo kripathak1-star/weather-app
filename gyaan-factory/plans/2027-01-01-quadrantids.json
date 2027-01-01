@@ -1,0 +1,210 @@
+{
+ "title": "साल की पहली 'तारों की बारिश' आ रही है! 🌠✨ | 3D Gyaan",
+ "caption_keywords": [
+  "meteor",
+  "shower",
+  "quadrantid",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "तारों की बारिश",
+  "line2": "3-4 जनवरी! 🌠",
+  "badge": "✨ QUADRANTIDS"
+ },
+ "meta": {
+  "categoryId": "28",
+  "tags": [
+   "quadrantid meteor shower",
+   "meteor shower 2027",
+   "tooti tara",
+   "sky watching",
+   "space news hindi",
+   "3d gyaan"
+  ],
+  "description": "2027 की पहली उल्का बौछार, क्वाड्रेंटिड्स, 3-4 जनवरी की रात को अपने चरम पर होगी, और इस बार चाँद भी परेशान नहीं करेगा! 🌠 कब और कैसे देखें, सब 3D में।\n\nSources:\n- American Meteor Society: https://www.amsmeteors.org/2026/12/viewing-the-2027-quadrantid-meteor-shower/\n- Time and Date: https://www.timeanddate.com/news/astronomy/quadrantid-meteor-shower-2027\n- Farmers' Almanac: https://www.farmersalmanac.com/quadrantid-meteor-shower\n\nAI-generated narration & visuals.\n#MeteorShower #Quadrantids #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, नए साल की पहली तारों की बारिश आ रही है!",
+   "caption": "Bhai, naye saal ki pehli taaron ki baarish aa rahi hai!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigtext",
+     "text": "तारों की बारिश 🌠",
+     "show": 0.3
+    },
+    {
+     "kind": "stamp",
+     "text": "3-4 जनवरी",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "क्या है ये, और कब देखें? चलो समझते हैं!",
+   "caption": "Kya hai ye, aur kab dekhein? Chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "टूटते तारे",
+     "vs": "🌠",
+     "c": "क्वाड्रेंटिड्स"
+    }
+   ]
+  },
+  {
+   "voice": "असल में ये तारे नहीं, अंतरिक्ष की धूल है, जो हमारे वायुमंडल में जलकर चमकती है।",
+   "caption": "Asal mein ye taare nahi, antariksh ki dhool hai, jo hamare vaayumandal mein jalkar chamakti hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "अंतरिक्ष की धूल ✨"
+    },
+    {
+     "kind": "stk",
+     "text": "🔥 हवा में जलती है",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "इस बौछार का नाम है क्वाड्रेंटिड्स। ये साल की पहली बड़ी उल्का बौछार है।",
+   "caption": "Is bauchhaar ka naam hai Quadrantids. Ye saal ki pehli badi ulka bauchhaar hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "क्वाड्रेंटिड्स 🌠"
+    },
+    {
+     "kind": "stk",
+     "text": "🥇 साल की पहली",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "इसका चरम तीन और चार जनवरी की रात को है, और ये सिर्फ कुछ घंटे चलता है।",
+   "caption": "Iska charam teen aur chaar January ki raat ko hai, aur ye sirf kuch ghante chalta hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "3-4 जनवरी 📅"
+    },
+    {
+     "kind": "stk",
+     "text": "⏱️ कुछ ही घंटे",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "अच्छी खबर, इस बार चाँद बहुत पतला होगा, तो आसमान अंधेरा रहेगा।",
+   "caption": "Achhi khabar, is baar chaand bahut patla hoga, to aasmaan andhera rahega.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "पतला चाँद 🌙"
+    },
+    {
+     "kind": "stk",
+     "text": "🌌 अंधेरा आसमान",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "भारत में चार जनवरी की सुबह, सूरज निकलने से पहले, शहर की रोशनी से दूर उत्तर-पूर्व की तरफ देखो।",
+   "caption": "Bharat mein chaar January ki subah, sooraj nikalne se pehle, shehar ki roshni se door uttar-poorv ki taraf dekho.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "सुबह से पहले 🌄"
+    },
+    {
+     "kind": "stk",
+     "text": "🧭 उत्तर-पूर्व",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "तुम देखने जाओगे? कितने टूटते तारे गिने, कमेंट में बताना!",
+   "caption": "Tum dekhne jaaoge? Kitne toot-te taare gine, comment mein batana!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "कितने टूटते तारे दिखे? 🌠",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: AMS, Time and Date, Farmers' Almanac"
+    }
+   ]
+  }
+ ]
+}
