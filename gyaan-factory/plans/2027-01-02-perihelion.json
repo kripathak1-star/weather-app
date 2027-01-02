@@ -1,0 +1,210 @@
+{
+ "title": "आज धरती सूरज के सबसे पास! फिर ठंड क्यों? 🌍☀️ | 3D Gyaan",
+ "caption_keywords": [
+  "perihelion",
+  "sun",
+  "earth",
+  "3d",
+  "gyaan"
+ ],
+ "thumbnail": {
+  "scene": 0,
+  "f": 0.6,
+  "line1": "सूरज सबसे पास",
+  "line2": "फिर ठंड क्यों? 🥶",
+  "badge": "☀️ PERIHELION"
+ },
+ "meta": {
+  "categoryId": "28",
+  "tags": [
+   "perihelion 2027",
+   "earth closest to sun",
+   "why winter",
+   "seasons explained",
+   "science hindi",
+   "3d gyaan"
+  ],
+  "description": "3 जनवरी को धरती पूरे साल में सूरज के सबसे पास है, फिर भी भारत में ठंड है! ऐसा क्यों? सब 3D में। ☀️🥶\n\nSources:\n- EarthSky: https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/\n- Popular Science: https://www.popsci.com/science/earth-closest-point-to-sun-january-2027/\n- Gulf News: https://gulfnews.com/uae/environment/earth-will-be-closest-to-the-sun-on-sunday-so-why-is-it-winter-1.500802535\n\nAI-generated narration & visuals.\n#Perihelion #Science #3DGyaan"
+ },
+ "scenes": [
+  {
+   "voice": "भाई, तीन जनवरी को धरती पूरे साल में सूरज के सबसे पास है, फिर भी इतनी ठंड!",
+   "caption": "Bhai, teen January ko dharti poore saal mein sooraj ke sabse paas hai, phir bhi itni thand!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "bigtext",
+     "text": "सबसे पास ☀️",
+     "show": 0.3
+    },
+    {
+     "kind": "stamp",
+     "text": "3 जनवरी",
+     "color": "gold",
+     "f": 0.85,
+     "center": true,
+     "w": 150
+    }
+   ]
+  },
+  {
+   "voice": "ऐसा क्यों? चलो समझते हैं!",
+   "caption": "Aisa kyon? Chalo samajhte hain!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "title"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "title",
+     "tag": "3D GYAAN प्रस्तुत करता है",
+     "a": "सूरज पास",
+     "vs": "🤔",
+     "c": "फिर भी ठंड"
+    }
+   ]
+  },
+  {
+   "voice": "इस पल को पेरीहीलियन कहते हैं। भारत में ये तीन जनवरी की सुबह करीब आठ बजे है।",
+   "caption": "Is pal ko perihelion kehte hain. Bharat mein ye teen January ki subah kareeb aath baje hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "पेरीहीलियन ☀️"
+    },
+    {
+     "kind": "stk",
+     "text": "⏰ सुबह ~8 बजे",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "तब सूरज करीब चौदह करोड़ सत्तर लाख किलोमीटर दूर होता है।",
+   "caption": "Tab sooraj kareeb 14 crore 70 lakh kilometre door hota hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "14.7 करोड़ km 📏"
+    },
+    {
+     "kind": "stk",
+     "text": "🌍➡️☀️",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "जुलाई के मुकाबले ये सिर्फ तीन प्रतिशत पास है, इसलिए फर्क बहुत छोटा है।",
+   "caption": "July ke muqaable ye sirf teen pratishat paas hai, isliye fark bahut chhota hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "सिर्फ 3% पास 🤏"
+    },
+    {
+     "kind": "stk",
+     "text": "छोटा फर्क",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "असली वजह है धरती का झुकाव। जनवरी में उत्तरी हिस्सा सूरज से दूर झुका होता है।",
+   "caption": "Asli wajah hai dharti ka jhukaav. January mein uttari hissa sooraj se door jhuka hota hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "धरती का झुकाव 🌍"
+    },
+    {
+     "kind": "stk",
+     "text": "↗️ उत्तर दूर झुका",
+     "f": 0.4,
+     "color": "y"
+    }
+   ]
+  },
+  {
+   "voice": "इसलिए धूप तिरछी आती है और दिन छोटे होते हैं। यही सर्दी की वजह है।",
+   "caption": "Isliye dhoop tirchhi aati hai aur din chhote hote hain. Yahi sardi ki wajah hai.",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "hookwide",
+     "sats": false
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "kin",
+     "text": "तिरछी धूप ☀️"
+    },
+    {
+     "kind": "stk",
+     "text": "🥶 सर्दी",
+     "f": 0.4,
+     "color": "g"
+    }
+   ]
+  },
+  {
+   "voice": "क्या तुम्हें पता था? कमेंट में बताओ!",
+   "caption": "Kya tumhe pata tha? Comment mein batao!",
+   "shots": [
+    {
+     "type": "preset",
+     "name": "outro"
+    }
+   ],
+   "overlay": [
+    {
+     "kind": "outro",
+     "big": "अब तुम्हारी बारी 👇",
+     "q": "क्या तुम्हें ये पता था? 🤔",
+     "cta": "कमेंट करो 💬 · 3D Gyaan को सब्सक्राइब करो 🔔",
+     "src": "Sources: EarthSky, PopSci, Gulf News"
+    }
+   ]
+  }
+ ]
+}
